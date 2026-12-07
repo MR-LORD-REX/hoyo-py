@@ -1,25 +1,11 @@
-from typing import Any
+"""Small convenience namespace; clients remain independently importable."""
 
-import enka
-from enka.clients.cache import BaseTTLCache
-from enka.constants.common import DEFAULT_TIMEOUT
-from enka.enums.hsr import Language
-
+from .games.hsr.client import HSRClient
+from .games.hsr.enka_client import EnkaHSRClient
 
 
 class Hoyo:
-    
-    class HSR:
-        def __init__(self) -> None:
-            pass
+    """Construct HSR or EnkaHSR clients with the documented independent contracts."""
 
-    class EnkaHSR(enka.HSRClient):
-
-        def __init__(
-                self, lang: Language | str = Language.ENGLISH, *, 
-                headers: dict[str, Any] | None = None, 
-                cache: BaseTTLCache | None = None, 
-                use_enka_icons: bool = True, 
-                timeout: int = DEFAULT_TIMEOUT
-                ) -> None:
-            super().__init__(lang, headers=headers, cache=cache, use_enka_icons=use_enka_icons, timeout=timeout)
+    HSR = HSRClient
+    EnkaHSR = EnkaHSRClient
