@@ -17,6 +17,18 @@ and existing game URLs stay stable. Follow [Adding a game](architecture.md#addin
 when expanding the site. Keep links relative between source pages so the site
 works both in a preview and beneath the project's Pages URL.
 
+## Navigation and appearance
+
+The desktop layout keeps a sectioned navigation sidebar on the left and the
+current page's table of contents on the right. Navigation groups open by default
+so public methods and return-model pages are visible without extra clicks.
+The table of contents follows the active heading, and long pages offer a
+back-to-top button.
+
+New visitors start in dark mode. The sun/moon toggle in the header switches
+between light and dark, and the selected theme is remembered in that browser.
+Game-specific documentation stays grouped under its game as the library grows.
+
 ## Publish
 
 The repository is [MR-LORD-REX/hoyo-py](https://github.com/MR-LORD-REX/hoyo-py).
