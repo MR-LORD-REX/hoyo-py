@@ -1,0 +1,49 @@
+site_name: hoyo-async
+site_description: Async typed HoYoLAB and Enka data clients
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            show_source: false
+            show_root_heading: true
+            show_signature_annotations: true
+            separate_signature: true
+            members_order: source
+            inherited_members: false
+            show_bases: false
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Guides:
+      - Quickstart: guides/quickstart.md
+      - Authentication and regions: guides/authentication.md
+      - Languages and names: guides/localization.md
+      - Assets and image variants: guides/assets.md
+      - Errors, logging and lifecycle: guides/errors.md
+  - Public methods:
+      - HoYoLAB HSR: api/hoyolab.md
+      - Enka HSR: api/enka.md
+      - Configuration and enums: api/core.md
+  - Return models:
+      - Character builds: models/characters.md
+      - Notes and progress: models/progress.md
+      - Calendar and schedules: models/calendar.md
+      - Endgame records: models/endgame.md
+      - Profile and partial data: models/profile.md
+      - Shared metadata: models/shared.md
+  - Maintainers:
+      - Architecture: development/architecture.md
+      - Fixtures and tests: development/fixtures.md
+      - Documentation and Pages: development/pages.md
+      - Upstream and releases: development/upstream.md
