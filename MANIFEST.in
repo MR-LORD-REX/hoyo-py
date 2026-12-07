@@ -1,0 +1,10 @@
+include README.md UPSTREAM.md plan.md mkdocs.yml
+recursive-include docs *.md
+recursive-include examples *.py
+recursive-include scripts *.py
+recursive-include tests *.py *.json
+prune .enka_py
+prune .hoyo_cache
+prune site
+prune build
+global-exclude *.py[cod]
