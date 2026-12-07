@@ -1,0 +1,5 @@
+.enka_py/
+cookies.json
+.env
+*.txt
+plan.md
