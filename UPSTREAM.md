@@ -1,0 +1,27 @@
+# Vendored source
+
+The HSR subset in `src/hoyo/_vendor/enka_hsr/` was copied from enka-py 2.8.0,
+installed distribution source, under GPL-3.0. Upstream: https://github.com/seriaati/enka-py.
+This project is GPL-3.0-only. Original license text is retained in `licenses/`.
+
+## Baseline SHA-256
+
+- `enums/hsr.py`: `dc04505f891071b13409cd3aaf2f919e6034dc3c22da271140f4b8c7465e67ed`
+- `constants/hsr.py`: `9cc777ba0e24f6e809df83e61a493478c23cf861bfae77cbb8031ff749132b60`
+- `calc/hsr.py`: `db93825d6bcf2cb8c0228b6d8c2b99bef59dffe540e685e7c7e07ab9b353ceb1`
+- `models/hsr/character.py`: `13337ec1681967479e93ec38cfbf77498aafbaaca505cf70cbad8e8e57e2efe6`
+- `models/hsr/icon.py`: `c47c259a24e6d1dae20b96d3dc19b424c96b64193551ecc24790f77e6f50a83a`
+- `models/hsr/player.py`: `b152274c72e9ec57ce3c5be7925062fba21edda21d97442b3bea1ebb8ac759f4`
+- `clients/hsr.py` (selected enrichment methods): `7bdd672bb4950cea323991d548b22991db0510b877e4f154c650b5deab85ed9c`
+
+## Local adaptations
+
+Imports are local; no runtime `enka` dependency. Models support field-name input,
+unknown ascension/stat types, icon sources, native HoYoLAB metadata and empty
+relic stats. Validators copy input and preserve normalized round trips. Enrichment
+is the selected HSR processing subset with stdlib logging and injected snapshots.
+No backup providers or implicit network/file operations are included. Asset source
+revisions and checksums are recorded in downloaded snapshots; data is not bundled.
+Known native relic contributions use the same base-stat keys as the copied
+Enka models. Elation's base contribution key was added from the observed
+metadata. Computed-field inputs are discarded before normalized round trips.
