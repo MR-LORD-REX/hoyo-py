@@ -145,7 +145,7 @@ async def capture(cookie_file: Path, owner_uid: str, public_uid: str, output: Pa
             )
         url = f"https://enka.network/api/hsr/uid/{public_uid}"
         async with session.get(
-            url, headers={"User-Agent": "hoyo-async fixture research/0.1"}
+            url, headers={"User-Agent": "hoyo-py fixture research/0.1"}
         ) as response:
             response.raise_for_status()
             enka = sanitize(await response.json(), replacements)

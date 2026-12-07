@@ -26,5 +26,5 @@ def record_headers(language: Language) -> dict[str, str]:
         "x-rpc-app_version": "1.5.0",
         "x-rpc-client_type": "5",
         "x-rpc-language": language.hoyolab,
-        "User-Agent": "hoyo-async/0.1.0a1 (async Python data SDK)",
+        "User-Agent": "hoyo-py/0.1.0a1 (async Python data SDK)",
     }

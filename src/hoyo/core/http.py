@@ -67,7 +67,7 @@ class HttpClient:
             self._session = aiohttp.ClientSession(
                 cookie_jar=aiohttp.DummyCookieJar(),
                 timeout=aiohttp.ClientTimeout(total=self.timeout),
-                headers={"User-Agent": "hoyo-async/0.1.0a1 (async Python data SDK)"},
+                headers={"User-Agent": "hoyo-py/0.1.0a1 (async Python data SDK)"},
             )
             self.event("session.open")
         if self._session.closed:
