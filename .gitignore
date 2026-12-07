@@ -23,5 +23,5 @@ test_enka_hsr_client.json
 test.py
 .docs-build.log
 .package-build.log
-
+test.py
 plan.md
