@@ -1,4 +1,8 @@
-site_name: hoyo-async
+site_name: hoyo-py
+site_url: https://mr-lord-rex.github.io/hoyo-py/
+repo_name: MR-LORD-REX/hoyo-py
+repo_url: https://github.com/MR-LORD-REX/hoyo-py
+edit_uri: edit/main/docs/
 site_description: Async typed HoYoLAB and Enka data clients
 theme:
   name: material
@@ -25,23 +29,30 @@ markdown_extensions:
   - pymdownx.superfences
 nav:
   - Home: index.md
-  - Guides:
+  - Getting started:
       - Quickstart: guides/quickstart.md
-      - Authentication and regions: guides/authentication.md
+      - Authentication: guides/authentication.md
       - Languages and names: guides/localization.md
-      - Assets and image variants: guides/assets.md
       - Errors, logging and lifecycle: guides/errors.md
-  - Public methods:
-      - HoYoLAB HSR: api/hoyolab.md
-      - Enka HSR: api/enka.md
-      - Configuration and enums: api/core.md
-  - Return models:
-      - Character builds: models/characters.md
-      - Notes and progress: models/progress.md
-      - Calendar and schedules: models/calendar.md
-      - Endgame records: models/endgame.md
-      - Profile and partial data: models/profile.md
-      - Shared metadata: models/shared.md
+  - Shared reference:
+      - Configuration: reference/core.md
+      - Response metadata: reference/models.md
+  - Games:
+      - Supported games: games/index.md
+      - "Honkai: Star Rail":
+          - Overview: games/hsr/index.md
+          - Regions: games/hsr/regions.md
+          - Assets and image variants: games/hsr/assets.md
+          - Public methods:
+              - HoYoLAB: games/hsr/api/hoyolab.md
+              - Enka: games/hsr/api/enka.md
+              - Enums: games/hsr/api/enums.md
+          - Return models:
+              - Character builds: games/hsr/models/characters.md
+              - Notes and progress: games/hsr/models/progress.md
+              - Calendar and schedules: games/hsr/models/calendar.md
+              - Endgame records: games/hsr/models/endgame.md
+              - Profile and partial data: games/hsr/models/profile.md
   - Maintainers:
       - Architecture: development/architecture.md
       - Fixtures and tests: development/fixtures.md
