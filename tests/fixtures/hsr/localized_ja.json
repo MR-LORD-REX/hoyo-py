@@ -1,0 +1,5199 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "avatar_list": [
+      {
+        "id": 1506,
+        "level": 80,
+        "name": "銀狼LV.999",
+        "element": "imaginary",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1506@2x.png",
+        "equip": {
+          "id": 23057,
+          "level": 80,
+          "rank": 1,
+          "name": "銀河シティへようこそ",
+          "desc": "街の上空——転送ゲートから少女の影が鮮やかに躍り出た。\n絶え間なく行き交う車と人の波、その喧騒は相変わらずだ。\n<i>「たしかに賑やかだけど——」</i>\n\n目の前のスクリーンが輝き、人々の喜怒哀楽が光の粒となって流れ込んでいく。\n<i>「あーあ、NPCまで疲労値がカンスト寸前じゃん……」</i>\n<i>「こんな退屈なステージ、パスしたいんだけど」</i>\n\n指先の動きに合わせて、街の灯りがちらちらと瞬く。\n誰も知らない街の片隅から驚きの声が上がり、やがて歓声が空を震わせた。\n<i>「全プレイヤーの運のステータスを2倍にして、特別天賦はランダム、報酬はマックスっと…」</i>\n<i>「ロード完了！さあ、ゲームに飛び込もう！」</i>\n\n少女が飛び降りると、その耳元に聞き慣れた通知音が響き渡る。\n彼女だけのゲームが、いま始まった。",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4fcda005a458a2f69712f2567caf09c5.png",
+          "rarity": 5
+        },
+        "relics": [
+          {
+            "id": 61291,
+            "level": 15,
+            "pos": 1,
+            "name": "魔法少女の輝煌メダル",
+            "desc": "魔法少女のリボンヘアピン。キャンディーカラーをしており、まるでキラキラと輝く勲章のようだ。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a1c3d89dfa29f0e3c90eb675b96535fc.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 27,
+              "value": "705",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "50",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "5.4%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "6.4%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61292,
+            "level": 15,
+            "pos": 2,
+            "name": "魔法少女の守護グローブ",
+            "desc": "魔法少女の多機能グローブ。エンタメと戦闘の機能を兼ね備えており、その純白の両手は、みんなの願いを守っている。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/60963338a921e42e5862d56eb8d7be26.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 29,
+              "value": "352",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 34,
+                "value": "9.1%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "6.1%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "4.3%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61293,
+            "level": 15,
+            "pos": 3,
+            "name": "魔法少女の戦舞ドレス",
+            "desc": "オーダーメイドの多目的戦闘ドレス。ステージ衣装としても使えるショートスカートで、快適かつ軽量、そして汚れにくい。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0834248425423f2a5e021370df8f73a.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 52,
+              "value": "32.4%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "19",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 33,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "7",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "17.4%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61294,
+            "level": 15,
+            "pos": 4,
+            "name": "魔法少女の約束ブーツ",
+            "desc": "耐摩耗性に優れたロングブーツ。真の約束は言葉をも超え、地を踏みしめた足跡によって果たされる。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/737e0e7c4623d6b5a3ada5698be8aa0f.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 51,
+              "value": "25",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "21",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.7%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "19.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 57,
+                "value": "8.2%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63255,
+            "level": 15,
+            "pos": 5,
+            "name": "パンクロードのネオンシティ",
+            "desc": "次元界オーブの中に封じられたのはパンクロードのネオンシティ。そこに昼夜の区別はなく、バーチャルとリアルの境界線も存在しない。命さえもまるで点滅するデータのよう。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d7389ce77e78ab74724795710a443bb.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 34,
+              "value": "54.0%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "19",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 63256,
+            "level": 15,
+            "pos": 6,
+            "name": "パンクロードのデータの奔流",
+            "desc": "情報が流れるネットワークが、ハッカーたちのカセットを繋いでいる。迸っているのはデータだけに留まらない。ハッカーたちの命もだ。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2a4fc99ac782256e6d5b6d1e503dfab0.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 33,
+              "value": "43.2%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 32,
+                "value": "7.7%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "8",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "5.8%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "id": 150601,
+            "pos": 1,
+            "name": "エーテル編集：\\n星魂+1",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8179a8ae00004f63a3c94fc32334f1d3.png",
+            "desc": "結界内にいる敵の受けるダメージ+20%。\n「無敵プレイヤー」状態を解除する時、「シークレットスコア」はクリアされず、20%の「シークレットスコア」が維持される。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150602,
+            "pos": 2,
+            "name": "バグじゃなくて仕様",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ee287d718b32081cff20545426fff9cd.png",
+            "desc": "「無敵プレイヤー」状態になった後、自身のすべてのバフを1ターン延長する。この回の「無敵プレイヤー」状態で「シークレットスコア」（初期の「シークレットスコア」を含む）が120増えるごとに、「銀狼LV.999」は追加ターンを1つ獲得し、強化通常攻撃の発動可能回数を1回復する。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150603,
+            "pos": 3,
+            "name": "LV.15でMAX？\\n設計者だれ？",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6d13b11280afdcadd824da6288ff1f0a.png",
+            "desc": "戦闘スキルのLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。愉悦スキルのLv.+1、最大Lv.15まで。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150604,
+            "pos": 4,
+            "name": "来た、見た、\\nそして…瞬殺した",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/97370a14def719018ce9d1135a1dc217.png",
+            "desc": "「崩壊級ダメージ実演」が与える愉悦ダメージに、追加で5倍の爆笑ネタがカウントされる。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150605,
+            "pos": 5,
+            "name": "通常攻撃でも\\n必殺技レベル",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1d5c361447c2571193468523ddba909f.png",
+            "desc": "必殺技のLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。愉悦スキルのLv.+1、最大Lv.15まで。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150606,
+            "pos": 6,
+            "name": "私だけカンストな件！",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1f1318aea0c5ccd939de624b7230ee0e.png",
+            "desc": "強化通常攻撃の間、与える愉悦ダメージが50%上笑する。\n敵が戦闘に入る時、「禁忌の弱点」状態が付与される。この状態の敵は全属性の弱点を持ち、かつ全属性の基礎耐性が0まで下がる（すでに基礎耐性が0の場合、代わりにその属性耐性-20%）。",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [
+          {
+            "property_type": 1,
+            "base": "2212",
+            "add": "877",
+            "final": "3089"
+          },
+          {
+            "property_type": 2,
+            "base": "864",
+            "add": "778",
+            "final": "1643"
+          },
+          {
+            "property_type": 3,
+            "base": "1184",
+            "add": "903",
+            "final": "2087"
+          },
+          {
+            "property_type": 4,
+            "base": "110",
+            "add": "94",
+            "final": "204"
+          },
+          {
+            "property_type": 5,
+            "base": "85.2%",
+            "add": "0.0%",
+            "final": "85.2%"
+          },
+          {
+            "property_type": 6,
+            "base": "109.4%",
+            "add": "0.0%",
+            "final": "109.4%"
+          },
+          {
+            "property_type": 24,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 58,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 71,
+            "base": "18.0%",
+            "add": "0.0%",
+            "final": "18.0%"
+          },
+          {
+            "property_type": 7,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 9,
+            "base": "100.0%",
+            "add": "0.0%",
+            "final": "100.0%"
+          },
+          {
+            "property_type": 10,
+            "base": "12.0%",
+            "add": "0.0%",
+            "final": "12.0%"
+          },
+          {
+            "property_type": 11,
+            "base": "8.2%",
+            "add": "0.0%",
+            "final": "8.2%"
+          }
+        ],
+        "skills": [
+          {
+            "point_id": "1506001",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/78fba164495377695acbd2ef1c375f3e.png",
+            "level": 6,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point01",
+            "remake": "通常攻撃",
+            "skill_stages": [
+              {
+                "desc": "指定した敵単体に「銀狼LV.999」の攻撃力100%分の虚数属性ダメージを与える。",
+                "name": "鉄拳制裁！",
+                "level": 6,
+                "remake": "通常攻撃",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/db3e3a40902f8430e43463bd9487501e.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150601",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              },
+              {
+                "desc": "合計で「銀狼LV.999」の攻撃力240%分の虚数属性ダメージを与える。このダメージは100段に均等に分けられ、1段ごとにランダムな敵単体に与える。一定段数のダメージを与えるたびに、攻撃を一時中断し、「SSSサプライボックス」が1回発動、合計で3回発動する。\nフィールド上のすべての敵のHPが0になった場合、この回のスキルを終了する。なお、攻撃可能な敵ターゲットが現れた後、追加ターンを1ターン獲得し、残りのダメージ段数と「SSSサプライボックス」の発動可能回数を引き継いで攻撃を再開する。各ターンで初めてこの効果を発動する時、自身のすべてのバフを1ターン延長する。\n上記のダメージがすべて終了した後、ラストアタックを発動し、「銀狼LV.999」の攻撃力100%分の虚数属性ダメージを、敵全体に均等に分けて与える。\n強化通常攻撃ではSPを回復できない。所持する「シークレットスコア」が60につき、強化通常攻撃中の与ダメージが本来のダメージの15%分アップする。最大2層累積できる。",
+                "name": "ボーナスステージ「ウルフロードタイム」",
+                "level": 6,
+                "remake": "通常攻撃",
+                "item_url": "",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150608",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506002",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ed35e3ad6086dc4736958e4727359aa.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point02",
+            "remake": "戦闘スキル",
+            "skill_stages": [
+              {
+                "desc": "爆笑ネタを5個獲得し、敵全体に「銀狼LV.999」の攻撃力160%分の虚数属性ダメージを与える。",
+                "name": "Shootモードオン",
+                "level": 10,
+                "remake": "戦闘スキル",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a92cebea8af8a7c74ca9a3baca3c1da.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150602",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506003",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d6df81edfcb9eb75a5e262067f3b1ea4.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point03",
+            "remake": "必殺技",
+            "skill_stages": [
+              {
+                "desc": "「無敵プレイヤー」状態となり、行動順が100%早まる。\n「無敵プレイヤー」状態中、結界を展開する。「銀狼LV.999」が「爆笑の褒美」を持つ時、結界内にいる味方がSPを1消費するごとに、確率で「銀狼LV.999」の「SSSサプライボックス」が1回発動する。発動時、90%分の虚数属性の愉悦ダメージを敵全体に均等に分けて与える。さらにランダムで以下の効果を1つ発動する。\n・「スーパー・グレートソード」：残りHPが最も高い敵に、今回の総ダメージ20%分の確定ダメージを追加で与える。\n・「ウルトラ・エッグボンバー」：SPを2回復する。\n・「ストレンジ・ビーン」：爆笑ネタを3個獲得する。\nこの効果が発動する初期の固定確率は100%。発動するたび、次に発動する際の固定確率が現在の固定確率の20%になる。発動前にターゲットが倒れた場合、新たに登場した敵に対して発動する。",
+                "name": "無敵プレイヤー、ゲームスタート！",
+                "level": 10,
+                "remake": "必殺技",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/55ea7394055ee5aa8e579d6e5edcad1b.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150603",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506004",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a77429112797f2316fd358bfd4d8d057.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point04",
+            "remake": "天賦",
+            "skill_stages": [
+              {
+                "desc": "「シークレットスコア」が60に達した後、必殺技を発動できる。「シークレットスコア」は上限を超えても、最大240まで累積できる。\n爆笑ネタを獲得した時、「銀狼LV.999」は同量の「シークレットスコア」を獲得する。「シークレットスコア」が1につき、会心率+0.40%。会心率が100%に達した後、残りの「シークレットスコア」が1につき、代わりに会心ダメージ+0.80%。\n「無敵プレイヤー」状態の時、「銀狼LV.999」は行動制限系デバフに抵抗でき、必殺技を発動できなくなる代わりに、強化通常攻撃「ボーナスステージ『ウルフロードタイム』」と強化愉悦スキル「崩壊級ダメージ実演」を発動できる。強化通常攻撃を3回最後まで発動した後、「無敵プレイヤー」状態は解除される。「無敵プレイヤー」状態が解除される時、「シークレットスコア」はクリアされる。\n「爆笑の褒美」を持つ時、通常攻撃、戦闘スキルを発動すると、攻撃を受けた敵に40%分の虚数属性の愉悦ダメージを与える。また、強化通常攻撃のスキルダメージは同じ倍率の愉悦ダメージに変わる。",
+                "name": "私がいればヌルゲー",
+                "level": 10,
+                "remake": "天賦",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/86edcbde606e81ab8f5bd1cc3a8d3027.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "999セキュリティバリア",
+                  "desc": "キャラクター「銀狼LV.999」を持っている、またはパーティ内に「銀狼LV.999」がいる場合、以下の効果を獲得する。\\n戦闘中、敵が味方に行動制限系デバフを付与すると、味方全体に「ファイアウォール」が付与される。「ファイアウォール」は1ターン継続する。「ファイアウォール」状態の時、味方は敵の行動制限系デバフに抵抗できる。この効果は各ウェーブごとに最大1回発動できる。"
+                },
+                "skill_id": "150604",
+                "special_point_type": "PointTypeSPSilverWolf",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeSPSilverWolf"
+          },
+          {
+            "point_id": "1506007",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5b23c864e579b28653bc33211e99d86d.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point05",
+            "remake": "秘技",
+            "skill_stages": [
+              {
+                "desc": "「ストレンジ・ビーン」を召喚する。再度秘技を使用すると召喚が解除される。秘技を使用しても秘技PTは消費されず、秘技PTが0になると召喚を解除し、秘技を使用できなくなる。\n「ストレンジ・ビーン」は一定範囲内の通常エネミーを恐怖状態にする。同時に、自動で通常エネミーを索敵および攻撃し、秘技PTを1消費して戦闘に入ることなく即座に倒す。\n「ストレンジ・ビーン」がマップにいる場合、戦闘に入った後、各ウェーブ開始時に「ストレンジ・ビーン」に対応する「SSSサプライボックス」を1回発動する。なお、この効果による愉悦ダメージは「爆笑の褒美」を固定で99カウントする。",
+                "name": "これがTier0の秘技だよ",
+                "level": 1,
+                "remake": "秘技",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d1eb1574fa5b48b3bdc5846225a21ab3.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150607",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506101",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ca6981f4df828c411f3eb20c58d5573.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point06",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "速度が160以上の時、自身の愉悦度+50%。なお、超過した速度1につき、さらに自身の愉悦度+2%。超過した速度は最大100までカウントされる。",
+                "name": "偽エンディングのRTA攻略",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ca6981f4df828c411f3eb20c58d5573.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506102",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4867d9666dd92e7a8d6d0ab8e18f1e57.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point07",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "愉悦スキル発動時にカウントされた爆笑ネタが20個以上の場合、追加で「シークレットスコア」を20獲得する。また、カウントされた爆笑ネタが40個以上の場合、さらに追加で「シークレットスコア」を20獲得する。",
+                "name": "トゥルーエンドの解放条件",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4867d9666dd92e7a8d6d0ab8e18f1e57.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506103",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fe37be6232a3d61198452b34b973ecf3.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point08",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "「無敵プレイヤー」状態になった後、「シークレットスコア」を20獲得する。",
+                "name": "隠しステージ実績全収集",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fe37be6232a3d61198452b34b973ecf3.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506201",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point09",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506203",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506101",
+            "anchor": "Point11",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506205",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506102",
+            "anchor": "Point13",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506207",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506206",
+            "anchor": "Point15",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506210",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506209",
+            "anchor": "Point18",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506202",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point10",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506206",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506205",
+            "anchor": "Point14",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506209",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506208",
+            "anchor": "Point17",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506204",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506101",
+            "anchor": "Point12",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "愉悦度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506208",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506103",
+            "anchor": "Point16",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "愉悦度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506420",
+            "point_type": 4,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63f90db500ac04a30383dbd47062d4cc.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point22",
+            "remake": "愉悦スキル",
+            "skill_stages": [
+              {
+                "desc": "「シークレットスコア」を15獲得する。",
+                "name": "殿堂入り操作リプレイ",
+                "level": 10,
+                "remake": "愉悦スキル",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63f90db500ac04a30383dbd47062d4cc.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150620",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "999"
+              },
+              {
+                "desc": "ダメージを6回与える。1回ごとにランダムな敵単体に90%分の虚数属性の愉悦ダメージを与え、「SSSサプライボックス」が発動する固定確率を初期値にリセットする。",
+                "name": "崩壊級ダメージ実演",
+                "level": 10,
+                "remake": "愉悦スキル",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63f90db500ac04a30383dbd47062d4cc.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150621",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "999"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          }
+        ],
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8b785b8abeecc6181c55c6fc759c213e.png",
+        "element_id": 64,
+        "servant_detail": {
+          "servant_id": "0",
+          "servant_name": "",
+          "servant_icon": "",
+          "servant_properties": [],
+          "servant_skills": [],
+          "is_health_secret": false
+        },
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      },
+      {
+        "id": 1415,
+        "level": 80,
+        "name": "キュレネ",
+        "element": "ice",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1415@2x.png",
+        "equip": {
+          "id": 21054,
+          "level": 80,
+          "rank": 5,
+          "name": "物語をめくって",
+          "desc": "そよ風が揺らす麦の波の中を、少女は空白の手記を抱えながら歩く。\n\nエリュシオンの外にある、見知らぬはずだがどこか懐かしい町で、様々な仲間たちと出会い、歌のような夢のような旅が始まる……\n\n<i>「今度こそ、一緒に……」</i>\n麦畑の果てで、長く待ち続けていた少女は本を閉じ、「未来」へと誘うように手を差し伸べた——\n\n<i>「さあ、物語の新たなページをめくりましょう♪」</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a5d543091a4e8e6ae54875c23a23ca7.png",
+          "rarity": 4
+        },
+        "relics": [
+          {
+            "id": 61271,
+            "level": 15,
+            "pos": 1,
+            "name": "救世主の旅立ちのフード",
+            "desc": "伝説の救世主が雨風から身を守るために身に着けていたとされるフード。実際の服装は、吟遊詩人たちに語り継がれるものとは違ったかもしれない。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/28204a09da3ff488f8acfe36d3c7d976.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 27,
+              "value": "705",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "55",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "4.3%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "6.4%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61272,
+            "level": 15,
+            "pos": 2,
+            "name": "救世主の執剣グローブ",
+            "desc": "伝説の救世主がいばらの道を切り開いた時に身に着けていたとされるグローブ。実際の服装は、吟遊詩人たちに語り継がれるものとは違ったかもしれない。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e8bb74afc8d6e7f977b94839a59b06d1.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 29,
+              "value": "352",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "84",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 33,
+                "value": "8.6%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "5",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61273,
+            "level": 15,
+            "pos": 3,
+            "name": "救世主の託されたマント",
+            "desc": "伝説の救世主が刃を交える際に身に着けていたとされる戦衣。実際の服装は、吟遊詩人たちに語り継がれるものとは違ったかもしれない。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c8af7fa9a094546929f2e9e23d471a79.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 53,
+              "value": "64.8%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "33",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "4.3%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "9.0%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61274,
+            "level": 15,
+            "pos": 4,
+            "name": "救世主の開拓ブーツ",
+            "desc": "伝説の救世主が旅の途中で履いていたとされるブーツ。実際の服装は、吟遊詩人たちに語り継がれるものとは違ったかもしれない。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59bb71b5ccd5b2dc67dc0c39182c292f.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 51,
+              "value": "25",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "42",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 32,
+                "value": "8.2%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 59,
+                "value": "10.3%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63235,
+            "level": 15,
+            "pos": 5,
+            "name": "オンパロスの西風の果て",
+            "desc": "次元界オーブの中に封印された「紡がれた物語」の1章——「永遠の1ページ」。そこに書かれているのは花々の香りと、西風の温もり…そして開かれた終わりだった。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cb3a6508b96044481fc4a9721f3b6310.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 16,
+              "value": "38.8%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "57",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "14.5%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "2",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "5.1%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 63236,
+            "level": 15,
+            "pos": 6,
+            "name": "オンパロスの永遠なる詩篇",
+            "desc": "物語の終わりに、3千万を超える輪廻のデータが完全な詩篇となり、筆を執った者が刻んだ歳月は、銀河の記憶の中に、永遠に色褪せることなく残り続ける。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a236112d3de1e400b58ea2401e000849.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 32,
+              "value": "43.2%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "71",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 31,
+                "value": "38",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "9.7%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "4",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "id": 141501,
+            "pos": 1,
+            "name": "空白、\\n詩篇の始まり",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6b6f3ea06d32242569e36f18b6b8b22a.png",
+            "desc": "デミウルゴスが精霊スキル「『真我』に捧ぐ詩」を通じて「花と矢の舞曲」を発動する時、「追憶」を6層獲得する。なお、その回の攻撃のバウンド回数+12。",
+            "is_unlocked": false
+          },
+          {
+            "id": 141502,
+            "pos": 2,
+            "name": "映すは、\\n明日を描く十三の輝き",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f18bb3745094212c114b337c043b7b8.png",
+            "desc": "戦闘に入る時、追加で「追憶」を12層獲得する。異なる味方キャラ1名がデミウルゴスの精霊スキルによるバフ効果を獲得するたびに、味方が戦闘スキルの結界を通じて与える確定ダメージのダメージ倍率+6%、最大で+24%まで。",
+            "is_unlocked": false
+          },
+          {
+            "id": 141503,
+            "pos": 3,
+            "name": "あなたのために\\n紡がれた物語",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5d322d4d3d1999d7d5e3fd7f49b18d53.png",
+            "desc": "必殺技のLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。精霊スキルのLv.+1、最大Lv.10まで。",
+            "is_unlocked": false
+          },
+          {
+            "id": 141504,
+            "pos": 4,
+            "name": "笑顔で\\n次のページを綴って",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/81faae4c1f5ff3de1374bd88ce5de398.png",
+            "desc": "デミウルゴスが「花と矢の舞曲」を1回発動するたびに、今回の戦闘における精霊スキル「『真我』に捧ぐ詩」のバウンドダメージのダメージ倍率+6%、最大で24層累積できる。",
+            "is_unlocked": false
+          },
+          {
+            "id": 141505,
+            "pos": 5,
+            "name": "昨日の花園を\\n見つめて",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8a4aed869500241c8d6ff037ae24b632.png",
+            "desc": "戦闘スキルのLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。精霊天賦のLv.+1、最大Lv.10まで。",
+            "is_unlocked": false
+          },
+          {
+            "id": 141506,
+            "pos": 6,
+            "name": "記憶、小さなさざ波となって♪",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c77acc1d1ba2d00180e0c9b2bb2f125.png",
+            "desc": "キュレネが初めて必殺技を発動する時、味方全体の行動順を100%早める。デミウルゴスが精霊スキル「『真我』に捧ぐ詩」を通じて「花と矢の舞曲」を発動するたびに、今回の戦闘で発動した回数に応じて以下の効果を獲得する。\n1回：デミウルゴスがフィールドにいる時、敵全体の防御力-20%。\n2回以上：味方全体の行動順を24%早める。",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [
+          {
+            "property_type": 1,
+            "base": "2455",
+            "add": "3189",
+            "final": "5645"
+          },
+          {
+            "property_type": 2,
+            "base": "816",
+            "add": "480",
+            "final": "1297"
+          },
+          {
+            "property_type": 3,
+            "base": "979",
+            "add": "457",
+            "final": "1436"
+          },
+          {
+            "property_type": 4,
+            "base": "101",
+            "add": "59",
+            "final": "160"
+          },
+          {
+            "property_type": 5,
+            "base": "52.1%",
+            "add": "0.0%",
+            "final": "52.1%"
+          },
+          {
+            "property_type": 6,
+            "base": "158.5%",
+            "add": "0.0%",
+            "final": "158.5%"
+          },
+          {
+            "property_type": 16,
+            "base": "38.8%",
+            "add": "0.0%",
+            "final": "38.8%"
+          },
+          {
+            "property_type": 58,
+            "base": "10.3%",
+            "add": "0.0%",
+            "final": "10.3%"
+          },
+          {
+            "property_type": 71,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 7,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 9,
+            "base": "100.0%",
+            "add": "0.0%",
+            "final": "100.0%"
+          },
+          {
+            "property_type": 10,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 11,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          }
+        ],
+        "skills": [
+          {
+            "point_id": "1415001",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b4227156a02308a113cac6a7d370f55d.png",
+            "level": 4,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point01",
+            "remake": "通常攻撃",
+            "skill_stages": [
+              {
+                "desc": "「追憶」を1層獲得し、指定した敵単体にキュレネの最大HP40%分の氷属性ダメージを与える。",
+                "name": "さあ、希望の始まりよ！",
+                "level": 4,
+                "remake": "通常攻撃",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5f750932774aa0929feb4425070c0b29.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141501",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              },
+              {
+                "desc": "「追憶」を3層獲得する。指定した敵単体にキュレネの最大HP24%分の氷属性ダメージを与え、その後、敵全体にキュレネの最大HP24%分の氷属性ダメージを与える。\n「愛と明日へ向かって♪」はSPを回復できない。",
+                "name": "愛と明日へ向かって♪",
+                "level": 4,
+                "remake": "通常攻撃",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/04ce0ef466ff9ee4e78a612bc0fbca7e.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141508",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415002",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b2c6affe459f28e1cc6a5fb353bbabce.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point02",
+            "remake": "戦闘スキル",
+            "skill_stages": [
+              {
+                "desc": "「追憶」を3層獲得し、2ターン継続する結界を展開する。キュレネのターンが回ってくるたびに結界の継続時間-1ターン。結界が展開されている間、味方が敵にダメージを1回与えるたびに、追加で本来のダメージ24%分の確定ダメージを1回与える。キュレネが戦闘不能状態になった時、結界は解除される。",
+                "name": "未来の楽園よ、咲き誇れ",
+                "level": 10,
+                "remake": "戦闘スキル",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e893ee1e7a1b6d24ead20f7a6b5cde8d.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141502",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415003",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d749fc5075319e28df3f62cecf7d782.png",
+            "level": 9,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point03",
+            "remake": "必殺技",
+            "skill_stages": [
+              {
+                "desc": "記憶の精霊デミウルゴスを召喚し、即座に追加ターンを1ターン付与し、自身以外の味方それぞれの必殺技を発動可能にする。その後、「過去のさざ波」状態に入り、通常攻撃が「愛と明日へ向かって♪」に強化され、この強化通常攻撃のみ発動可能となる。キュレネとデミウルゴスの会心率+46%。戦闘スキルの結界を展開し、結界の継続時間を無制限にする。\nデミウルゴスの初期HPはキュレネの最大HP100%分となる。\n「詩の『。』と『∞』の誓約」は、1回の戦闘につき1回のみ発動可能。",
+                "name": "詩の「◦」と「∞」の誓約",
+                "level": 9,
+                "remake": "必殺技",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4de686da60b4e2af28d104f61980b20f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141503",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              },
+              {
+                "desc": "即座にデミウルゴスに追加ターンを1ターン付与する。",
+                "name": "初めましてを何度でも",
+                "level": 9,
+                "remake": "必殺技",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/87939b7fb500926aa7be0f87fcc1f9ff.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141514",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415004",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea387b80cf1a33d57794f0c7895f8a15.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point04",
+            "remake": "天賦",
+            "skill_stages": [
+              {
+                "desc": "戦闘開始時またはキュレネが行動した後、キュレネを除く任意状態の味方とその記憶の精霊は「未来」を獲得する。「未来」を持つ味方が行動する時、「未来」を消費してキュレネに「追憶」を1層付与する。キュレネは、「追憶」が24層に達すると必殺技を発動できるようになり、自身にあるデバフをすべて解除する。「過去のさざ波」状態中は、「追憶」が12層に達すると必殺技を発動できるようになる。また、「追憶」は最大で27層まで上限を超えて溜めることができる。キュレネがフィールド上にいる時、味方全体の与ダメージ+20.0%。",
+                "name": "みんなの願いよ、歌のように集え",
+                "level": 10,
+                "remake": "天賦",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/62133e354bea0047c919378319c14c90.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141504",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415007",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/08beb84b3f467c7ca8233d136d56977d.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point05",
+            "remake": "秘技",
+            "skill_stages": [
+              {
+                "desc": "秘技を使用した後、自身の周囲に30秒間継続する特殊領域を作り出す。特殊領域内にいる敵は「この瞬間を永遠に」状態になり、すべての行動を停止する。特殊領域内にいる味方キャラの移動速度+50%。継続時間内に戦闘に入ると、戦闘スキルの結界を展開する。味方が作り出した領域は1つまで存在できる。",
+                "name": "西風の果て、穏やかな永遠",
+                "level": 1,
+                "remake": "秘技",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c9c0982920bd7d95945e0105749236a5.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141507",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415101",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/91a3256ae9aa8716683b420fe6b8687f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point06",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "キュレネ以外の味方の記憶の精霊は、召喚された時に「未来」を獲得する。「未来」を持つ記憶の精霊は、行動時にキュレネに「追憶」を付与する際、自身が持つ「未来」を消費しない。",
+                "name": "記憶の浄き子",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/91a3256ae9aa8716683b420fe6b8687f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415102",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bd7bde53ca8be04cc8e32d75926904e.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point07",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "パーティにキュレネを除く黄金裔キャラまたは記憶の運命を歩むキャラが1名/2名/3名いる場合、キュレネは戦闘開始時に「追憶」を2/3/6層獲得する。",
+                "name": "歳月の旅人",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bd7bde53ca8be04cc8e32d75926904e.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415103",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6a8f2fc1ac555201a4717d96e832b0ae.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point08",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "キュレネの速度が180以上の場合、味方全体の与ダメージ+20%。なお、超過した速度1につき、キュレネとデミウルゴスの氷属性耐性貫通+2%、超過した速度は最大60までカウントされる。",
+                "name": "三相の因果",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6a8f2fc1ac555201a4717d96e832b0ae.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415201",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point09",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心ダメージ強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415203",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415201",
+            "anchor": "Point11",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心ダメージ強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415205",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415101",
+            "anchor": "Point13",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心ダメージ強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415207",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415102",
+            "anchor": "Point15",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心ダメージ強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415210",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415209",
+            "anchor": "Point18",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心ダメージ強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415202",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415201",
+            "anchor": "Point10",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415206",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415102",
+            "anchor": "Point14",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415209",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415208",
+            "anchor": "Point17",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415204",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415101",
+            "anchor": "Point12",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "HP強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415208",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415103",
+            "anchor": "Point16",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "HP強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          }
+        ],
+        "base_type": 8,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6525119666c56f5aa4ff61a74cff9210.png",
+        "element_id": 4,
+        "servant_detail": {
+          "servant_id": "11415",
+          "servant_name": "デミウルゴス",
+          "servant_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ac43a97ea82c35b987adbf79dbcd830f.png",
+          "servant_properties": [
+            {
+              "property_type": 1,
+              "base": "2455",
+              "add": "3189",
+              "final": "5645"
+            },
+            {
+              "property_type": 2,
+              "base": "816",
+              "add": "480",
+              "final": "1297"
+            },
+            {
+              "property_type": 3,
+              "base": "979",
+              "add": "457",
+              "final": "1436"
+            },
+            {
+              "property_type": 4,
+              "base": "0",
+              "add": "0",
+              "final": "0"
+            },
+            {
+              "property_type": 5,
+              "base": "52.1%",
+              "add": "0.0%",
+              "final": "52.1%"
+            },
+            {
+              "property_type": 6,
+              "base": "158.5%",
+              "add": "0.0%",
+              "final": "158.5%"
+            },
+            {
+              "property_type": 16,
+              "base": "38.8%",
+              "add": "0.0%",
+              "final": "38.8%"
+            },
+            {
+              "property_type": 58,
+              "base": "10.3%",
+              "add": "0.0%",
+              "final": "10.3%"
+            },
+            {
+              "property_type": 71,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            },
+            {
+              "property_type": 7,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            },
+            {
+              "property_type": 9,
+              "base": "100.0%",
+              "add": "0.0%",
+              "final": "100.0%"
+            },
+            {
+              "property_type": 10,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            },
+            {
+              "property_type": 11,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            }
+          ],
+          "servant_skills": [
+            {
+              "point_id": "1415301",
+              "point_type": 4,
+              "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/eae6e7e91757f017184053613de5f0ca.png",
+              "level": 6,
+              "is_activated": true,
+              "is_rank_work": false,
+              "pre_point": "0",
+              "anchor": "Point19",
+              "remake": "精霊スキル",
+              "skill_stages": [
+                {
+                  "desc": "敵全体にデミウルゴスの最大HP60%分の氷属性ダメージを与える。",
+                  "name": "花と矢の舞曲",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2bf07177e665cb3eeb8df73df0d94ddc.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141501",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                },
+                {
+                  "desc": "味方キャラ単体にバフを付与する。付与されたキャラが黄金裔の場合、そのキャラは<icon SpriteName=AvatarCyrene id=0 width=1 height=1>特殊効果を獲得する。\nバフを付与されるキャラが黄金裔ではない場合、そのキャラの与ダメージ+40%、2ターン継続。なお、この効果はバフを付与されたキャラの記憶の精霊にも適用される。",
+                  "name": "此の詩をすべての命に捧げる",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141502",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {
+                    "AvatarCyrene": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/10/17/534fa564293c081deb385339cf3103c9_3316832398114035216.png"
+                  },
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                }
+              ],
+              "special_point_type": "PointTypeXiLian",
+              "link_to_avatar_skills": [
+                {
+                  "desc": "キュレネが自身とデミウルゴスを除く、異なる味方1名から「追憶」を獲得するたびに、デミウルゴスが「花と矢の舞曲」を発動する時、さらに1ヒットをする。1ヒットごとに、ランダムな敵単体にデミウルゴスの最大HP60%分の氷属性ダメージを与える。キュレネが必殺技を発動した後、またはデミウルゴスが召喚された時、デミウルゴスに「物語」を1層付与する。「物語」が3層に達した時、デミウルゴスはすべての「物語」を消費して、即座に追加ターンを1ターン獲得し、自動で「花と矢の舞曲」を発動する。",
+                  "name": "「真我」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141526",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1415",
+                    "name": "キュレネ"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "戦闘終了まで有効。\nファイノンに発動した後、ファイノンは「火種」を6個獲得し、かつ変身時に「不滅の炎」を獲得する。変身時、「火種」が12個を超えた場合、超過した「火種」1個につき、カスライナの会心ダメージ+12%、最大+72%。「不滅の炎」を持つ時、カスライナの会心率+16.0%。カスライナの追加ターンがすべて終了した後、変身は解除されず、カスライナの追加ターンをすべて再獲得し、「壊傷」を4層獲得する。追加ターンが回ってきた時、カスライナは残りHP15%分のHPを消費する。攻撃を行った後に付加ダメージを5回与え、1回ごとにランダムな敵単体にカスライナの攻撃力10.0%分の炎属性付加ダメージを与える。",
+                  "name": "「世負い」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141521",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1408",
+                    "name": "ファイノン"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1回有効。\nアナイクスに発動する時、SPを1回復し、アナイクスを即座に行動させる。同時に、アナイクスの戦闘スキルのヒット数+3、1ターン継続。アナイクスが次に通常攻撃、戦闘スキルを発動する時に「真知」を獲得する。「真知」：すべての「知恵」の運命を歩むキャラの攻撃力+60%、与える戦闘スキルダメージ+40%、アナイクスの次のターンが回って来る時まで継続。",
+                  "name": "「理性」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141518",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1405",
+                    "name": "アナイクス"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1回有効。\nアグライアに発動する時、アグライアは「浪漫」を獲得し、同時に「ラフトラ」の精霊天賦による速度アップ効果の層数が即座に最大になる。アグライアまたはラフトラが攻撃を行った後、「浪漫」を消費してEPを70回復する。アグライアとラフトラが与えるダメージ+72%、敵の防御力を36%無視し、アグライアが「至高の姿」を解除するまで継続。",
+                  "name": "「浪漫」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141514",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1402",
+                    "name": "アグライア"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1回有効。\nモーディスに発動する時、モーディスに付与された行動制限系デバフをすべて解除する。モーディスが「血の報復」状態の場合、チャージを消費せずに自動で「神を殺め神となる」を1回発動する。この攻撃のモーディスの会心ダメージ+200%。発動前にターゲットが倒された場合、新たに登場した敵に発動する。また、モーディスが「血の報復」状態ではない場合、モーディスの行動順を100%早める。",
+                  "name": "「紛争」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141516",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1404",
+                    "name": "モーディス"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "戦闘終了まで有効。\nキャストリスに発動する時、「新蕾」が上限を超えられるようになる、最大200%まで。死竜を召喚する時、上限を超えた分の「新蕾」をすべて消費する。消費された超過分の「新蕾」1%につき、今回召喚した死竜が天賦「幽墟奪略の晦翼」の効果を発動する時のダメージ倍率+0.24%、召喚された時にフィールドにいる敵の数が2体以下の場合、さらにダメージ倍率+0.48%。",
+                  "name": "「生と死」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141517",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1407",
+                    "name": "キャストリス"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "戦闘終了まで有効。\nサフェルに発動する時、サフェルの与ダメージ+36%、「お得意様」状態の敵の防御力-20%、「お得意様」状態以外の敵の防御力-12%。",
+                  "name": "「詭術」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141520",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1406",
+                    "name": "サフェル"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "戦闘終了まで有効。\nトリビーに発動する時、トリビーが与えるダメージは敵の防御力を12%無視する。トリビーが追加攻撃で自身の結界の付加ダメージを与える時、追加で付加ダメージを1回与える。",
+                  "name": "「門と道」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141515",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1403",
+                    "name": "トリビー"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "戦闘終了まで有効。\nケリュドラに発動した後、「軍功」を持つキャラの会心ダメージ+30%。奇襲終了後、ケリュドラはチャージを1獲得する。",
+                  "name": "「法」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141523",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1412",
+                    "name": "ケリュドラ"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "戦闘終了まで有効。\n長夜月に発動した後、「長夜」が精霊スキル「露のように儚い夢」を発動する時、与ダメージ+18%。長夜月は戦闘スキル/必殺技を発動した後、追加で「憶質」を1獲得する。また、戦闘スキルによる会心ダメージアップ効果が、さらに長夜月の会心ダメージ12%分アップする。",
+                  "name": "「歳月」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141524",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1413",
+                    "name": "長夜月"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "デミウルゴスが精霊スキルを発動する時、ヒアンシーは「『天空』に捧ぐ詩」を2層獲得する。ヒアンシーに発動する時、ヒアンシーのEPを24回復する。ヒアンシーが「『天空』に捧ぐ詩」を持っている状態で治癒を行う時、イカルンの精霊スキルにカウントされる累計治癒量がアップする。アップする数値はその回の治癒量の72%分となる。ヒアンシーは戦闘スキル/必殺技を発動した後、「『天空』に捧ぐ詩」を1層消費する。",
+                  "name": "「天空」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141519",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1409",
+                    "name": "ヒアンシー"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1回有効。\nセイレンスに発動する時、セイレンスは「暖流」を獲得する。セイレンスが攻撃を行った後、「暖流」を消費し、自身のEPを60回復する。この戦闘で、セイレンスの与えるダメージ+120%。また、セイレンスが通常攻撃/戦闘スキルで敵を攻撃した後、攻撃を受けた敵に付与されているすべての持続ダメージ系デバフが、即座に本来のダメージ60%/80%分のダメージを発生させる。",
+                  "name": "「海洋」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141522",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1410",
+                    "name": "セイレンス"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "デミウルゴスが精霊スキルを発動する時、丹恒・騰荒は「『大地』に捧ぐ詩」を獲得し、「龍霊」が次に行う3回の攻撃は、「同袍」が持つバリアの耐久値80%分、かつ対応する属性の付加ダメージを与える。丹恒・騰荒が「『大地』に捧ぐ詩」を所持している時、「同袍」の与ダメージ+24.0%。丹恒・騰荒に発動する時、「龍霊」の行動順を100％早める。「龍霊」は次の行動時に丹恒・騰荒の必殺技の強化効果を獲得する。付与するバリアの耐久値は本来の150%分で、丹恒・騰荒の必殺技による強化効果が継続する行動可能回数を消費しない。",
+                  "name": "「大地」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141525",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1414",
+                    "name": "丹恒・騰荒"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "戦闘終了まで有効。\n開拓者・記憶に発動する時、開拓者・記憶の攻撃力がデミウルゴスの最大HP16%分アップし、開拓者・記憶の会心率がデミウルゴスの会心率72%分アップする。この効果はミュリオンにも適用される。この戦闘で、開拓者・記憶が強化通常攻撃を発動した後、デミウルゴスは即座に追加ターンを1ターン獲得し、自動で「花と矢の舞曲」を発動する。発動前にターゲットが倒された場合、新たに登場した敵に対して発動する。",
+                  "name": "「創世」に捧ぐ詩",
+                  "level": 6,
+                  "remake": "精霊スキル",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141513",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "8007",
+                    "name": "sora"
+                  },
+                  "linked_skill_id": "1141502"
+                }
+              ]
+            },
+            {
+              "point_id": "1415302",
+              "point_type": 4,
+              "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7b33276a476d48cf8bc5bee7bdf745d6.png",
+              "level": 6,
+              "is_activated": true,
+              "is_rank_work": false,
+              "pre_point": "0",
+              "anchor": "Point20",
+              "remake": "精霊天賦",
+              "skill_stages": [
+                {
+                  "desc": "「デミウルゴス」の速度は0に固定され、アクションバーにも表示されず、フィールドにいる時は場外状態とみなされる。キュレネのHP割合が変動する時、デミウルゴスのHP割合もそれに応じて変動する。デミウルゴスがフィールド上にいる場合、キュレネとデミウルゴスの最大HP+24%。デミウルゴスがスキルを発動した後、自身にあるすべての持続効果の継続時間-1ターン。",
+                  "name": "すべての過去で待つ",
+                  "level": 6,
+                  "remake": "精霊天賦",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2713d4a0a940c6921f22779cb3afb69d.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141503",
+                  "special_point_type": "PointTypeNormal",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                },
+                {
+                  "desc": "デミウルゴスが召喚された時、味方全体の行動制限系デバフを解除する。",
+                  "name": "「こんにちは、世界♪」",
+                  "level": 6,
+                  "remake": "精霊天賦",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2713d4a0a940c6921f22779cb3afb69d.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141505",
+                  "special_point_type": "PointTypeNormal",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                }
+              ],
+              "special_point_type": "PointTypeNormal",
+              "link_to_avatar_skills": []
+            }
+          ],
+          "is_health_secret": false
+        },
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      },
+      {
+        "id": 1502,
+        "level": 80,
+        "name": "爻光",
+        "element": "physical",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1502@2x.png",
+        "equip": {
+          "id": 21064,
+          "level": 80,
+          "rank": 5,
+          "name": "タケタケ冒険記",
+          "desc": "<i>「ミッシュルーム、火花の秘境へようこそ～♥」</i>\n<i>「丹タケ、しかめっ面はやめて、笑って！」</i>\n<i>「グレイノコ、火花に見惚れちゃったの？最高だね！」</i>\n<i>「チュンノコ——美味しそうだから、君に決めたよ～」</i>\n\nさあ、逃げ回って。人の欲望は抜け出せないウサギの穴——\nさあ、笑って。きらびやかな世界の一員になるの——\n\n<i>「君だけの特別番組…『誰もがかわいい火花になれる』へようこそ！」</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png",
+          "rarity": 4
+        },
+        "relics": [
+          {
+            "id": 61301,
+            "level": 15,
+            "pos": 1,
+            "name": "卜者の演算玉兆",
+            "desc": "竟天が身に着けていた玉兆。人の力では天命に抗えないと悟った彼は、これを用いて絶えず未来を占った。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1d879fed4e91e27a28516f9455208322.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 27,
+              "value": "705",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "16",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "5.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 31,
+                "value": "38",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61302,
+            "level": 15,
+            "pos": 2,
+            "name": "卜者の機巧義手",
+            "desc": "タラサの戦場で片腕を失った竟天が、己のために作り上げた義手。それは彼の卜占のように、冷たく、そして正確無比であった。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a42d973db0e4d973da92249638e08e7b.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 29,
+              "value": "352",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "5.1%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 59,
+                "value": "11.6%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 31,
+                "value": "38",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61303,
+            "level": 15,
+            "pos": 3,
+            "name": "卜者の観天星袍",
+            "desc": "玉殿の太卜司の道袍。主に厳かな儀式で着用される。あまり袖を通す機会がないため、今なお新品のように見える。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3c513ff02dc35d9d5d00e5967660b6da.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 52,
+              "value": "32.4%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "61",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "13.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "2",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "11.6%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61304,
+            "level": 15,
+            "pos": 4,
+            "name": "卜者の飛躍雲靴",
+            "desc": "竟天が作った雲靴。彼はこれを履いて戦場を飛び回りながら、情報収集をした。現在は後世に伝えるべく、玉殿の太卜司に陳列されている。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea5e3ee974910940b3e22ffa87ebc49e.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 51,
+              "value": "25",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "21",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "16.8%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 59,
+                "value": "5.1%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63175,
+            "level": 15,
+            "pos": 5,
+            "name": "ルサカの水に朽ちた蒼都",
+            "desc": "次元界の中に封装されているのは海洋世界ルサカ、水没した都市である。ここは海面が絶えず上昇を続け、最後には都市全体が海に沈んだ。船員たちを乗せた巨大な「ステイトシップ」だけが、次の航海の場所を求めて海上を進んでいる。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90bf9d871aeaeb1de8e6ea1834335f30.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 12,
+              "value": "38.8%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "33",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 29,
+                "value": "16",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "18.1%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 63176,
+            "level": 15,
+            "pos": 6,
+            "name": "ルサカの双生航路",
+            "desc": "果てしない水平線に残る薄い痕跡でも、この静寂を破るには十分だろう。航路は船員たちの歴史を運び、水の妖精は水路で希望を追い求める。",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/36b71aff3544dde84b6bca109d0c2fce.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 54,
+              "value": "19.4%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "71",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 32,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "id": 150201,
+            "pos": 1,
+            "name": "玉落つる処、\\n満ち満ちる笑み",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bb1788fd415d0d3f22f529c0f4fed7cf.png",
+            "desc": "必殺技で発動するアッハの追加ターンに固定でカウントされる爆笑ネタの数が40個までアップする。味方が愉悦ダメージを与える時、敵の防御力を20%無視する。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150202,
+            "pos": 2,
+            "name": "目無き飛箭、\\n青き羽を瞳とす",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ddd5e282e76731b899693be43af8b8f7.png",
+            "desc": "結界が展開されている間、味方全体の速度+12%、愉悦度がさらに+16%。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150203,
+            "pos": 3,
+            "name": "十方の世界、\\n光は符中に映ゆ",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4778331e8575547cf61c0b3f9c67544f.png",
+            "desc": "戦闘スキルのLv.+2、最大Lv.15まで。通常攻撃のLv.+1、最大Lv.10まで。愉悦スキルのLv.+1、最大Lv.15まで。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150204,
+            "pos": 4,
+            "name": "絹糸の如き命数、\\n拈みて羽で彩る",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a9628bf76f4691f267451f4542a5010.png",
+            "desc": "爻光の必殺技で発動するアッハの追加ターンで、味方が与える愉悦スキルダメージは本来のダメージの150%分になる。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150205,
+            "pos": 5,
+            "name": "瓔珞で飾る、\\n琉璃の如き身",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f1520936ff78242a8d632c2e75029cb.png",
+            "desc": "必殺技のLv.+2、最大Lv.15まで。天賦のLv.+2、最大Lv.15まで。愉悦スキルのLv.+1、最大Lv.15まで。",
+            "is_unlocked": false
+          },
+          {
+            "id": 150206,
+            "pos": 6,
+            "name": "手繰り寄せる糸、\\n天星が架くる虹",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3720770994bff031502394a1ec31a4e6.png",
+            "desc": "味方全体の愉悦ダメージが25%上笑する。爻光の愉悦スキルのダメージ倍率が本来の100%分アップする。",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [
+          {
+            "property_type": 1,
+            "base": "2088",
+            "add": "892",
+            "final": "2981"
+          },
+          {
+            "property_type": 2,
+            "base": "941",
+            "add": "407",
+            "final": "1349"
+          },
+          {
+            "property_type": 3,
+            "base": "1051",
+            "add": "279",
+            "final": "1331"
+          },
+          {
+            "property_type": 4,
+            "base": "101",
+            "add": "77",
+            "final": "178"
+          },
+          {
+            "property_type": 5,
+            "base": "64.5%",
+            "add": "0.0%",
+            "final": "64.5%"
+          },
+          {
+            "property_type": 6,
+            "base": "107.6%",
+            "add": "0.0%",
+            "final": "107.6%"
+          },
+          {
+            "property_type": 12,
+            "base": "38.8%",
+            "add": "0.0%",
+            "final": "38.8%"
+          },
+          {
+            "property_type": 58,
+            "base": "16.8%",
+            "add": "0.0%",
+            "final": "16.8%"
+          },
+          {
+            "property_type": 71,
+            "base": "30.0%",
+            "add": "0.0%",
+            "final": "30.0%"
+          },
+          {
+            "property_type": 7,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 9,
+            "base": "124.4%",
+            "add": "0.0%",
+            "final": "124.4%"
+          },
+          {
+            "property_type": 10,
+            "base": "3.8%",
+            "add": "0.0%",
+            "final": "3.8%"
+          },
+          {
+            "property_type": 11,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          }
+        ],
+        "skills": [
+          {
+            "point_id": "1502001",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6b35fdcfb8b30cf1b8b8b377c592692d.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point01",
+            "remake": "通常攻撃",
+            "skill_stages": [
+              {
+                "desc": "指定した敵単体に爻光の攻撃力45%分の物理属性ダメージを与え、隣接する敵に爻光の攻撃力15%分の物理属性ダメージを与える。通常攻撃のEPの回復量が30までアップする。",
+                "name": "孔雀の矢羽根、幸いを招く嚆矢",
+                "level": 1,
+                "remake": "通常攻撃",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3ef3afb9eaf5d10bc18eaba17f7cba5d.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150201",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502002",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bfc6b7b5d0b17dc878d45ed87dd7b34c.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point02",
+            "remake": "戦闘スキル",
+            "skill_stages": [
+              {
+                "desc": "3ターン継続する結界を展開する。爻光のターンが回ってくるたびに結界の継続時間-1ターン。結界が展開されている間、味方全体の愉悦度を、爻光の愉悦度の20.0%分アップさせる。爻光が通常攻撃、戦闘スキルを発動した後、爆笑ネタを3個獲得する。",
+                "name": "十方に光映ゆ、万法を明かさん",
+                "level": 10,
+                "remake": "戦闘スキル",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4ec7b5c6401a015c6b8eec55df6d92ff.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150202",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502003",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/80411b3877731b50e7cff436d644f2c7.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point03",
+            "remake": "必殺技",
+            "skill_stages": [
+              {
+                "desc": "爆笑ネタを5個獲得する。アッハは爆笑ネタが固定で20個カウントされる追加ターンを即座に1ターン獲得する。なお、このターンでは爆笑ネタが消費されない。また、味方全体の全属性耐性貫通+20.0%、3ターン継続。",
+                "name": "霓裳に鉄の羽、六爻はすべて吉",
+                "level": 10,
+                "remake": "必殺技",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b9b54e67cb5fc9b0a4ae7cc231f6c9af.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150203",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502004",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/44b1c44f462be6d250c7ff69dc579e1d.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point04",
+            "remake": "天賦",
+            "skill_stages": [
+              {
+                "desc": "爻光が「爆笑の褒美」を持つ時、以下の効果を獲得する。\n味方が攻撃を行った後「大吉大利」効果を発動する。\n「大吉大利」：攻撃が命中したランダムな敵単体に追加で20.0%分の対応する属性の愉悦ダメージを1回与える。また、その回の攻撃でSPを消費した場合、さらに「大吉大利」の効果を1回発動する。\n「大吉大利」の効果を発動する時、攻撃者の愉悦度が爻光より低い場合、その回の愉悦ダメージは爻光の愉悦度で計算される。\n「大吉大利」の効果は攻撃を1回発動したと見なされない。",
+                "name": "千の光を開き、遍く観自在なり",
+                "level": 10,
+                "remake": "天賦",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/273b01dee7f4bbb4e0b05e5c445dbf75.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150204",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502007",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e8ef842fabcb760e0d7df26c5a1a5cde.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point05",
+            "remake": "秘技",
+            "skill_stages": [
+              {
+                "desc": "秘技を使用した後、次の戦闘開始時に戦闘スキルを自動で1回発動する。この発動ではSPを消費しない。爻光がパーティにいる場合、オブジェクトを破壊すると即座に「吉運一封」を獲得する。1週間ごとに最大で8個獲得できる。",
+                "name": "移りゆく時光、何をか忌むべき",
+                "level": 1,
+                "remake": "秘技",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5899004371454bf5cfd64043a3c74066.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150207",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502101",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0210e1bfbfe82873a2a5bbd71a52bc94.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point06",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "爻光の速度が120以上の時、自身の愉悦度+30%。なお、超過した速度1につき、さらに自身の愉悦度+1%。超過した速度は最大200までカウントされる。",
+                "name": "羽開きの礼",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0210e1bfbfe82873a2a5bbd71a52bc94.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502102",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f72fcfee277af8b5c1d9ba0f9d5aaacf.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point07",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "自身の会心ダメージ+60%。愉悦スキルを発動した後、SPを1回復する。",
+                "name": "満ち足りたひと時",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f72fcfee277af8b5c1d9ba0f9d5aaacf.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502103",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/131967e2a778a09343730f9eae525f3a.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point08",
+            "remake": "追加能力",
+            "skill_stages": [
+              {
+                "desc": "爻光が「爆笑の褒美」を獲得する時、その継続時間+1ターン。",
+                "name": "集う好運",
+                "level": 1,
+                "remake": "追加能力",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/131967e2a778a09343730f9eae525f3a.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502201",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point09",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502203",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502101",
+            "anchor": "Point11",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502205",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502102",
+            "anchor": "Point13",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502207",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502206",
+            "anchor": "Point15",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502210",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502209",
+            "anchor": "Point18",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "会心率強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502202",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point10",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502206",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502205",
+            "anchor": "Point14",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502209",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502208",
+            "anchor": "Point17",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "速度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502204",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502101",
+            "anchor": "Point12",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "愉悦度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502208",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502103",
+            "anchor": "Point16",
+            "remake": "ステータスボーナス",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "愉悦度強化",
+                "level": 1,
+                "remake": "ステータスボーナス",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502420",
+            "point_type": 4,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/863df408614bcd94c45703251d3e0bb6.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point22",
+            "remake": "愉悦スキル",
+            "skill_stages": [
+              {
+                "desc": "敵全体に「凶星の囁き」状態を付与し、3ターン継続。「凶星の囁き」状態の敵の受けるダメージ+16.0%。敵全体に100%分の物理属性の愉悦ダメージを与えた後、ランダムな敵単体に20%分の物理属性の愉悦ダメージを5回与える。",
+                "name": "君に卦を贈る、天を染める銀花",
+                "level": 10,
+                "remake": "愉悦スキル",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/863df408614bcd94c45703251d3e0bb6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150220",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "116"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          }
+        ],
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a319ea7b8113901a1ae2d473b620ba4.png",
+        "element_id": 1,
+        "servant_detail": {
+          "servant_id": "0",
+          "servant_name": "",
+          "servant_icon": "",
+          "servant_properties": [],
+          "servant_skills": [],
+          "is_health_secret": false
+        },
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      }
+    ],
+    "equip_wiki": {
+      "20013": "https://wiki.hoyolab.com/pc/hsr/entry/43",
+      "23057": "https://wiki.hoyolab.com/pc/hsr/entry/5218",
+      "21011": "https://wiki.hoyolab.com/pc/hsr/entry/55",
+      "21019": "https://wiki.hoyolab.com/pc/hsr/entry/594",
+      "21000": "https://wiki.hoyolab.com/pc/hsr/entry/44",
+      "21005": "https://wiki.hoyolab.com/pc/hsr/entry/49",
+      "22001": "https://wiki.hoyolab.com/pc/hsr/entry/1596",
+      "21008": "https://wiki.hoyolab.com/pc/hsr/entry/52",
+      "21006": "https://wiki.hoyolab.com/pc/hsr/entry/50",
+      "20020": "https://wiki.hoyolab.com/pc/hsr/entry/602",
+      "21054": "https://wiki.hoyolab.com/pc/hsr/entry/3888",
+      "21010": "https://wiki.hoyolab.com/pc/hsr/entry/54",
+      "23012": "https://wiki.hoyolab.com/pc/hsr/entry/74",
+      "22003": "https://wiki.hoyolab.com/pc/hsr/entry/3167",
+      "24006": "https://wiki.hoyolab.com/pc/hsr/entry/5008",
+      "21025": "https://wiki.hoyolab.com/pc/hsr/entry/600",
+      "20019": "https://wiki.hoyolab.com/pc/hsr/entry/605",
+      "24002": "https://wiki.hoyolab.com/pc/hsr/entry/78",
+      "21014": "https://wiki.hoyolab.com/pc/hsr/entry/589",
+      "23046": "https://wiki.hoyolab.com/pc/hsr/entry/3901",
+      "21046": "https://wiki.hoyolab.com/pc/hsr/entry/2954",
+      "20014": "https://wiki.hoyolab.com/pc/hsr/entry/601",
+      "23040": "https://wiki.hoyolab.com/pc/hsr/entry/3698",
+      "21001": "https://wiki.hoyolab.com/pc/hsr/entry/45",
+      "21035": "https://wiki.hoyolab.com/pc/hsr/entry/1928",
+      "21018": "https://wiki.hoyolab.com/pc/hsr/entry/593",
+      "23005": "https://wiki.hoyolab.com/pc/hsr/entry/72",
+      "21004": "https://wiki.hoyolab.com/pc/hsr/entry/48",
+      "24005": "https://wiki.hoyolab.com/pc/hsr/entry/3574",
+      "21016": "https://wiki.hoyolab.com/pc/hsr/entry/591",
+      "22007": "https://wiki.hoyolab.com/pc/hsr/entry/5220",
+      "23024": "https://wiki.hoyolab.com/pc/hsr/entry/2370",
+      "21017": "https://wiki.hoyolab.com/pc/hsr/entry/592",
+      "21026": "https://wiki.hoyolab.com/pc/hsr/entry/58",
+      "23060": "https://wiki.hoyolab.com/pc/hsr/entry/6574",
+      "21042": "https://wiki.hoyolab.com/pc/hsr/entry/1935",
+      "21003": "https://wiki.hoyolab.com/pc/hsr/entry/47",
+      "24000": "https://wiki.hoyolab.com/pc/hsr/entry/76",
+      "23002": "https://wiki.hoyolab.com/pc/hsr/entry/69",
+      "21012": "https://wiki.hoyolab.com/pc/hsr/entry/56",
+      "24004": "https://wiki.hoyolab.com/pc/hsr/entry/2648",
+      "21013": "https://wiki.hoyolab.com/pc/hsr/entry/57",
+      "21020": "https://wiki.hoyolab.com/pc/hsr/entry/595",
+      "21064": "https://wiki.hoyolab.com/pc/hsr/entry/4777",
+      "21015": "https://wiki.hoyolab.com/pc/hsr/entry/590",
+      "21051": "https://wiki.hoyolab.com/pc/hsr/entry/3328"
+    },
+    "relic_wiki": {
+      "61151": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "61271": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "63136": "https://wiki.hoyolab.com/pc/hsr/entry/2373",
+      "61042": "https://wiki.hoyolab.com/pc/hsr/entry/141",
+      "61134": "https://wiki.hoyolab.com/pc/hsr/entry/1236",
+      "61242": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "61262": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61204": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "61211": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "61141": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "63246": "https://wiki.hoyolab.com/pc/hsr/entry/4069",
+      "61124": "https://wiki.hoyolab.com/pc/hsr/entry/148",
+      "61304": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61272": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "63166": "https://wiki.hoyolab.com/pc/hsr/entry/2651",
+      "63106": "https://wiki.hoyolab.com/pc/hsr/entry/1235",
+      "61294": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "63116": "https://wiki.hoyolab.com/pc/hsr/entry/1599",
+      "61024": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "63115": "https://wiki.hoyolab.com/pc/hsr/entry/1599",
+      "61184": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "61031": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "61084": "https://wiki.hoyolab.com/pc/hsr/entry/145",
+      "63096": "https://wiki.hoyolab.com/pc/hsr/entry/1238",
+      "61332": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "63175": "https://wiki.hoyolab.com/pc/hsr/entry/3064",
+      "63086": "https://wiki.hoyolab.com/pc/hsr/entry/137",
+      "63206": "https://wiki.hoyolab.com/pc/hsr/entry/3565",
+      "61021": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "61333": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "63225": "https://wiki.hoyolab.com/pc/hsr/entry/3904",
+      "61181": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "61104": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "61254": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "63025": "https://wiki.hoyolab.com/pc/hsr/entry/144",
+      "63255": "https://wiki.hoyolab.com/pc/hsr/entry/5012",
+      "61261": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61154": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "63145": "https://wiki.hoyolab.com/pc/hsr/entry/2372",
+      "61274": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "61172": "https://wiki.hoyolab.com/pc/hsr/entry/1925",
+      "61291": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61101": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "61043": "https://wiki.hoyolab.com/pc/hsr/entry/141",
+      "61252": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "61194": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "61283": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "61061": "https://wiki.hoyolab.com/pc/hsr/entry/133",
+      "61314": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "61041": "https://wiki.hoyolab.com/pc/hsr/entry/141",
+      "61302": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61273": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "61131": "https://wiki.hoyolab.com/pc/hsr/entry/1236",
+      "61152": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "63125": "https://wiki.hoyolab.com/pc/hsr/entry/1598",
+      "61212": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "61161": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "61193": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "61224": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "63146": "https://wiki.hoyolab.com/pc/hsr/entry/2372",
+      "61123": "https://wiki.hoyolab.com/pc/hsr/entry/148",
+      "61033": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "61143": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "63176": "https://wiki.hoyolab.com/pc/hsr/entry/3064",
+      "61243": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "61182": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "63235": "https://wiki.hoyolab.com/pc/hsr/entry/4068",
+      "61201": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "61251": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "61281": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "63076": "https://wiki.hoyolab.com/pc/hsr/entry/143",
+      "63196": "https://wiki.hoyolab.com/pc/hsr/entry/3566",
+      "61253": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "61142": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "63046": "https://wiki.hoyolab.com/pc/hsr/entry/151",
+      "63195": "https://wiki.hoyolab.com/pc/hsr/entry/3566",
+      "61234": "https://wiki.hoyolab.com/pc/hsr/entry/3342",
+      "61213": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "61313": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "63265": "https://wiki.hoyolab.com/pc/hsr/entry/5009",
+      "63156": "https://wiki.hoyolab.com/pc/hsr/entry/2650",
+      "61102": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "63245": "https://wiki.hoyolab.com/pc/hsr/entry/4069",
+      "63185": "https://wiki.hoyolab.com/pc/hsr/entry/3059",
+      "61233": "https://wiki.hoyolab.com/pc/hsr/entry/3342",
+      "63026": "https://wiki.hoyolab.com/pc/hsr/entry/144",
+      "61153": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "61221": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61222": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61132": "https://wiki.hoyolab.com/pc/hsr/entry/1236",
+      "61293": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61334": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "63186": "https://wiki.hoyolab.com/pc/hsr/entry/3059",
+      "63126": "https://wiki.hoyolab.com/pc/hsr/entry/1598",
+      "63236": "https://wiki.hoyolab.com/pc/hsr/entry/4068",
+      "61034": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "61292": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61244": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "63205": "https://wiki.hoyolab.com/pc/hsr/entry/3565",
+      "63155": "https://wiki.hoyolab.com/pc/hsr/entry/2650",
+      "63075": "https://wiki.hoyolab.com/pc/hsr/entry/143",
+      "61202": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "61223": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61214": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "63105": "https://wiki.hoyolab.com/pc/hsr/entry/1235",
+      "61164": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "61103": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "63256": "https://wiki.hoyolab.com/pc/hsr/entry/5012",
+      "61203": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "61032": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "61303": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61192": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "61113": "https://wiki.hoyolab.com/pc/hsr/entry/138",
+      "61022": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "61163": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "61284": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "61062": "https://wiki.hoyolab.com/pc/hsr/entry/133",
+      "61183": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "61311": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "63045": "https://wiki.hoyolab.com/pc/hsr/entry/151",
+      "63165": "https://wiki.hoyolab.com/pc/hsr/entry/2651",
+      "61191": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "61162": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "61144": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "63085": "https://wiki.hoyolab.com/pc/hsr/entry/137",
+      "63226": "https://wiki.hoyolab.com/pc/hsr/entry/3904",
+      "61264": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61241": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "61263": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61312": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "61282": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "61023": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "61091": "https://wiki.hoyolab.com/pc/hsr/entry/136",
+      "63266": "https://wiki.hoyolab.com/pc/hsr/entry/5009",
+      "63135": "https://wiki.hoyolab.com/pc/hsr/entry/2373",
+      "61301": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "63095": "https://wiki.hoyolab.com/pc/hsr/entry/1238",
+      "61331": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "61133": "https://wiki.hoyolab.com/pc/hsr/entry/1236"
+    },
+    "property_info": {
+      "55": {
+        "property_type": 55,
+        "name": "治癒量",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "治癒量",
+        "property_name_filter": "治癒量"
+      },
+      "51": {
+        "property_type": 51,
+        "name": "速度",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "速度",
+        "property_name_filter": "速度"
+      },
+      "71": {
+        "property_type": 71,
+        "name": "愉悦度",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b3ad10e2da687ac5a0e878ec502ce29d.png",
+        "property_name_relic": "愉悦度",
+        "property_name_filter": "愉悦度"
+      },
+      "34": {
+        "property_type": 34,
+        "name": "防御力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "防御力",
+        "property_name_filter": "防御力割合"
+      },
+      "39": {
+        "property_type": 39,
+        "name": "氷属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c68892c96352aa3b1476087d03a38515.png",
+        "property_name_relic": "氷属性耐性",
+        "property_name_filter": "氷属性耐性"
+      },
+      "32": {
+        "property_type": 32,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP割合"
+      },
+      "20": {
+        "property_type": 20,
+        "name": "風属性ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/73d6d43b5f0c07247fc0dce3a66c6392.png",
+        "property_name_relic": "風属性ダメージ",
+        "property_name_filter": "風属性ダメージ"
+      },
+      "23": {
+        "property_type": 23,
+        "name": "量子属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/952b200030acc5927392f1ff07706253.png",
+        "property_name_relic": "量子属性耐性",
+        "property_name_filter": "量子属性耐性"
+      },
+      "2": {
+        "property_type": 2,
+        "name": "攻撃力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "攻撃力",
+        "property_name_filter": "攻撃力"
+      },
+      "57": {
+        "property_type": 57,
+        "name": "効果抵抗",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c6b41bb1adbb71a7414e53f338229210.png",
+        "property_name_relic": "効果抵抗",
+        "property_name_filter": "効果抵抗"
+      },
+      "24": {
+        "property_type": 24,
+        "name": "虚数属性ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ec04f1a25d474d2c475067330bdd4377.png",
+        "property_name_relic": "虚数属性ダメージ",
+        "property_name_filter": "虚数属性ダメージ"
+      },
+      "61": {
+        "property_type": 61,
+        "name": "",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3304e6332f3f84b930bd98412dc3ab0f.png",
+        "property_name_relic": "",
+        "property_name_filter": ""
+      },
+      "16": {
+        "property_type": 16,
+        "name": "氷属性ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9d6f727d7bc63a34850961a457ed58c.png",
+        "property_name_relic": "氷属性ダメージ",
+        "property_name_filter": "氷属性ダメージ"
+      },
+      "5": {
+        "property_type": 5,
+        "name": "会心率",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afbf7ddf0b4ce3d7b3eaa5768965e3e6.png",
+        "property_name_relic": "会心率",
+        "property_name_filter": "会心率"
+      },
+      "12": {
+        "property_type": 12,
+        "name": "物理属性ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f3808925a65777aa1b11222c3465acef.png",
+        "property_name_relic": "物理属性ダメージ",
+        "property_name_filter": "物理属性ダメージ"
+      },
+      "40": {
+        "property_type": 40,
+        "name": "雷属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf89a76793529830aef228973a4f170f.png",
+        "property_name_relic": "雷属性耐性",
+        "property_name_filter": "雷属性耐性"
+      },
+      "36": {
+        "property_type": 36,
+        "name": "受ける治癒量+#1[f1]%",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "治癒量",
+        "property_name_filter": "治癒量"
+      },
+      "29": {
+        "property_type": 29,
+        "name": "攻撃力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "攻撃力",
+        "property_name_filter": "攻撃力"
+      },
+      "9": {
+        "property_type": 9,
+        "name": "EP回復効率",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce0e1c1ac6056e6c017f5ebe55e9fb96.png",
+        "property_name_relic": "EP回復効率",
+        "property_name_filter": "EP回復効率"
+      },
+      "58": {
+        "property_type": 58,
+        "name": "撃破特効",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0b00d76a8c76abb2aafadb58e756122.png",
+        "property_name_relic": "撃破特効",
+        "property_name_filter": "撃破特効"
+      },
+      "11": {
+        "property_type": 11,
+        "name": "効果抵抗",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c6b41bb1adbb71a7414e53f338229210.png",
+        "property_name_relic": "効果抵抗",
+        "property_name_filter": "効果抵抗"
+      },
+      "26": {
+        "property_type": 26,
+        "name": "基礎HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "基礎HP+#1[i]",
+        "property_name_filter": "基礎HP+#1[i]"
+      },
+      "19": {
+        "property_type": 19,
+        "name": "雷属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf89a76793529830aef228973a4f170f.png",
+        "property_name_relic": "雷属性耐性",
+        "property_name_filter": "雷属性耐性"
+      },
+      "8": {
+        "property_type": 8,
+        "name": "",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/00f5289d696473f77d18f0087f52a17b.png",
+        "property_name_relic": "",
+        "property_name_filter": ""
+      },
+      "41": {
+        "property_type": 41,
+        "name": "風属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89483128c316d22980a2497f9c3ab7ce.png",
+        "property_name_relic": "風属性耐性",
+        "property_name_filter": "風属性耐性"
+      },
+      "60": {
+        "property_type": 60,
+        "name": "最大EP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/addc7cf4e63c801c2b0b6b54a771a044.png",
+        "property_name_relic": "最大EP",
+        "property_name_filter": "最大EP"
+      },
+      "42": {
+        "property_type": 42,
+        "name": "量子属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/952b200030acc5927392f1ff07706253.png",
+        "property_name_relic": "量子属性耐性",
+        "property_name_filter": "量子属性耐性"
+      },
+      "13": {
+        "property_type": 13,
+        "name": "物理属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce2cc597b81b324e478b095b4fc7b030.png",
+        "property_name_relic": "物理属性耐性",
+        "property_name_filter": "物理属性耐性"
+      },
+      "7": {
+        "property_type": 7,
+        "name": "治癒量",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "治癒量",
+        "property_name_filter": "治癒量"
+      },
+      "14": {
+        "property_type": 14,
+        "name": "炎属性ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9947c4d6db753ef82ff03c5bd704d06c.png",
+        "property_name_relic": "炎属性ダメージ",
+        "property_name_filter": "炎属性ダメージ"
+      },
+      "52": {
+        "property_type": 52,
+        "name": "会心率",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afbf7ddf0b4ce3d7b3eaa5768965e3e6.png",
+        "property_name_relic": "会心率",
+        "property_name_filter": "会心率"
+      },
+      "43": {
+        "property_type": 43,
+        "name": "虚数属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/955d392a57fc99bfc76d434a54459c01.png",
+        "property_name_relic": "虚数属性耐性",
+        "property_name_filter": "虚数属性耐性"
+      },
+      "25": {
+        "property_type": 25,
+        "name": "虚数属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/955d392a57fc99bfc76d434a54459c01.png",
+        "property_name_relic": "虚数属性耐性",
+        "property_name_filter": "虚数属性耐性"
+      },
+      "56": {
+        "property_type": 56,
+        "name": "効果命中",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bf3458ad6e9fa982363f37f658177eff.png",
+        "property_name_relic": "効果命中",
+        "property_name_filter": "効果命中"
+      },
+      "21": {
+        "property_type": 21,
+        "name": "風属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89483128c316d22980a2497f9c3ab7ce.png",
+        "property_name_relic": "風属性耐性",
+        "property_name_filter": "風属性耐性"
+      },
+      "3": {
+        "property_type": 3,
+        "name": "防御力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "防御力",
+        "property_name_filter": "防御力"
+      },
+      "35": {
+        "property_type": 35,
+        "name": "速度",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "速度",
+        "property_name_filter": "速度"
+      },
+      "37": {
+        "property_type": 37,
+        "name": "物理属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce2cc597b81b324e478b095b4fc7b030.png",
+        "property_name_relic": "物理属性耐性",
+        "property_name_filter": "物理属性耐性"
+      },
+      "38": {
+        "property_type": 38,
+        "name": "炎属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/72716b6437676a82fdc271e2ce8c1e4d.png",
+        "property_name_relic": "炎属性耐性",
+        "property_name_filter": "炎属性耐性"
+      },
+      "28": {
+        "property_type": 28,
+        "name": "基礎攻撃力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "基礎攻撃力+#1[i]",
+        "property_name_filter": "基礎攻撃力+#1[i]"
+      },
+      "54": {
+        "property_type": 54,
+        "name": "EP回復効率",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce0e1c1ac6056e6c017f5ebe55e9fb96.png",
+        "property_name_relic": "EP回復効率",
+        "property_name_filter": "EP回復効率"
+      },
+      "33": {
+        "property_type": 33,
+        "name": "攻撃力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "攻撃力",
+        "property_name_filter": "攻撃力割合"
+      },
+      "59": {
+        "property_type": 59,
+        "name": "撃破特効",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0b00d76a8c76abb2aafadb58e756122.png",
+        "property_name_relic": "撃破特効",
+        "property_name_filter": "撃破特効"
+      },
+      "15": {
+        "property_type": 15,
+        "name": "炎属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/72716b6437676a82fdc271e2ce8c1e4d.png",
+        "property_name_relic": "炎属性耐性",
+        "property_name_filter": "炎属性耐性"
+      },
+      "31": {
+        "property_type": 31,
+        "name": "防御力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "防御力",
+        "property_name_filter": "防御力"
+      },
+      "22": {
+        "property_type": 22,
+        "name": "量子属性ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c627b8c72978778956e2a96493a6a7e.png",
+        "property_name_relic": "量子属性ダメージ",
+        "property_name_filter": "量子属性ダメージ"
+      },
+      "30": {
+        "property_type": 30,
+        "name": "基礎防御力",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "基礎防御力+#1[i]",
+        "property_name_filter": "基礎防御力+#1[i]"
+      },
+      "53": {
+        "property_type": 53,
+        "name": "会心ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9d49914beb5673edcf3b1056e8da9984.png",
+        "property_name_relic": "会心ダメージ",
+        "property_name_filter": "会心ダメージ"
+      },
+      "18": {
+        "property_type": 18,
+        "name": "雷属性ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f4e2e9499c7b4cd4b0445c5db6ed54a.png",
+        "property_name_relic": "雷属性ダメージ",
+        "property_name_filter": "雷属性ダメージ"
+      },
+      "10": {
+        "property_type": 10,
+        "name": "効果命中",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bf3458ad6e9fa982363f37f658177eff.png",
+        "property_name_relic": "効果命中",
+        "property_name_filter": "効果命中"
+      },
+      "27": {
+        "property_type": 27,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP"
+      },
+      "72": {
+        "property_type": 72,
+        "name": "愉悦度",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b3ad10e2da687ac5a0e878ec502ce29d.png",
+        "property_name_relic": "愉悦度",
+        "property_name_filter": "愉悦度"
+      },
+      "4": {
+        "property_type": 4,
+        "name": "速度",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "速度",
+        "property_name_filter": "速度"
+      },
+      "17": {
+        "property_type": 17,
+        "name": "氷属性耐性",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c68892c96352aa3b1476087d03a38515.png",
+        "property_name_relic": "氷属性耐性",
+        "property_name_filter": "氷属性耐性"
+      },
+      "6": {
+        "property_type": 6,
+        "name": "会心ダメージ",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9d49914beb5673edcf3b1056e8da9984.png",
+        "property_name_relic": "会心ダメージ",
+        "property_name_filter": "会心ダメージ"
+      },
+      "1": {
+        "property_type": 1,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP"
+      }
+    },
+    "recommend_property": {
+      "1313": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1315": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1105": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1511": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8005": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1206": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51,
+          59
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1508": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1415": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1014": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8004": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1006": {
+        "recommend_relic_properties": [
+          51,
+          56,
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1405": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1224": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1106": {
+        "recommend_relic_properties": [
+          51,
+          56,
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8002": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1414": {
+        "recommend_relic_properties": [
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1013": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8001": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1505": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1510": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1203": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1509": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1221": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1506": {
+        "recommend_relic_properties": [
+          51,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1207": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1312": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1212": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1009": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1321": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1513": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1205": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1309": {
+        "recommend_relic_properties": [
+          33,
+          29,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1301": {
+        "recommend_relic_properties": [
+          51,
+          59,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1002": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1504": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1202": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1102": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1208": {
+        "recommend_relic_properties": [
+          32,
+          34,
+          57,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1406": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          53,
+          52
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1204": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1004": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1108": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1306": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1302": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1401": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1209": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1305": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1213": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1403": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1413": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1402": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1112": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1404": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1211": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1003": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1220": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1501": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1314": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1222": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1201": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1503": {
+        "recommend_relic_properties": [
+          34,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1512": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1005": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1304": {
+        "recommend_relic_properties": [
+          34,
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1502": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1408": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1107": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1214": {
+        "recommend_relic_properties": [
+          59,
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8006": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1217": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8010": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8003": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1507": {
+        "recommend_relic_properties": [
+          32,
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1111": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          59,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1210": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8009": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1410": {
+        "recommend_relic_properties": [
+          56,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1015": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1310": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8007": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1104": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          56,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1225": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1109": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1001": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          56,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1215": {
+        "recommend_relic_properties": [
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1110": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1008": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1412": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1303": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1101": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1218": {
+        "recommend_relic_properties": [
+          56,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1307": {
+        "recommend_relic_properties": [
+          33,
+          56,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1308": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1407": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1103": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1223": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1409": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1317": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8008": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      }
+    },
+    "relic_properties": [
+      {
+        "property_type": 27,
+        "modify_property_type": 1
+      },
+      {
+        "property_type": 32,
+        "modify_property_type": 1
+      },
+      {
+        "property_type": 29,
+        "modify_property_type": 2
+      },
+      {
+        "property_type": 33,
+        "modify_property_type": 2
+      },
+      {
+        "property_type": 31,
+        "modify_property_type": 3
+      },
+      {
+        "property_type": 34,
+        "modify_property_type": 3
+      },
+      {
+        "property_type": 51,
+        "modify_property_type": 4
+      },
+      {
+        "property_type": 52,
+        "modify_property_type": 5
+      },
+      {
+        "property_type": 53,
+        "modify_property_type": 6
+      },
+      {
+        "property_type": 59,
+        "modify_property_type": 58
+      },
+      {
+        "property_type": 56,
+        "modify_property_type": 10
+      },
+      {
+        "property_type": 57,
+        "modify_property_type": 11
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "groups": [
+      {
+        "schedule_id": 3022,
+        "begin_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 16,
+          "hour": 4,
+          "minute": 0
+        },
+        "end_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 28,
+          "hour": 4,
+          "minute": 0
+        },
+        "status": "Running",
+        "name_mi18n": "Navigator's Netherveil",
+        "upper_boss": {
+          "id": 501402404,
+          "name_mi18n": "The Long-Suffering Conductor",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5b4e5573ba0ba1b87ea511be06e9a11b.png"
+        },
+        "lower_boss": {
+          "id": 401403604,
+          "name_mi18n": "Guide of Withering and Decay",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/09c3957e62953e991dd23cf37a2c2f8f.png"
+        },
+        "tierce_boss": {
+          "id": 302401304,
+          "name_mi18n": "Silver Knight of Virtuous Gallantry",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/27eecf3f3a96d5317bf0c8a4fe20ae14.png"
+        }
+      },
+      {
+        "schedule_id": 3021,
+        "begin_time": {
+          "year": 2026,
+          "month": 10,
+          "day": 5,
+          "hour": 4,
+          "minute": 0
+        },
+        "end_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 16,
+          "hour": 4,
+          "minute": 0
+        },
+        "status": "End",
+        "name_mi18n": "Dominance of Oblivion",
+        "upper_boss": {
+          "id": 200401404,
+          "name_mi18n": "Soulhook Sovereign",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/22166b7c8ec2388b429f1fca0a86c1c0.png"
+        },
+        "lower_boss": {
+          "id": 406401204,
+          "name_mi18n": "Arbiter of the Lost Abyss",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/733d30a11d1ac9ab74e312b9dd834cb5.png"
+        },
+        "tierce_boss": {
+          "id": 203401404,
+          "name_mi18n": "Fulminating Wolflord",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2d3a54b02537bff4981b4b5bdbde81a8.png"
+        }
+      }
+    ],
+    "star_num": 9,
+    "max_floor": "Navigator's Netherveil: Difficulty 3",
+    "battle_num": 2,
+    "has_data": true,
+    "all_floor_detail": [
+      {
+        "name": "Navigator's Netherveil: Difficulty 3",
+        "star_num": "3",
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 12,
+            "day": 2,
+            "hour": 3,
+            "minute": 38
+          },
+          "avatars": [
+            {
+              "id": 1506,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+              "rarity": 5,
+              "element": "imaginary",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1502,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+              "rarity": 5,
+              "element": "physical",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1501,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab0b766e268e20f04eb3de01ddb3a7fe.png",
+              "rarity": 5,
+              "element": "fire",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1503,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e4f4f43ce84bb003020fc10617ac0ad7.png",
+              "rarity": 5,
+              "element": "ice",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ],
+          "buff": {
+            "id": 3111094,
+            "name_mi18n": "Magic Time",
+            "desc_mi18n": "At the start of battle, when there are 1/2/3/4 Elation character(s) in the team, increases the Elation of all allies by 10%/20%/30%/60%.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4cf8fa22bf908218d3962bbee4fc3264.png"
+          },
+          "score": "3886",
+          "boss_defeated": true
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 12,
+            "day": 2,
+            "hour": 3,
+            "minute": 41
+          },
+          "avatars": [
+            {
+              "id": 1407,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b7dea9c2b8349691fa59112ce2d8afed.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1409,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca21363b272d3e84f84acfce33f1ec63.png",
+              "rarity": 5,
+              "element": "wind",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1415,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+              "rarity": 5,
+              "element": "ice",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1413,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ed43753eeb5dab4c198e48e693623d4b.png",
+              "rarity": 5,
+              "element": "ice",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ],
+          "buff": {
+            "id": 3111065,
+            "name_mi18n": "Unstoppable Force",
+            "desc_mi18n": "DMG dealt by memosprites ignores 20% of the target's DEF.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7f08daeb4a53eebd2dbfc3aa43561ae4.png"
+          },
+          "score": "3879",
+          "boss_defeated": true
+        },
+        "maze_id": 30223,
+        "is_fast": false,
+        "last_update_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 2,
+          "hour": 3,
+          "minute": 41
+        },
+        "node_3": null,
+        "extra_star_num": "0",
+        "is_tierce": false
+      },
+      {
+        "name": "Navigator's Netherveil: Difficulty 2",
+        "star_num": "3",
+        "node_1": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "node_2": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "maze_id": 30222,
+        "is_fast": true,
+        "last_update_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 2,
+          "hour": 3,
+          "minute": 42
+        },
+        "node_3": null,
+        "extra_star_num": "0",
+        "is_tierce": false
+      },
+      {
+        "name": "Navigator's Netherveil: Difficulty 1",
+        "star_num": "3",
+        "node_1": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "node_2": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "maze_id": 30221,
+        "is_fast": true,
+        "last_update_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 2,
+          "hour": 3,
+          "minute": 42
+        },
+        "node_3": null,
+        "extra_star_num": "0",
+        "is_tierce": false
+      }
+    ],
+    "max_floor_id": 30223,
+    "extra_star_num": 0
+  }
+}

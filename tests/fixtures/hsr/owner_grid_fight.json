@@ -1,0 +1,477 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "grid_fight_brief": {
+      "division": {
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e073f583384e314af4e37631dfaa5215.png",
+        "level": "6",
+        "name_with_num": "Amethyst Gold 1",
+        "name": "Amethyst Gold",
+        "is_promotion": false,
+        "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/dd1fcb954955a034c5c643c9d72505a5_18923603638085616.png"
+      },
+      "season_level": "11",
+      "weekly_score_cur": "0",
+      "weekly_score_max": "18000",
+      "unlocked": true,
+      "has_played": true,
+      "handbook_progress": "0",
+      "trait_progress": "0",
+      "quest_cur": "0",
+      "quest_max": "91",
+      "history_season_list": [
+        {
+          "season_id": "2",
+          "season_level": "11",
+          "division_level": "6",
+          "division_name": "Amethyst Gold 1",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e073f583384e314af4e37631dfaa5215.png",
+          "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/dd1fcb954955a034c5c643c9d72505a5_18923603638085616.png"
+        },
+        {
+          "season_id": "1",
+          "season_level": "156",
+          "division_level": "9",
+          "division_name": "Wealth Creator 5",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/49306905f73b61ead04f8f0bcfddebc8.png",
+          "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/a630ce44c09d740dc6a0858ef59c3cd6_2696949732456711778.png"
+        }
+      ]
+    },
+    "grid_fight_archive_list": [
+      {
+        "archive_type": "ArchiveTypeNormal",
+        "brief": {
+          "archive_time": "2026-12-07 00:32:49",
+          "archive_time_ts": "1796574769",
+          "archive_rank": "GridFightArchiveRankSSS",
+          "remain_hp": "100",
+          "total_coin": "295",
+          "lineup_coin": "84",
+          "division": {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1fe44bff053fe7f96d3b92d3d9c1105f.png",
+            "level": "5",
+            "name_with_num": "Ice Titanium 1",
+            "name": "Ice Titanium",
+            "is_promotion": false,
+            "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/5139632f86c2e0913f6be4f203033328_8387260770577038181.png"
+          }
+        },
+        "lineup": {
+          "front_roles": [
+            {
+              "role_id": "140202",
+              "avatar_id": "1402",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d4a0c32763d9e5c454e71176da8cf320.png",
+              "star": "1",
+              "rarity": "5",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030101",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/75f2ba8d7f9d9fd4beb1309a9f060dab.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Anti-Grav Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4289"
+                },
+                {
+                  "equip_id": "47030105",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8062d67c8e001ce6821d4e51f2bda45d.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Anti-Spiral Step",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10810"
+                },
+                {
+                  "equip_id": "35030107",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d19f69950f14c11cb7555c4099aeee33.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Light Speed Propeller",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4295"
+                }
+              ],
+              "pos": "1",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Aglaea",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4261"
+            },
+            {
+              "role_id": "141302",
+              "avatar_id": "1413",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ed43753eeb5dab4c198e48e693623d4b.png",
+              "star": "1",
+              "rarity": "1",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "35030407",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8388a68ba2dcc8947bae134d120f52c4.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Victory Banner",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4313"
+                },
+                {
+                  "equip_id": "35030607",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0c672d61c8aebb0854da49b2d0f19a8f.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Flash Grenade",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4320"
+                },
+                {
+                  "equip_id": "350206",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9b02aed91d3bc347d1be851303b51b8e.png",
+                  "category": "GridFightEquipCategoryBasic",
+                  "name": "Batch Produced Armor",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4286"
+                }
+              ],
+              "pos": "2",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Evernight",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4271"
+            },
+            {
+              "role_id": "131302",
+              "avatar_id": "1313",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png",
+              "star": "3",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "35030407",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8388a68ba2dcc8947bae134d120f52c4.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Victory Banner",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4313"
+                },
+                {
+                  "equip_id": "35030203",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/259d2a8781b9a846c2160e5a944a21ee.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Weapon Master",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4298"
+                },
+                {
+                  "equip_id": "47030108",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6be41b7ac9b412eea6e6b52f608c2e8a.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Starfaring Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10824"
+                }
+              ],
+              "pos": "3",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Sunday",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4256"
+            },
+            {
+              "role_id": "140502",
+              "avatar_id": "1405",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fcaa1665d421ee95eea0497f28c2c65b.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a05af9d6345d9a5403e6a1284963365.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Firestorm Surge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4290"
+                },
+                {
+                  "equip_id": "47030202",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2eb35e810c7b36dc345d35312d74dae0.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Starcleaver Blade",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4297"
+                }
+              ],
+              "pos": "4",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Anaxa",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4264"
+            }
+          ],
+          "back_roles": [
+            {
+              "role_id": "121202",
+              "avatar_id": "1212",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d97e43268e8f78589c7f58ba0a51f01d.png",
+              "star": "3",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "35030204",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/539daecac0ee9a130364170a1a31cc4e.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "High-frequency Chainsaw",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4299"
+                },
+                {
+                  "equip_id": "47030303",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1a3bc6928f4c4a6c67fecbcf126e92df.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Orbital Railgun",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4304"
+                }
+              ],
+              "pos": "5",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Jingliu",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4237"
+            },
+            {
+              "role_id": "140602",
+              "avatar_id": "1406",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cae9e8f5f45473fd4a5bd9bba4c2e404.png",
+              "star": "2",
+              "rarity": "3",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "35130999",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/449ab883e08c823a4909c78c45e79de0.png",
+                  "category": "",
+                  "name": "Coin of Whimsy",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10791"
+                },
+                {
+                  "equip_id": "355200402",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24696f2f0dfbcb50e601bd79716fbc15.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Combo Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10801"
+                }
+              ],
+              "pos": "6",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Cipher",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4265"
+            },
+            {
+              "role_id": "141202",
+              "avatar_id": "1412",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/003ee3bf807e38c3ca56ce456ed3f84f.png",
+              "star": "2",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "35030206",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce6ea6766ab751aadc84e9dfbed5b887.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Confidence Injector",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4301"
+                },
+                {
+                  "equip_id": "47030103",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2458d70d8ba22895f2f392697c084f11.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Electromagnetic Catapult",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4291"
+                }
+              ],
+              "pos": "7",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Cerydra",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4270"
+            },
+            {
+              "role_id": "140902",
+              "avatar_id": "1409",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca21363b272d3e84f84acfce33f1ec63.png",
+              "star": "2",
+              "rarity": "4",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "355200402",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24696f2f0dfbcb50e601bd79716fbc15.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Combo Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10801"
+                },
+                {
+                  "equip_id": "355200902",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8c1488bfb8137d3339f5b421d0422e06.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Energy Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4382"
+                },
+                {
+                  "equip_id": "355100502",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4143a7449570ed1c79eafc81a39013ea.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Trailblaze Silver Rail Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10798"
+                }
+              ],
+              "pos": "8",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Hyacine",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4268"
+            }
+          ],
+          "portal_list": [
+            {
+              "portal_id": "2209",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0624afd90eaca474f4de9c2d6c5f14d1.png",
+              "name": "Combo Index Funds",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10881"
+            }
+          ],
+          "augment_list": [
+            {
+              "augment_id": "200301",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b425f5b649c6fa23371dfbf459f619c1.png",
+              "name": "Gas Station",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4431"
+            },
+            {
+              "augment_id": "340101",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9a0cc7635d4fb9b0aa95020d27d5a998.png",
+              "name": "Social Network",
+              "quality": "3",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/11099"
+            },
+            {
+              "augment_id": "302701",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/dab0da91b09cccbb68fa38a8bf76345e.png",
+              "name": "Holiday Giftbox",
+              "quality": "3",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4594"
+            }
+          ],
+          "trait_list": [
+            {
+              "trait_id": "200402",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3306c48f615c29c427be9ffc5c8abe16.png",
+              "trait_count": "7",
+              "trait_name": "Combo",
+              "quality": "2",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10885"
+            },
+            {
+              "trait_id": "100202",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/55ced9b489792a141d4288903315d1e7.png",
+              "trait_count": "5",
+              "trait_name": "Beast Garden",
+              "quality": "1",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10890"
+            },
+            {
+              "trait_id": "100502",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3960bd6e5d75f938bf31c041da55dbed.png",
+              "trait_count": "2",
+              "trait_name": "Trailblaze Silver Rail",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10892"
+            },
+            {
+              "trait_id": "200602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9ca54424af8db57fa98fc29a079c4b14.png",
+              "trait_count": "2",
+              "trait_name": "Summon",
+              "quality": "0",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10886"
+            }
+          ],
+          "damage_list": [
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140202",
+              "damage": "309470048.2320746"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "121202",
+              "damage": "215836450.44853085"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140602",
+              "damage": "17600794.44536124"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "100202",
+              "damage": "11524800.004526973"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140502",
+              "damage": "9388662.128299877"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140902",
+              "damage": "4619857.117607016"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "141302",
+              "damage": "829517.5440261248"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "100502",
+              "damage": "686000.0008840114"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "141202",
+              "damage": "10"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "131302",
+              "damage": "0"
+            }
+          ],
+          "spot_light_list": [
+            {
+              "spot_light_id": "100415",
+              "role_id": "140502",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/392cacb2d20ff740cb2f23cbb1fd41d9.png",
+              "name": "Skill Elite",
+              "desc": "This character gains 30% DMG Amplification and 50% Skill DMG Amplification.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fcaa1665d421ee95eea0497f28c2c65b.png"
+            },
+            {
+              "spot_light_id": "110303",
+              "role_id": "131302",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59b62a377e80f0fab971abe8ac7c5121.png",
+              "name": "Spiritual Motivator",
+              "desc": "This character gains a 20% SPD Amplification. After this character takes action, increases the ally squad's DMG Amplification by 3%, stackable up to 99 times.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "current_stamina": 289,
+    "max_stamina": 300,
+    "stamina_recover_time": 3724,
+    "stamina_full_ts": 1796660175,
+    "accepted_epedition_num": 0,
+    "total_expedition_num": 4,
+    "expeditions": [],
+    "current_train_score": 100,
+    "max_train_score": 500,
+    "current_rogue_score": 0,
+    "max_rogue_score": 18000,
+    "weekly_cocoon_cnt": 2,
+    "weekly_cocoon_limit": 3,
+    "current_reserve_stamina": 1812,
+    "is_reserve_stamina_full": false,
+    "rogue_tourn_weekly_unlocked": true,
+    "rogue_tourn_weekly_max": 1000,
+    "rogue_tourn_weekly_cur": 0,
+    "current_ts": 1796656451,
+    "rogue_tourn_exp_is_full": false,
+    "grid_fight_weekly_cur": 0,
+    "grid_fight_weekly_max": 18000,
+    "period_score": 0,
+    "period_max_score": 18000
+  }
+}

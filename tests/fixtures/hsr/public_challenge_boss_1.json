@@ -1,0 +1,450 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "groups": [
+      {
+        "schedule_id": 3022,
+        "begin_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 16,
+          "hour": 4,
+          "minute": 0
+        },
+        "end_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 28,
+          "hour": 4,
+          "minute": 0
+        },
+        "status": "Running",
+        "name_mi18n": "Navigator's Netherveil",
+        "upper_boss": {
+          "id": 501402404,
+          "name_mi18n": "The Long-Suffering Conductor",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5b4e5573ba0ba1b87ea511be06e9a11b.png"
+        },
+        "lower_boss": {
+          "id": 401403604,
+          "name_mi18n": "Guide of Withering and Decay",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/09c3957e62953e991dd23cf37a2c2f8f.png"
+        },
+        "tierce_boss": {
+          "id": 302401304,
+          "name_mi18n": "Silver Knight of Virtuous Gallantry",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/27eecf3f3a96d5317bf0c8a4fe20ae14.png"
+        }
+      },
+      {
+        "schedule_id": 3021,
+        "begin_time": {
+          "year": 2026,
+          "month": 10,
+          "day": 5,
+          "hour": 4,
+          "minute": 0
+        },
+        "end_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 16,
+          "hour": 4,
+          "minute": 0
+        },
+        "status": "End",
+        "name_mi18n": "Dominance of Oblivion",
+        "upper_boss": {
+          "id": 200401404,
+          "name_mi18n": "Soulhook Sovereign",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/22166b7c8ec2388b429f1fca0a86c1c0.png"
+        },
+        "lower_boss": {
+          "id": 406401204,
+          "name_mi18n": "Arbiter of the Lost Abyss",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/733d30a11d1ac9ab74e312b9dd834cb5.png"
+        },
+        "tierce_boss": {
+          "id": 203401404,
+          "name_mi18n": "Fulminating Wolflord",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2d3a54b02537bff4981b4b5bdbde81a8.png"
+        }
+      }
+    ],
+    "star_num": 12,
+    "max_floor": "Navigator's Netherveil: Difficulty 4",
+    "battle_num": 10,
+    "has_data": true,
+    "all_floor_detail": [
+      {
+        "name": "Navigator's Netherveil: Difficulty 4Starward Mode",
+        "star_num": "4",
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 11,
+            "day": 18,
+            "hour": 23,
+            "minute": 53
+          },
+          "avatars": [
+            {
+              "id": 1506,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+              "rarity": 5,
+              "element": "imaginary",
+              "rank": 2,
+              "is_return_assist": false
+            },
+            {
+              "id": 1502,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+              "rarity": 5,
+              "element": "physical",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1511,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1208,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f11f74d25e7c8dcc95d60f91007c2b47.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ],
+          "buff": {
+            "id": 3111095,
+            "name_mi18n": "Empire of Wealth",
+            "desc_mi18n": "When the character in position 1 in the lineup uses an Elation Skill, merrymakes by 20% and gains 10 Punchline.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/abda54c7706eecb27c3c663f9b15b36e.png"
+          },
+          "score": "3732",
+          "boss_defeated": true
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 11,
+            "day": 19,
+            "hour": 0,
+            "minute": 2
+          },
+          "avatars": [
+            {
+              "id": 1014,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b5490082dd82024dc2194a8982f5e8e9.png",
+              "rarity": 5,
+              "element": "wind",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1006,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1a61dcc9634f8d126bf74b8fcf66d9a7.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 1,
+              "is_return_assist": false
+            },
+            {
+              "id": 1509,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/478d0c98d516a5351ecd77fe47a4f143.png",
+              "rarity": 5,
+              "element": "lightning",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1217,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1c8a30abb7eb57db444267f6ad67f8ae.png",
+              "rarity": 5,
+              "element": "wind",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ],
+          "buff": {
+            "id": 3111067,
+            "name_mi18n": "Unstoppable Momentum",
+            "desc_mi18n": "When a character uses Ultimate, increases their Weakness Break Efficiency by 100% and increases CRIT DMG by 40%, lasting for 3 turn(s).",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2cd95cf7b3435dc3dc14957838759f96.png"
+          },
+          "score": "3234",
+          "boss_defeated": true
+        },
+        "maze_id": 30224,
+        "is_fast": false,
+        "last_update_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 19,
+          "hour": 0,
+          "minute": 12
+        },
+        "node_3": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 11,
+            "day": 19,
+            "hour": 0,
+            "minute": 12
+          },
+          "avatars": [
+            {
+              "id": 1510,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/45fe4333169df99705ab6cd332d7e174.png",
+              "rarity": 5,
+              "element": "fire",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1313,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png",
+              "rarity": 5,
+              "element": "imaginary",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1306,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1414,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c9600b365645aa69b58d991fb3e31e4.png",
+              "rarity": 5,
+              "element": "physical",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ],
+          "buff": {
+            "id": 3111092,
+            "name_mi18n": "Land of Fertility",
+            "desc_mi18n": "Increases Skill and Ultimate DMG dealt by all allies by 30%, and additionally increases Skill and Ultimate DMG dealt by the 1st character in the lineup by 30%.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/14d99c981df91a8ba012fca7b18e1928.png"
+          },
+          "score": "3375",
+          "boss_defeated": true
+        },
+        "extra_star_num": "1",
+        "is_tierce": true
+      },
+      {
+        "name": "Navigator's Netherveil: Difficulty 3",
+        "star_num": "3",
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 11,
+            "day": 18,
+            "hour": 23,
+            "minute": 40
+          },
+          "avatars": [
+            {
+              "id": 1506,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+              "rarity": 5,
+              "element": "imaginary",
+              "rank": 2,
+              "is_return_assist": false
+            },
+            {
+              "id": 1502,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+              "rarity": 5,
+              "element": "physical",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1511,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1208,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f11f74d25e7c8dcc95d60f91007c2b47.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ],
+          "buff": {
+            "id": 3111094,
+            "name_mi18n": "Magic Time",
+            "desc_mi18n": "At the start of battle, when there are 1/2/3/4 Elation character(s) in the team, increases the Elation of all allies by 10%/20%/30%/60%.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4cf8fa22bf908218d3962bbee4fc3264.png"
+          },
+          "score": "3889",
+          "boss_defeated": true
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 11,
+            "day": 18,
+            "hour": 23,
+            "minute": 37
+          },
+          "avatars": [
+            {
+              "id": 1014,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b5490082dd82024dc2194a8982f5e8e9.png",
+              "rarity": 5,
+              "element": "wind",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1006,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1a61dcc9634f8d126bf74b8fcf66d9a7.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 1,
+              "is_return_assist": false
+            },
+            {
+              "id": 1509,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/478d0c98d516a5351ecd77fe47a4f143.png",
+              "rarity": 5,
+              "element": "lightning",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1217,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1c8a30abb7eb57db444267f6ad67f8ae.png",
+              "rarity": 5,
+              "element": "wind",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ],
+          "buff": {
+            "id": 3111067,
+            "name_mi18n": "Unstoppable Momentum",
+            "desc_mi18n": "When a character uses Ultimate, increases their Weakness Break Efficiency by 100% and increases CRIT DMG by 40%, lasting for 3 turn(s).",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2cd95cf7b3435dc3dc14957838759f96.png"
+          },
+          "score": "3716",
+          "boss_defeated": true
+        },
+        "maze_id": 30223,
+        "is_fast": false,
+        "last_update_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 18,
+          "hour": 23,
+          "minute": 40
+        },
+        "node_3": null,
+        "extra_star_num": "0",
+        "is_tierce": false
+      },
+      {
+        "name": "Navigator's Netherveil: Difficulty 2",
+        "star_num": "3",
+        "node_1": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "node_2": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "maze_id": 30222,
+        "is_fast": true,
+        "last_update_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 18,
+          "hour": 23,
+          "minute": 40
+        },
+        "node_3": null,
+        "extra_star_num": "0",
+        "is_tierce": false
+      },
+      {
+        "name": "Navigator's Netherveil: Difficulty 1",
+        "star_num": "3",
+        "node_1": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "node_2": {
+          "challenge_time": null,
+          "avatars": [],
+          "buff": null,
+          "score": "0",
+          "boss_defeated": false
+        },
+        "maze_id": 30221,
+        "is_fast": true,
+        "last_update_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 18,
+          "hour": 23,
+          "minute": 40
+        },
+        "node_3": null,
+        "extra_star_num": "0",
+        "is_tierce": false
+      }
+    ],
+    "max_floor_id": 30224,
+    "extra_star_num": 1
+  }
+}

@@ -1,0 +1,2182 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "grid_fight_brief": {
+      "division": {
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab34d583959b2084dae77435bbeaf97b.png",
+        "level": "8",
+        "name_with_num": "Monarch of Capital 9",
+        "name": "Monarch of Capital",
+        "is_promotion": false,
+        "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/361d65aa173eebfb7ca66ff1c650f5e8_6527502103160845229.png"
+      },
+      "season_level": "80",
+      "weekly_score_cur": "18000",
+      "weekly_score_max": "18000",
+      "unlocked": true,
+      "has_played": true,
+      "handbook_progress": "0",
+      "trait_progress": "0",
+      "quest_cur": "0",
+      "quest_max": "91",
+      "history_season_list": [
+        {
+          "season_id": "2",
+          "season_level": "80",
+          "division_level": "8",
+          "division_name": "Monarch of Capital 9",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab34d583959b2084dae77435bbeaf97b.png",
+          "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/361d65aa173eebfb7ca66ff1c650f5e8_6527502103160845229.png"
+        },
+        {
+          "season_id": "1",
+          "season_level": "170",
+          "division_level": "9",
+          "division_name": "Wealth Creator 27",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/49306905f73b61ead04f8f0bcfddebc8.png",
+          "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/a630ce44c09d740dc6a0858ef59c3cd6_2696949732456711778.png"
+        }
+      ]
+    },
+    "grid_fight_archive_list": [
+      {
+        "archive_type": "ArchiveTypeNormal",
+        "brief": {
+          "archive_time": "2026-12-07 08:22:04",
+          "archive_time_ts": "1796602924",
+          "archive_rank": "GridFightArchiveRankS",
+          "remain_hp": "87",
+          "total_coin": "299",
+          "lineup_coin": "99",
+          "division": {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab34d583959b2084dae77435bbeaf97b.png",
+            "level": "8",
+            "name_with_num": "Monarch of Capital 8",
+            "name": "Monarch of Capital",
+            "is_promotion": false,
+            "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/361d65aa173eebfb7ca66ff1c650f5e8_6527502103160845229.png"
+          }
+        },
+        "lineup": {
+          "front_roles": [
+            {
+              "role_id": "100502",
+              "avatar_id": "1005",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/eb1a84778a80b5481a1928603302983b.png",
+              "star": "2",
+              "rarity": "5",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a05af9d6345d9a5403e6a1284963365.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Firestorm Surge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4290"
+                },
+                {
+                  "equip_id": "35030808",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/09ec2df021f715b35078c8dc063f4f61.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Perpetual Engine",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4324"
+                },
+                {
+                  "equip_id": "47030101",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/75f2ba8d7f9d9fd4beb1309a9f060dab.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Anti-Grav Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4289"
+                }
+              ],
+              "pos": "1",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Kafka",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4217"
+            },
+            {
+              "role_id": "141002",
+              "avatar_id": "1410",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9ab391bfb1b971f5fc21ec279f69f776.png",
+              "star": "3",
+              "rarity": "2",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030202",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2eb35e810c7b36dc345d35312d74dae0.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Starcleaver Blade",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4297"
+                }
+              ],
+              "pos": "2",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Hysilens",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4269"
+            },
+            {
+              "role_id": "110302",
+              "avatar_id": "1103",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d703e134b6847325ef60a04deed4c732.png",
+              "star": "2",
+              "rarity": "4",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "3",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Serval",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10780"
+            },
+            {
+              "role_id": "121802",
+              "avatar_id": "1218",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11e31ad95913f66c799a8dbed6f93c3f.png",
+              "star": "2",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "4",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Jiaoqiu",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4240"
+            }
+          ],
+          "back_roles": [
+            {
+              "role_id": "140902",
+              "avatar_id": "1409",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca21363b272d3e84f84acfce33f1ec63.png",
+              "star": "2",
+              "rarity": "4",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "355200202",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/da8d2aa8f3819a548a8465c8d6803ae4.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "DoT Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4386"
+                },
+                {
+                  "equip_id": "35030405",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f93b3c5d20a0144e11141cdb530fa0e3.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Fist of Fury",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4311"
+                },
+                {
+                  "equip_id": "35030505",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1852189fef8a021a5074c52070f26b6f.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Ring of Life",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4315"
+                }
+              ],
+              "pos": "5",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Hyacine",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4268"
+            },
+            {
+              "role_id": "130702",
+              "avatar_id": "1307",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/85f9d32a1fa7ecd21c4e995f094bac0d.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "6",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Black Swan",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4252"
+            },
+            {
+              "role_id": "121002",
+              "avatar_id": "1210",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2666e6b66694bd6b5e066b3bb5894ded.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "7",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Guinaifen",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10782"
+            },
+            {
+              "role_id": "110502",
+              "avatar_id": "1105",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+              "star": "2",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "35030407",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8388a68ba2dcc8947bae134d120f52c4.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Victory Banner",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4313"
+                }
+              ],
+              "pos": "8",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Natasha",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4226"
+            },
+            {
+              "role_id": "140602",
+              "avatar_id": "1406",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cae9e8f5f45473fd4a5bd9bba4c2e404.png",
+              "star": "2",
+              "rarity": "3",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "35130999",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/449ab883e08c823a4909c78c45e79de0.png",
+                  "category": "",
+                  "name": "Coin of Whimsy",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10791"
+                }
+              ],
+              "pos": "9",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Cipher",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4265"
+            }
+          ],
+          "portal_list": [
+            {
+              "portal_id": "134",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7c7741b0d42c189db54cdefca737a271.png",
+              "name": "Gift of Destiny",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4960"
+            }
+          ],
+          "augment_list": [
+            {
+              "augment_id": "200401",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a08c69847b058dcd02f8c202ea0b015.png",
+              "name": "Value Investing: Gold",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4432"
+            },
+            {
+              "augment_id": "101602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/52ff731bdc15ef3b377cab44db3363ab.png",
+              "name": "Talent Motivation+",
+              "quality": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4410"
+            },
+            {
+              "augment_id": "250701",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f6bbc09789c2b24a6ec88373b084a635.png",
+              "name": "Triple Threes",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4571"
+            }
+          ],
+          "trait_list": [
+            {
+              "trait_id": "200202",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/62749197e606c42451e43b06de19015d.png",
+              "trait_count": "8",
+              "trait_name": "DoT",
+              "quality": "2",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4108"
+            },
+            {
+              "trait_id": "100202",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/55ced9b489792a141d4288903315d1e7.png",
+              "trait_count": "3",
+              "trait_name": "Beast Garden",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10890"
+            },
+            {
+              "trait_id": "100102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8e33e8688f74275077af0a224a43c3ce.png",
+              "trait_count": "2",
+              "trait_name": "Xianzhou Fleet",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10889"
+            },
+            {
+              "trait_id": "201002",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/21edb47ee01463dd31899bd99eb809bf.png",
+              "trait_count": "2",
+              "trait_name": "Heal",
+              "quality": "0",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4105"
+            },
+            {
+              "trait_id": "100402",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/476eb61290a95257c3f3825a01dcce58.png",
+              "trait_count": "1",
+              "trait_name": "Galactic Voyager",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4094"
+            },
+            {
+              "trait_id": "101102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f79d3d77fb01b7f22ce2a9b67d72b97.png",
+              "trait_count": "1",
+              "trait_name": "Girls Band",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10897"
+            }
+          ],
+          "damage_list": [
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "200202",
+              "damage": "2221880482.127121"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "141002",
+              "damage": "1472763145.004228"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "130702",
+              "damage": "902506504.3933156"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "110302",
+              "damage": "856566150.9102834"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "100502",
+              "damage": "780105062.2283916"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "121802",
+              "damage": "630009965.7208422"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "110502",
+              "damage": "138393277.87239555"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140602",
+              "damage": "132557474.42767943"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "100102",
+              "damage": "40370400.01633465"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "121002",
+              "damage": "19678923.677325748"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140902",
+              "damage": "15973113.893702505"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "100202",
+              "damage": "8971200.000844896"
+            }
+          ],
+          "spot_light_list": [
+            {
+              "spot_light_id": "100103",
+              "role_id": "100502",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/48e67e490a4602b532c77b4090eb50b6.png",
+              "name": "Battlefield Scholar: Elite",
+              "desc": "When entering a new Node, if this character participated in the previous battle, they gain 4 Experience.\\nFor every 1 Store level, the ally squad's On-Field/Off-Field Strength increases by 6%.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/eb1a84778a80b5481a1928603302983b.png"
+            },
+            {
+              "spot_light_id": "100302",
+              "role_id": "141002",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/172e61a22b73d4f0cdb453fc4a8d064d.png",
+              "name": "Creeping Frost",
+              "desc": "Taking into account the DoT dealt by this character, when the accumulated value reaches 1000% base DMG, \"Creeping Frost\" deals Ice DMG equal to 600% base DMG, distributed among all enemy targets.\\nAfter \"Creeping Frost\" is triggered, the accumulated value required for subsequent triggers increases by 500% base DMG, and it additionally deals a 300% base DMG.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9ab391bfb1b971f5fc21ec279f69f776.png"
+            }
+          ]
+        }
+      },
+      {
+        "archive_type": "ArchiveTypeNormal",
+        "brief": {
+          "archive_time": "2026-12-06 00:58:02",
+          "archive_time_ts": "1796489882",
+          "archive_rank": "GridFightArchiveRankSSS",
+          "remain_hp": "100",
+          "total_coin": "384",
+          "lineup_coin": "102",
+          "division": {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab34d583959b2084dae77435bbeaf97b.png",
+            "level": "8",
+            "name_with_num": "Monarch of Capital 5",
+            "name": "Monarch of Capital",
+            "is_promotion": false,
+            "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/361d65aa173eebfb7ca66ff1c650f5e8_6527502103160845229.png"
+          }
+        },
+        "lineup": {
+          "front_roles": [
+            {
+              "role_id": "150602",
+              "avatar_id": "1506",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+              "star": "3",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030101",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/75f2ba8d7f9d9fd4beb1309a9f060dab.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Anti-Grav Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4289"
+                },
+                {
+                  "equip_id": "47030306",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2059cf7b67f393f6b57315627f3571b1.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Uncalled Mask",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10808"
+                },
+                {
+                  "equip_id": "47030102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a05af9d6345d9a5403e6a1284963365.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Firestorm Surge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4290"
+                }
+              ],
+              "pos": "1",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Silver Wolf LV.999",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5229"
+            },
+            {
+              "role_id": "130602",
+              "avatar_id": "1306",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+              "star": "3",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "2",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Sparkle",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4251"
+            },
+            {
+              "role_id": "151302",
+              "avatar_id": "1513",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+              "star": "2",
+              "rarity": "4",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "3",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Aventurine • Waveflair",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10787"
+            },
+            {
+              "role_id": "151112",
+              "avatar_id": "1511",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+              "star": "1",
+              "rarity": "4",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "4",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Aeon ★ Aha",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10790"
+            }
+          ],
+          "back_roles": [
+            {
+              "role_id": "150302",
+              "avatar_id": "1503",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e4f4f43ce84bb003020fc10617ac0ad7.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "35030407",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8388a68ba2dcc8947bae134d120f52c4.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Victory Banner",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4313"
+                },
+                {
+                  "equip_id": "350701",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d74cce854b5ee960cddf9a27f357dc15.png",
+                  "category": "GridFightEquipCategoryCrown",
+                  "name": "Wealth Gem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4369"
+                },
+                {
+                  "equip_id": "35030505",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1852189fef8a021a5074c52070f26b6f.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Ring of Life",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4315"
+                }
+              ],
+              "pos": "5",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Pearl",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10785"
+            },
+            {
+              "role_id": "150102",
+              "avatar_id": "1501",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab0b766e268e20f04eb3de01ddb3a7fe.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030207",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a31b1b57c17405805aec3a7392879536.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Momentum Edge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4302"
+                },
+                {
+                  "equip_id": "35030304",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2e746d197b6fcb8ac57447338fb05521.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Starfall Sniper",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4305"
+                },
+                {
+                  "equip_id": "47030207",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a31b1b57c17405805aec3a7392879536.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Momentum Edge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4302"
+                }
+              ],
+              "pos": "6",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Sparxie",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4949"
+            },
+            {
+              "role_id": "150202",
+              "avatar_id": "1502",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+              "star": "2",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "355100302",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4ffe658fd996ffdf7ce65a3351ff0686.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Phantasmoon Games Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10794"
+                },
+                {
+                  "equip_id": "47030108",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6be41b7ac9b412eea6e6b52f608c2e8a.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Starfaring Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10824"
+                },
+                {
+                  "equip_id": "35030308",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1408330aa5dc50a10f377884eb412829.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Charging Sail",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4309"
+                }
+              ],
+              "pos": "7",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Yao Guang",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4950"
+            },
+            {
+              "role_id": "150702",
+              "avatar_id": "1507",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1724dd482df509e8c57826ab6fda0cbd.png",
+              "star": "2",
+              "rarity": "4",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030205",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6ff437ca9a6e04dbf5a95f90292d207a.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Bloodthirsty",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4300"
+                },
+                {
+                  "equip_id": "47030307",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/399c32e21643879a8e723eef586d527e.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Decapitation Operation",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4308"
+                },
+                {
+                  "equip_id": "35030405",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f93b3c5d20a0144e11141cdb530fa0e3.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Fist of Fury",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4311"
+                }
+              ],
+              "pos": "8",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Mortenax Blade",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10189"
+            },
+            {
+              "role_id": "150502",
+              "avatar_id": "1505",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/04a5e21dff722e88e8371150a80a7f79.png",
+              "star": "1",
+              "rarity": "2",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030208",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f77c2c7d774af994312be5c772262e7a.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Codex of Combat",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4303"
+                },
+                {
+                  "equip_id": "350203",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e51985f8be47de87f94f61c154e2c8f3.png",
+                  "category": "GridFightEquipCategoryBasic",
+                  "name": "Peace Pistol",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4283"
+                }
+              ],
+              "pos": "9",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Evanescia",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5228"
+            }
+          ],
+          "portal_list": [
+            {
+              "portal_id": "104",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff6c99d18c20c3642f30585f3d6bfdea.png",
+              "name": "The Sunken Arena",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4655"
+            }
+          ],
+          "augment_list": [
+            {
+              "augment_id": "200101",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8848d1e7a64b366210cea5aeeeffe758.png",
+              "name": "Regular Benefits",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4620"
+            },
+            {
+              "augment_id": "201301",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/643a4a8df250f2ed0038bce29aa60700.png",
+              "name": "Longtermism",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4442"
+            },
+            {
+              "augment_id": "240901",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5ed503b6e8fb60fc5cd08dcd010f959a.png",
+              "name": "Aha is Amused",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10108"
+            }
+          ],
+          "trait_list": [
+            {
+              "trait_id": "300602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5a25c6a8aad4ecb6664140756dff3932.png",
+              "trait_count": "1",
+              "trait_name": "Master of Phantasia",
+              "quality": "4",
+              "trait_type": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10906"
+            },
+            {
+              "trait_id": "200702",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/69f83217bc9f68c03f8c05283d8c91aa.png",
+              "trait_count": "6",
+              "trait_name": "Elation",
+              "quality": "2",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5230"
+            },
+            {
+              "trait_id": "100302",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/020319b765d0c0e325cf9a2d77203a84.png",
+              "trait_count": "6",
+              "trait_name": "Phantasmoon Games",
+              "quality": "1",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10891"
+            },
+            {
+              "trait_id": "100802",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f448aaeb024e3bb3dd9ec09038f76674.png",
+              "trait_count": "3",
+              "trait_name": "Stellaron Hunters",
+              "quality": "1",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4090"
+            },
+            {
+              "trait_id": "100602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d2838735fca282c94b0a664576221c6a.png",
+              "trait_count": "3",
+              "trait_name": "Astropolis Merchant Guild",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10893"
+            },
+            {
+              "trait_id": "101102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f79d3d77fb01b7f22ce2a9b67d72b97.png",
+              "trait_count": "1",
+              "trait_name": "Girls Band",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10897"
+            }
+          ],
+          "damage_list": [
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150602",
+              "damage": "3512676591.6337285"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "151112",
+              "damage": "1102831675.4915297"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "151302",
+              "damage": "288935663.3143926"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150302",
+              "damage": "238630865.80146527"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150202",
+              "damage": "146535482.8639573"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150702",
+              "damage": "123839313.6070609"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150102",
+              "damage": "113565263.75217274"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150502",
+              "damage": "22938056.021005645"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "200702",
+              "damage": "8366096.562898651"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "130602",
+              "damage": "0"
+            }
+          ],
+          "spot_light_list": [
+            {
+              "spot_light_id": "100411",
+              "role_id": "150602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/45a780d0edc38ae79f502a2d5180acf4.png",
+              "name": "Speed Expert",
+              "desc": "The character gains a 20% SPD Amplification, and the SPD Amplification additionally increases by an amount equal to 40% of the original SPD Amplification increase percentage.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png"
+            },
+            {
+              "spot_light_id": "100005",
+              "role_id": "151112",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1a20e520966c393c46f081e6ab1c73c7.png",
+              "name": "Armor Radiation",
+              "desc": "This character grants a 20% Lucky Strike Rate to all characters with the same Bond. If this Bond has at least 5 characters, the characters additionally gain 10%.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png"
+            }
+          ]
+        }
+      },
+      {
+        "archive_type": "ArchiveTypeNormal",
+        "brief": {
+          "archive_time": "2026-12-02 00:11:28",
+          "archive_time_ts": "1796141488",
+          "archive_rank": "GridFightArchiveRankA",
+          "remain_hp": "61",
+          "total_coin": "310",
+          "lineup_coin": "109",
+          "division": {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab34d583959b2084dae77435bbeaf97b.png",
+            "level": "8",
+            "name_with_num": "Monarch of Capital 3",
+            "name": "Monarch of Capital",
+            "is_promotion": false,
+            "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/361d65aa173eebfb7ca66ff1c650f5e8_6527502103160845229.png"
+          }
+        },
+        "lineup": {
+          "front_roles": [
+            {
+              "role_id": "131002",
+              "avatar_id": "1310",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff7bf3d035e53150a97407008384965a.png",
+              "star": "3",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "353001",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2eb35e810c7b36dc345d35312d74dae0.png",
+                  "category": "",
+                  "name": "Component: Starcleaver Blade",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10817"
+                },
+                {
+                  "equip_id": "47030101",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/75f2ba8d7f9d9fd4beb1309a9f060dab.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Anti-Grav Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4289"
+                },
+                {
+                  "equip_id": "47030108",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6be41b7ac9b412eea6e6b52f608c2e8a.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Starfaring Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10824"
+                },
+                {
+                  "equip_id": "35030707",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ee704a4da8461bc1721eb9fcdcfbed07.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Wormhole Drill",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4322"
+                }
+              ],
+              "pos": "1",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Firefly",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4255"
+            },
+            {
+              "role_id": "131502",
+              "avatar_id": "1315",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90d69b408d1ea86ad111ee85eb10d3ce.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "2",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Boothill",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4258"
+            },
+            {
+              "role_id": "121302",
+              "avatar_id": "1213",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d80986246f00f89f2a2407f5da4be04.png",
+              "star": "1",
+              "rarity": "5",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "47030108",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6be41b7ac9b412eea6e6b52f608c2e8a.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Starfaring Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10824"
+                },
+                {
+                  "equip_id": "355200902",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8c1488bfb8137d3339f5b421d0422e06.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Energy Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4382"
+                }
+              ],
+              "pos": "3",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Dan Heng • Imbibitor Lunae",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4238"
+            }
+          ],
+          "back_roles": [
+            {
+              "role_id": "132102",
+              "avatar_id": "1321",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9b4c59908d979f21d441200b6066a72b.png",
+              "star": "2",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "355100402",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e5ec2b123485e473d6a448a3f9a34a44.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Galactic Voyager Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4373"
+                },
+                {
+                  "equip_id": "35030707",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ee704a4da8461bc1721eb9fcdcfbed07.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Wormhole Drill",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4322"
+                },
+                {
+                  "equip_id": "35030203",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/259d2a8781b9a846c2160e5a944a21ee.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Weapon Master",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4298"
+                }
+              ],
+              "pos": "5",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "The Dahlia",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5191"
+            },
+            {
+              "role_id": "120302",
+              "avatar_id": "1203",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/acaa77de5f95777af54e82e430c57421.png",
+              "star": "3",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "355200502",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/92cc9c189a43844cbc64de9a0ff3dc88.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Break Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4380"
+                },
+                {
+                  "equip_id": "47030101",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/75f2ba8d7f9d9fd4beb1309a9f060dab.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Anti-Grav Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4289"
+                }
+              ],
+              "pos": "6",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Luocha",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4232"
+            },
+            {
+              "role_id": "131702",
+              "avatar_id": "1317",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/86f56aac63d2cc6752070c115117df80.png",
+              "star": "3",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "47030303",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1a3bc6928f4c4a6c67fecbcf126e92df.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Orbital Railgun",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4304"
+                },
+                {
+                  "equip_id": "47030307",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/399c32e21643879a8e723eef586d527e.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Decapitation Operation",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4308"
+                }
+              ],
+              "pos": "7",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Rappa",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4259"
+            },
+            {
+              "role_id": "122502",
+              "avatar_id": "1225",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f3cc41cc957b98d858a3a706205ac5e.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030103",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2458d70d8ba22895f2f392697c084f11.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Electromagnetic Catapult",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4291"
+                }
+              ],
+              "pos": "8",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Fugue",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4245"
+            },
+            {
+              "role_id": "141402",
+              "avatar_id": "1414",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c9600b365645aa69b58d991fb3e31e4.png",
+              "star": "1",
+              "rarity": "5",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "9",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Dan Heng • Permansor Terrae",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4272"
+            }
+          ],
+          "portal_list": [
+            {
+              "portal_id": "2115",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/98dfa76590002a426c00c738ddbf9977.png",
+              "name": "Break's Invitation",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4705"
+            }
+          ],
+          "augment_list": [
+            {
+              "augment_id": "130901",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/461af730c7b1b5d12f34176c742bf3da.png",
+              "name": "Good Fortune Token: Silver",
+              "quality": "1",
+              "wiki_url": ""
+            },
+            {
+              "augment_id": "103901",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/42427f59a09c6754dce7b70e4a19a3a3.png",
+              "name": "Complimentary Upgrade",
+              "quality": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10105"
+            },
+            {
+              "augment_id": "250901",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/96e48befc53489aa0674f341b6b37936.png",
+              "name": "Tongue Twister",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4573"
+            }
+          ],
+          "trait_list": [
+            {
+              "trait_id": "300102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5a0c1a67a05d18adba7c14f4d3395916.png",
+              "trait_count": "2",
+              "trait_name": "Twin Dragons' Call",
+              "quality": "4",
+              "trait_type": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10899"
+            },
+            {
+              "trait_id": "200502",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/06a79656fbf13329ce0ee6c2cf4bd048.png",
+              "trait_count": "6",
+              "trait_name": "Break",
+              "quality": "2",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4102"
+            },
+            {
+              "trait_id": "100402",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/476eb61290a95257c3f3825a01dcce58.png",
+              "trait_count": "4",
+              "trait_name": "Galactic Voyager",
+              "quality": "1",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4094"
+            },
+            {
+              "trait_id": "201002",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/21edb47ee01463dd31899bd99eb809bf.png",
+              "trait_count": "2",
+              "trait_name": "Heal",
+              "quality": "0",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4105"
+            },
+            {
+              "trait_id": "101102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f79d3d77fb01b7f22ce2a9b67d72b97.png",
+              "trait_count": "1",
+              "trait_name": "Girls Band",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10897"
+            }
+          ],
+          "damage_list": [
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "131702",
+              "damage": "1250279870.1299777"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "131002",
+              "damage": "535816814.18508565"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "132102",
+              "damage": "318734050.4964895"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "300102",
+              "damage": "124320000.12204051"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "131502",
+              "damage": "32337036.324660774"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "122502",
+              "damage": "13163836.292581253"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "121302",
+              "damage": "7963337.3188785"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "141402",
+              "damage": "2016567.455493955"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "120302",
+              "damage": "0"
+            }
+          ],
+          "spot_light_list": [
+            {
+              "spot_light_id": "100111",
+              "role_id": "132102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/98f638bc6f9683c677debab096dd8e75.png",
+              "name": "Alchemy",
+              "desc": "Immediately deducts 20 Gold Coins. After 3 Node(s), obtain 40 Gold Coins, and this character gains 80% On-Field/Off-Field Strength.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9b4c59908d979f21d441200b6066a72b.png"
+            },
+            {
+              "spot_light_id": "100208",
+              "role_id": "131002",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/238a202418088781710f869dc1653b05.png",
+              "name": "Blade Collector",
+              "desc": "Obtains an unremovable \"Starcleaver Blade Component.\" For every \"Folding Knife\" equipped by the team, this character gains 10% On-Field Strength.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff7bf3d035e53150a97407008384965a.png"
+            }
+          ]
+        }
+      },
+      {
+        "archive_type": "ArchiveTypeNormal",
+        "brief": {
+          "archive_time": "2026-12-01 22:40:13",
+          "archive_time_ts": "1796136013",
+          "archive_rank": "GridFightArchiveRankSSS",
+          "remain_hp": "100",
+          "total_coin": "343",
+          "lineup_coin": "87",
+          "division": {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9771b2bfc7b86816615de0558c08e3cc.png",
+            "level": "7",
+            "name_with_num": "Investment Master 10",
+            "name": "Investment Master",
+            "is_promotion": true,
+            "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/8d5d9532e0b02e2dc4ea3aad67294470_2512171640815862250.png"
+          }
+        },
+        "lineup": {
+          "front_roles": [
+            {
+              "role_id": "122002",
+              "avatar_id": "1220",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f73ec118aecbcb5b58462ead072e68b7.png",
+              "star": "3",
+              "rarity": "3",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a05af9d6345d9a5403e6a1284963365.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Firestorm Surge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4290"
+                },
+                {
+                  "equip_id": "35030808",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/09ec2df021f715b35078c8dc063f4f61.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Perpetual Engine",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4324"
+                },
+                {
+                  "equip_id": "47030102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a05af9d6345d9a5403e6a1284963365.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Firestorm Surge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4290"
+                }
+              ],
+              "pos": "1",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Feixiao",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4241"
+            },
+            {
+              "role_id": "130602",
+              "avatar_id": "1306",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+              "star": "2",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "2",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Sparkle",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4251"
+            },
+            {
+              "role_id": "130902",
+              "avatar_id": "1309",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0db77e62103431744bbf838d1f16fde9.png",
+              "star": "3",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "35030808",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/09ec2df021f715b35078c8dc063f4f61.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Perpetual Engine",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4324"
+                },
+                {
+                  "equip_id": "35030407",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8388a68ba2dcc8947bae134d120f52c4.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Victory Banner",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4313"
+                }
+              ],
+              "pos": "3",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Robin",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4254"
+            }
+          ],
+          "back_roles": [
+            {
+              "role_id": "122402",
+              "avatar_id": "1224",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b35293bfad58121d893dd71a2a6c949.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "355100902",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8359f2f3b9f3ad049037a9104cd92916.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Little Giant Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10795"
+                }
+              ],
+              "pos": "5",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "March 7th",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4214"
+            },
+            {
+              "role_id": "130402",
+              "avatar_id": "1304",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3ddfb3802833e9faabf198401273b521.png",
+              "star": "2",
+              "rarity": "4",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "35030608",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/405aaab9ef94de0c4eb08cd5393d1319.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Photon Shield",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4321"
+                },
+                {
+                  "equip_id": "35030506",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6c18f4fd03ee648894175f9b673f41e7.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Analgesia Chip",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4316"
+                }
+              ],
+              "pos": "6",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Aventurine",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4249"
+            },
+            {
+              "role_id": "111202",
+              "avatar_id": "1112",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b893fb8f44cb073701ce9cf0de43e42.png",
+              "star": "2",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "7",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Topaz & Numby",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4229"
+            },
+            {
+              "role_id": "140302",
+              "avatar_id": "1403",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a81933a8e6db112e0bd9be178296d2.png",
+              "star": "1",
+              "rarity": "4",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "8",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Tribbie",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4262"
+            },
+            {
+              "role_id": "150402",
+              "avatar_id": "1504",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a893d990f0ddf4567d6fcd10777102.png",
+              "star": "1",
+              "rarity": "5",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030307",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/399c32e21643879a8e723eef586d527e.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Decapitation Operation",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4308"
+                },
+                {
+                  "equip_id": "35030107",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d19f69950f14c11cb7555c4099aeee33.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Light Speed Propeller",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4295"
+                },
+                {
+                  "equip_id": "35030203",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/259d2a8781b9a846c2160e5a944a21ee.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Weapon Master",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4298"
+                }
+              ],
+              "pos": "9",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Ashveil",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5227"
+            },
+            {
+              "role_id": "140602",
+              "avatar_id": "1406",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cae9e8f5f45473fd4a5bd9bba4c2e404.png",
+              "star": "1",
+              "rarity": "3",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "35130999",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/449ab883e08c823a4909c78c45e79de0.png",
+                  "category": "",
+                  "name": "Coin of Whimsy",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10791"
+                }
+              ],
+              "pos": "10",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Cipher",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4265"
+            },
+            {
+              "role_id": "1",
+              "avatar_id": "0",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c64bad09cd553def092382ed047a382f.png",
+              "star": "0",
+              "rarity": "0",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "11",
+              "role_type": "ArchiveRoleTypeNpc",
+              "name": "Peppy",
+              "is_projection": false,
+              "wiki_url": ""
+            },
+            {
+              "role_id": "2",
+              "avatar_id": "0",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c64bad09cd553def092382ed047a382f.png",
+              "star": "0",
+              "rarity": "0",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "350701",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d74cce854b5ee960cddf9a27f357dc15.png",
+                  "category": "GridFightEquipCategoryCrown",
+                  "name": "",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4369"
+                }
+              ],
+              "pos": "13",
+              "role_type": "ArchiveRoleTypeNpc",
+              "name": "Peppy",
+              "is_projection": false,
+              "wiki_url": ""
+            }
+          ],
+          "portal_list": [
+            {
+              "portal_id": "111",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e703913c14144469bbf9ce23fc485fe5.png",
+              "name": "The Golden Age",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4662"
+            }
+          ],
+          "augment_list": [
+            {
+              "augment_id": "260601",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f74d7f5ac148fe614db87a1e991bfd42.png",
+              "name": "Regression",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10112"
+            },
+            {
+              "augment_id": "103401",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/44150b111ba13d65195fe875b662403e.png",
+              "name": "Peppy's Stroll",
+              "quality": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4530"
+            },
+            {
+              "augment_id": "231101",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/879bf63d8b51c0eda52c994f195b6607.png",
+              "name": "What a Diamond",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4564"
+            },
+            {
+              "augment_id": "203302",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0cbffa6d290bd893c8fe4b8a49a59d61.png",
+              "name": "Expert Recruitment+",
+              "quality": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4626"
+            }
+          ],
+          "trait_list": [
+            {
+              "trait_id": "300302",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/65343a5ae2627977158aa9c1278f0a81.png",
+              "trait_count": "2",
+              "trait_name": "Galaxy Ranger",
+              "quality": "4",
+              "trait_type": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4097"
+            },
+            {
+              "trait_id": "200102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cb1110dc8d36afef6b5120b23bbe40f0.png",
+              "trait_count": "7",
+              "trait_name": "Follow-Up ATK",
+              "quality": "2",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4101"
+            },
+            {
+              "trait_id": "100902",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/23ff056ccda2ef7c993e197569b2a4c8.png",
+              "trait_count": "3",
+              "trait_name": "Little Giant",
+              "quality": "1",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10895"
+            },
+            {
+              "trait_id": "100402",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/476eb61290a95257c3f3825a01dcce58.png",
+              "trait_count": "1",
+              "trait_name": "Galactic Voyager",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4094"
+            },
+            {
+              "trait_id": "101102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f79d3d77fb01b7f22ce2a9b67d72b97.png",
+              "trait_count": "1",
+              "trait_name": "Girls Band",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10897"
+            },
+            {
+              "trait_id": "400102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bb5ad3bfdbebbc29cfd279fe03c5b89.png",
+              "trait_count": "1",
+              "trait_name": "Joint Follow-Up ATK",
+              "quality": "0",
+              "trait_type": "3",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10901"
+            }
+          ],
+          "damage_list": [
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "122002",
+              "damage": "1780620414.9405005"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "200102",
+              "damage": "1638055177.0673957"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "130402",
+              "damage": "113422043.86199138"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150402",
+              "damage": "52744805.738372184"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "130902",
+              "damage": "14521969.05836634"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "111202",
+              "damage": "9296712.963672815"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140302",
+              "damage": "7425134.575333716"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "122402",
+              "damage": "2900938.6837744303"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "140602",
+              "damage": "767367.9955890498"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "130602",
+              "damage": "0"
+            }
+          ],
+          "spot_light_list": [
+            {
+              "spot_light_id": "100800",
+              "role_id": "122002",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9bdc746a70c32edf128416d0fae1605a.png",
+              "name": "Joint Follow-Up ATK",
+              "desc": "Gains the Bond \"Joint Follow-Up ATK.\" Effective only for \"Follow-Up ATK\" characters:",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f73ec118aecbcb5b58462ead072e68b7.png"
+            },
+            {
+              "spot_light_id": "100205",
+              "role_id": "150402",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/477a4fda417d71760c099c3b49898654.png",
+              "name": "Weaken Hunter",
+              "desc": "While this character is on the field, enemies are inflicted with \"Weaken,\" reducing their DMG dealt by 7% × this character's cost, and increasing the DMG taken by enemies with \"Fragility\" by 7% × this character's cost.\\n\\n<color=#b4b4b4><i>\"Fragility\" can be obtained via \"Chasing Stars\" and \"Planetary Drill.\"</i></color>",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a893d990f0ddf4567d6fcd10777102.png"
+            }
+          ]
+        }
+      },
+      {
+        "archive_type": "ArchiveTypeNormal",
+        "brief": {
+          "archive_time": "2026-11-30 03:07:09",
+          "archive_time_ts": "1795979229",
+          "archive_rank": "GridFightArchiveRankSSS",
+          "remain_hp": "115",
+          "total_coin": "388",
+          "lineup_coin": "105",
+          "division": {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9771b2bfc7b86816615de0558c08e3cc.png",
+            "level": "7",
+            "name_with_num": "Investment Master 9",
+            "name": "Investment Master",
+            "is_promotion": false,
+            "icon_with_bg": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/8d5d9532e0b02e2dc4ea3aad67294470_2512171640815862250.png"
+          }
+        },
+        "lineup": {
+          "front_roles": [
+            {
+              "role_id": "150602",
+              "avatar_id": "1506",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+              "star": "3",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a05af9d6345d9a5403e6a1284963365.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Firestorm Surge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4290"
+                },
+                {
+                  "equip_id": "47030102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a05af9d6345d9a5403e6a1284963365.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Firestorm Surge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4290"
+                },
+                {
+                  "equip_id": "35030204",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/539daecac0ee9a130364170a1a31cc4e.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "High-frequency Chainsaw",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4299"
+                }
+              ],
+              "pos": "1",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Silver Wolf LV.999",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5229"
+            },
+            {
+              "role_id": "150102",
+              "avatar_id": "1501",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab0b766e268e20f04eb3de01ddb3a7fe.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030207",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a31b1b57c17405805aec3a7392879536.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Momentum Edge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4302"
+                },
+                {
+                  "equip_id": "47030207",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a31b1b57c17405805aec3a7392879536.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Momentum Edge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4302"
+                },
+                {
+                  "equip_id": "47030207",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a31b1b57c17405805aec3a7392879536.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Momentum Edge",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4302"
+                }
+              ],
+              "pos": "2",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Sparxie",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4949"
+            },
+            {
+              "role_id": "151112",
+              "avatar_id": "1511",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+              "star": "1",
+              "rarity": "4",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "3",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Aeon ★ Aha",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10790"
+            },
+            {
+              "role_id": "130602",
+              "avatar_id": "1306",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+              "star": "2",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [],
+              "pos": "4",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Sparkle",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4251"
+            }
+          ],
+          "back_roles": [
+            {
+              "role_id": "150302",
+              "avatar_id": "1503",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e4f4f43ce84bb003020fc10617ac0ad7.png",
+              "star": "3",
+              "rarity": "1",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "355200402",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24696f2f0dfbcb50e601bd79716fbc15.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Combo Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10801"
+                },
+                {
+                  "equip_id": "35030608",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/405aaab9ef94de0c4eb08cd5393d1319.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Photon Shield",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4321"
+                },
+                {
+                  "equip_id": "35030506",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6c18f4fd03ee648894175f9b673f41e7.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Analgesia Chip",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4316"
+                }
+              ],
+              "pos": "5",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Pearl",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10785"
+            },
+            {
+              "role_id": "150702",
+              "avatar_id": "1507",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1724dd482df509e8c57826ab6fda0cbd.png",
+              "star": "2",
+              "rarity": "4",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "6",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Mortenax Blade",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10189"
+            },
+            {
+              "role_id": "150202",
+              "avatar_id": "1502",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+              "star": "3",
+              "rarity": "3",
+              "is_trial": false,
+              "is_upgrade": false,
+              "equip_list": [
+                {
+                  "equip_id": "47030101",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/75f2ba8d7f9d9fd4beb1309a9f060dab.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Anti-Grav Boots",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4289"
+                },
+                {
+                  "equip_id": "35030107",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d19f69950f14c11cb7555c4099aeee33.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Light Speed Propeller",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4295"
+                },
+                {
+                  "equip_id": "35030308",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1408330aa5dc50a10f377884eb412829.png",
+                  "category": "GridFightEquipCategoryCraftable",
+                  "name": "Charging Sail",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4309"
+                }
+              ],
+              "pos": "7",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Yao Guang",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4950"
+            },
+            {
+              "role_id": "131302",
+              "avatar_id": "1313",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png",
+              "star": "2",
+              "rarity": "2",
+              "is_trial": false,
+              "is_upgrade": true,
+              "equip_list": [
+                {
+                  "equip_id": "355201102",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a7f572dfa54ce1068e5462f7b5dc1001.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "Defender Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10804"
+                },
+                {
+                  "equip_id": "355101202",
+                  "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7f8657835439403f45f4ae314a264f6c.png",
+                  "category": "GridFightEquipCategoryEmblem",
+                  "name": "The Grand Restaurant Emblem",
+                  "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10800"
+                }
+              ],
+              "pos": "8",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Sunday",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4256"
+            },
+            {
+              "role_id": "150402",
+              "avatar_id": "1504",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a893d990f0ddf4567d6fcd10777102.png",
+              "star": "1",
+              "rarity": "5",
+              "is_trial": true,
+              "is_upgrade": false,
+              "equip_list": [],
+              "pos": "9",
+              "role_type": "ArchiveRoleTypeNormal",
+              "name": "Ashveil",
+              "is_projection": false,
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5227"
+            }
+          ],
+          "portal_list": [
+            {
+              "portal_id": "118",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/be3c849e8e45711139d2273828f0b6ac.png",
+              "name": "Labor Dispatch Contract",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4669"
+            }
+          ],
+          "augment_list": [
+            {
+              "augment_id": "104001",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e5e2bcc06f35811f733e249f43ca7147.png",
+              "name": "Stars To Stars",
+              "quality": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10130"
+            },
+            {
+              "augment_id": "104201",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a74b4961508e319b8bac88e24c188e2d.png",
+              "name": "Investment Level Up",
+              "quality": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/11105"
+            },
+            {
+              "augment_id": "332001",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca679b930f80d560fcaf611b01718c29.png",
+              "name": "Rise Above All",
+              "quality": "3",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4978"
+            }
+          ],
+          "trait_list": [
+            {
+              "trait_id": "300302",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/65343a5ae2627977158aa9c1278f0a81.png",
+              "trait_count": "2",
+              "trait_name": "Galaxy Ranger",
+              "quality": "4",
+              "trait_type": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4097"
+            },
+            {
+              "trait_id": "300602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5a25c6a8aad4ecb6664140756dff3932.png",
+              "trait_count": "1",
+              "trait_name": "Master of Phantasia",
+              "quality": "4",
+              "trait_type": "2",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10906"
+            },
+            {
+              "trait_id": "100302",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/020319b765d0c0e325cf9a2d77203a84.png",
+              "trait_count": "6",
+              "trait_name": "Phantasmoon Games",
+              "quality": "1",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10891"
+            },
+            {
+              "trait_id": "200702",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/69f83217bc9f68c03f8c05283d8c91aa.png",
+              "trait_count": "5",
+              "trait_name": "Elation",
+              "quality": "1",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/5230"
+            },
+            {
+              "trait_id": "100602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d2838735fca282c94b0a664576221c6a.png",
+              "trait_count": "2",
+              "trait_name": "Astropolis Merchant Guild",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10893"
+            },
+            {
+              "trait_id": "100802",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f448aaeb024e3bb3dd9ec09038f76674.png",
+              "trait_count": "2",
+              "trait_name": "Stellaron Hunters",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4090"
+            },
+            {
+              "trait_id": "200402",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3306c48f615c29c427be9ffc5c8abe16.png",
+              "trait_count": "2",
+              "trait_name": "Combo",
+              "quality": "0",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10885"
+            },
+            {
+              "trait_id": "201102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/235d8c536a7bff8e09252221047501d6.png",
+              "trait_count": "2",
+              "trait_name": "Defender",
+              "quality": "0",
+              "trait_type": "1",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10888"
+            },
+            {
+              "trait_id": "101102",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f79d3d77fb01b7f22ce2a9b67d72b97.png",
+              "trait_count": "1",
+              "trait_name": "Girls Band",
+              "quality": "0",
+              "trait_type": "0",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10897"
+            },
+            {
+              "trait_id": "400202",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f96d0e8c2d28ae7804843cdb72b4f2c.png",
+              "trait_count": "1",
+              "trait_name": "Four-Dimensional Frenzy",
+              "quality": "0",
+              "trait_type": "3",
+              "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10904"
+            }
+          ],
+          "damage_list": [
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150602",
+              "damage": "866776309.9022794"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "151112",
+              "damage": "60091570.40335983"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150302",
+              "damage": "17645230.817959987"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150202",
+              "damage": "11431347.942540992"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150102",
+              "damage": "6220966.71084347"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150702",
+              "damage": "5340293.162832536"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "150402",
+              "damage": "2519287.1942704283"
+            },
+            {
+              "damage_type": "DamageTypeTrait",
+              "id": "200702",
+              "damage": "1694366.2683845775"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "130602",
+              "damage": "0"
+            },
+            {
+              "damage_type": "DamageTypeRole",
+              "id": "131302",
+              "damage": "0"
+            }
+          ],
+          "spot_light_list": [
+            {
+              "spot_light_id": "110801",
+              "role_id": "150702",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/146d3de988a6fd6821153a5389e1eff0.png",
+              "name": "Four-Dimensional Frenzy",
+              "desc": "Gains the Bond \"Four-Dimensional Frenzy.\" Effective only for <color=#927fe7>4-Cost characters</color>:",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1724dd482df509e8c57826ab6fda0cbd.png"
+            },
+            {
+              "spot_light_id": "100111",
+              "role_id": "150602",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/98f638bc6f9683c677debab096dd8e75.png",
+              "name": "Alchemy",
+              "desc": "Immediately deducts 20 Gold Coins. After 3 Node(s), obtain 40 Gold Coins, and this character gains 80% On-Field/Off-Field Strength.",
+              "role_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

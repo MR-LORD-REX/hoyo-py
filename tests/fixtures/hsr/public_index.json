@@ -1,0 +1,233 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "stats": {
+      "active_days": 883,
+      "avatar_num": 67,
+      "achievement_num": 1250,
+      "chest_num": 1629,
+      "abyss_process": "Fiction Made Truth (IV)",
+      "field_ext_map": {
+        "avatar_num": {
+          "link": "",
+          "backup_link": ""
+        },
+        "achievement_num": {
+          "link": "",
+          "backup_link": ""
+        },
+        "chest_num": {
+          "link": "",
+          "backup_link": ""
+        },
+        "dream_paster_num": {
+          "link": "",
+          "backup_link": ""
+        },
+        "season_title": {
+          "link": "",
+          "backup_link": ""
+        },
+        "active_days": {
+          "link": "",
+          "backup_link": ""
+        }
+      },
+      "dream_paster_num": 206,
+      "season_title": "Inorganic General",
+      "peak_rank_icon_type": "ChallengePeakRankIconTypeNone",
+      "peak_rank_icon": "",
+      "pet_num": 2
+    },
+    "avatar_list": [
+      {
+        "id": 8005,
+        "level": 80,
+        "name": "Trailblazer",
+        "element": "imaginary",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8c16baa59a231b326b5dc04ad48cfb88.png",
+        "rarity": 5,
+        "rank": 6,
+        "is_chosen": false,
+        "equip": {
+          "id": 21004,
+          "level": 80,
+          "rank": 3,
+          "name": "Memories of the Past",
+          "desc": "An old photo lies on the far end of the table in the guardian's residence.\nShe would always subconsciously move her eyes away whenever she happened to see it.\nThe memories of the past had already become distant, but the dreams of today still linger.",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5e7332dda11ca0972c6182d0f435159.png",
+          "rarity": 4
+        },
+        "base_type": 4,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ffd81395321e267c41229a008c49d5b0.png",
+        "element_id": 64,
+        "ex_rank_list": []
+      },
+      {
+        "id": 1511,
+        "level": 80,
+        "name": "Aeon ★ Aha",
+        "element": "quantum",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+        "rarity": 5,
+        "rank": 0,
+        "is_chosen": false,
+        "equip": {
+          "id": 21064,
+          "level": 80,
+          "rank": 5,
+          "name": "Mushy Shroomy's Adventures",
+          "desc": "<i>\"Marchshroom, welcome to the flowery realm~♥~\"</i>\n<i>\"Danshroom, don't be so stiff, give us a smile!\"</i>\n<i>\"Grayie Shroom, have you already fallen for my irresistible charm? Wonderful!\"</i>\n<i>\"And as for Hoot-Hoot Shroom... I'll choose you, you're looking quite delicious~\"</i>\n\nRun, run, the desires of a human are a bottomless rabbit hole.\nCome, come, put on a smile, become part of the flowery world!\n\n<i>\"Welcome to Sparxie's special show: Everyone Can Become a Cute Sparxie!\"</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png",
+          "rarity": 4
+        },
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf7ba8e8069067428c34e68368ce6c21.png",
+        "element_id": 32,
+        "ex_rank_list": []
+      },
+      {
+        "id": 1510,
+        "level": 80,
+        "name": "Himeko • Nova",
+        "element": "fire",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/45fe4333169df99705ab6cd332d7e174.png",
+        "rarity": 5,
+        "rank": 0,
+        "is_chosen": false,
+        "equip": {
+          "id": 24004,
+          "level": 80,
+          "rank": 5,
+          "name": "Eternal Calculus",
+          "desc": "Eternally suspended in the void,\nStreams of shimmering data flood into THEIR mind.\nTurning all things past and future into symbols,\nTHEY deduce the end from the beginning.\nKnowledge, answers, truths...\nIn the mist of information, a brilliant light arises,\nAnd everything becomes clear to THEM.",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/743c846bb03d4c7ebf70f79941e3b5cb.png",
+          "rarity": 5
+        },
+        "base_type": 3,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f64be67efd07df09830d047538db7e47.png",
+        "element_id": 2,
+        "ex_rank_list": []
+      },
+      {
+        "id": 1509,
+        "level": 80,
+        "name": "Gilgamesh",
+        "element": "lightning",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/478d0c98d516a5351ecd77fe47a4f143.png",
+        "rarity": 5,
+        "rank": 0,
+        "is_chosen": false,
+        "equip": {
+          "id": 24000,
+          "level": 80,
+          "rank": 5,
+          "name": "On the Fall of an Aeon",
+          "desc": "It began with a flash of light.\nOne by one, THEY fell as the threat of expiration loomed over THEM.\nTHEY had to stop self-replicating and rushed to embrace each other,\ntrying to offer the right to reproduce in exchange for a possibility of survival.\nTHEY held hands in a show of unprecedented unity.\n...But the Paths met an abrupt end,\nand THEY were headed to a true death.",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5ead62a39bf81036ebb986c4310cc13.png",
+          "rarity": 5
+        },
+        "base_type": 1,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/004d8af98f31fcf2265e84e0a867e83b.png",
+        "element_id": 8,
+        "ex_rank_list": []
+      },
+      {
+        "id": 1508,
+        "level": 80,
+        "name": "Rin Tohsaka",
+        "element": "quantum",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0c3224d494919f77d09f167142eaff49.png",
+        "rarity": 5,
+        "rank": 0,
+        "is_chosen": false,
+        "equip": {
+          "id": 23037,
+          "level": 80,
+          "rank": 1,
+          "name": "Into the Unreachable Veil",
+          "desc": "<i>\"The Intelligentsia Guild's letters have been handled.\"</i>\n<i>\"The Simulated Universe is functioning normally...\"</i>\n<i>\"Literary collections have been reprinted.\"</i>\n<i>\"Hey. Shhh. Don't bother Madam Herta...\"</i>\n\n...Within a great tower on the edge of the cosmos, puppets work methodically, dealing with all manner of chores in anticipation of her arrival.\nTime passes. Countless people drift through the canvas of time like meteors streaking across the night sky, bright for an instant, before ultimately returning to silence.\n<i>\"Madam Herta hasn't shown herself in a long time...\"</i>\n<i>\"Is she still thinking...?\"</i>\n\n<i>\"Hmmm. Thought this would all be done after discovering a few axioms?\"</i>\nShe stretches, lifting her head from the calculations, and another thought surfaces in her mind...\n<i>\"Nothing is irrefutable. I will chase these questions to the end!\"</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/66a21b5d0c12d6aa44d645039ad1bf58.png",
+          "rarity": 5
+        },
+        "base_type": 3,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef633d983ec10d44a8feb7e5e79bc33.png",
+        "element_id": 32,
+        "ex_rank_list": []
+      },
+      {
+        "id": 1506,
+        "level": 80,
+        "name": "Silver Wolf LV.999",
+        "element": "imaginary",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+        "rarity": 5,
+        "rank": 2,
+        "is_chosen": false,
+        "equip": {
+          "id": 23057,
+          "level": 80,
+          "rank": 1,
+          "name": "Welcome to the Cosmic City",
+          "desc": "Above the city, a girl's flamboyant figure bursts free from the teleporter.\nEndless streams of traffic, countless silhouettes of people... the bustle carries on as always.\n<i>\"Sure looks lively, but...\"</i>\n\nThe screen before her lights up as people's joys and sorrows transform into specks of light, flowing into it.\n<i>\"Even the NPCs' fatigue gauges are about to max out...\"</i>\n<i>\"No way I'm playing a raid this boring.\"</i>\n\nFollowing the swipe of her finger, the city lights flicker on and off.\nFrom an unnoticed corner comes a startled cry, followed by thunderous cheers echoing through the sky.\n<i>\"All players' Luck doubled, randomized special talents, rewards maxed out...\"</i>\n<i>\"Game loaded successfully! Time to run the show!\"</i>\n\nThe girl leaps down as familiar notification sounds ring in her ears.\nHer game time has begun.",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4fcda005a458a2f69712f2567caf09c5.png",
+          "rarity": 5
+        },
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8b785b8abeecc6181c55c6fc759c213e.png",
+        "element_id": 64,
+        "ex_rank_list": []
+      },
+      {
+        "id": 1502,
+        "level": 80,
+        "name": "Yao Guang",
+        "element": "physical",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+        "rarity": 5,
+        "rank": 0,
+        "is_chosen": false,
+        "equip": {
+          "id": 23054,
+          "level": 80,
+          "rank": 1,
+          "name": "When She Decided to See",
+          "desc": "Once again, within the Deca-Light Reflection Barrier, she watched as destiny intertwined like a shimmering web of pearls, reflecting and overlapping, with endless cause and effect.\n\n<i>\"What do you see?\"</i>\nHer master once asked her.\n\nSome diviners saw their own insignificance, and no longer believed that human effort could change destiny.\nOthers saw the great tides of the future, following the flow to find optimal solutions.\n\nAt that moment, the young girl gazed into the barrier, and saw boundless darkness. That is a future long predetermined.\nShe also saw \"starlight,\" the faint possibilities not yet devoured by the gods' gaze.\n\nThat gleam of starlight once slipped through her fingers, leaving the Fanghu in eternal night.\nYet she had also seized fleeting variables, flipping the Weal and Woe of the Yuque.\n\n<i>\"A dead end is called such only because none dare defy fate.\"</i>\nShe wanted to find her own answer, even if it meant stepping into destined peril.\n\n<i>\"What I see matters not. What matters is what I can do.\"</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d06ca71a67581722526d0218c6305cc3.png",
+          "rarity": 5
+        },
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a319ea7b8113901a1ae2d473b620ba4.png",
+        "element_id": 1,
+        "ex_rank_list": []
+      },
+      {
+        "id": 1415,
+        "level": 80,
+        "name": "Cyrene",
+        "element": "ice",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+        "rarity": 5,
+        "rank": 0,
+        "is_chosen": false,
+        "equip": {
+          "id": 24005,
+          "level": 80,
+          "rank": 5,
+          "name": "Memory's Curtain Never Falls",
+          "desc": "Be it bustling, desolate, fleeting, or enduring... every planet and every instant is brimming with countless events.\nThat condensed history melts at a single touch, flowing as tears from the world's gaze—\n\nSome say: How heavy those tears must be, the amassed years capable of fading eternity.\nSome say: How wondrous the stories they tell, sorrow so clear, joy so serene, unmarred by even a hint of falsehood.\n\nThe Cosmos flows in silent stillness, and THEY speak not, only watching—\nWatching and waiting for them to become \"memories.\"",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4e82be4e5e0ef40225bff7c049c716ff.png",
+          "rarity": 5
+        },
+        "base_type": 8,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6525119666c56f5aa4ff61a74cff9210.png",
+        "element_id": 4,
+        "ex_rank_list": []
+      }
+    ],
+    "cur_head_icon_url": "",
+    "phone_background_image_url": "",
+    "head_icon_frame_url": ""
+  }
+}

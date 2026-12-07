@@ -1,0 +1,565 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "schedule_id": 1035,
+    "begin_time": {
+      "year": 2026,
+      "month": 9,
+      "day": 28,
+      "hour": 6,
+      "minute": 0
+    },
+    "end_time": {
+      "year": 2026,
+      "month": 11,
+      "day": 2,
+      "hour": 4,
+      "minute": 0
+    },
+    "star_num": 33,
+    "max_floor": "Crossing the Afterlife (XI)",
+    "battle_num": 2,
+    "has_data": true,
+    "max_floor_detail": null,
+    "all_floor_detail": [
+      {
+        "name": "Crossing the Afterlife (XI)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 30,
+            "hour": 4,
+            "minute": 20
+          },
+          "avatars": [
+            {
+              "id": 1407,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b7dea9c2b8349691fa59112ce2d8afed.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1409,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca21363b272d3e84f84acfce33f1ec63.png",
+              "rarity": 5,
+              "element": "wind",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1415,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+              "rarity": 5,
+              "element": "ice",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1413,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ed43753eeb5dab4c198e48e693623d4b.png",
+              "rarity": 5,
+              "element": "ice",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ]
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 30,
+            "hour": 4,
+            "minute": 20
+          },
+          "avatars": [
+            {
+              "id": 1510,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/45fe4333169df99705ab6cd332d7e174.png",
+              "rarity": 5,
+              "element": "fire",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1313,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png",
+              "rarity": 5,
+              "element": "imaginary",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1306,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1414,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c9600b365645aa69b58d991fb3e31e4.png",
+              "rarity": 5,
+              "element": "physical",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ]
+        },
+        "is_chaos": true,
+        "maze_id": 5411,
+        "is_fast": false,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (X)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": [
+            {
+              "id": 1407,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b7dea9c2b8349691fa59112ce2d8afed.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1409,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca21363b272d3e84f84acfce33f1ec63.png",
+              "rarity": 5,
+              "element": "wind",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1415,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+              "rarity": 5,
+              "element": "ice",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1413,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ed43753eeb5dab4c198e48e693623d4b.png",
+              "rarity": 5,
+              "element": "ice",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ]
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": [
+            {
+              "id": 1510,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/45fe4333169df99705ab6cd332d7e174.png",
+              "rarity": 5,
+              "element": "fire",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1313,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png",
+              "rarity": 5,
+              "element": "imaginary",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1306,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+              "rarity": 5,
+              "element": "quantum",
+              "rank": 0,
+              "is_return_assist": false
+            },
+            {
+              "id": 1414,
+              "level": 80,
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c9600b365645aa69b58d991fb3e31e4.png",
+              "rarity": 5,
+              "element": "physical",
+              "rank": 0,
+              "is_return_assist": false
+            }
+          ]
+        },
+        "is_chaos": true,
+        "maze_id": 5410,
+        "is_fast": false,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (IX)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5409,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (VIII)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5408,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (VII)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5407,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (VI)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5406,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (V)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5405,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (IV)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5404,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (III)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5403,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (II)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5402,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      },
+      {
+        "name": "Crossing the Afterlife (I)",
+        "round_num": 0,
+        "star_num": 3,
+        "node_1": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "node_2": {
+          "challenge_time": {
+            "year": 2026,
+            "month": 9,
+            "day": 28,
+            "hour": 12,
+            "minute": 32
+          },
+          "avatars": []
+        },
+        "is_chaos": true,
+        "maze_id": 5401,
+        "is_fast": true,
+        "node_3": null,
+        "extra_star_num": 0,
+        "is_tierce": false
+      }
+    ],
+    "max_floor_id": 5411,
+    "groups": [
+      {
+        "schedule_id": 1036,
+        "begin_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 2,
+          "hour": 4,
+          "minute": 0
+        },
+        "end_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 4,
+          "minute": 0
+        },
+        "status": "Running",
+        "name_mi18n": "Survival of the Fittest",
+        "upper_boss": null,
+        "lower_boss": null,
+        "tierce_boss": null
+      },
+      {
+        "schedule_id": 1035,
+        "begin_time": {
+          "year": 2026,
+          "month": 9,
+          "day": 28,
+          "hour": 6,
+          "minute": 0
+        },
+        "end_time": {
+          "year": 2026,
+          "month": 11,
+          "day": 2,
+          "hour": 4,
+          "minute": 0
+        },
+        "status": "End",
+        "name_mi18n": "Crossing the Afterlife",
+        "upper_boss": null,
+        "lower_boss": null,
+        "tierce_boss": null
+      }
+    ],
+    "extra_star_num": 0
+  }
+}

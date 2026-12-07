@@ -1,0 +1,50 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "act_info_list": [
+      {
+        "act_type": "PeriodicActTypeGridFight",
+        "season_id": "2",
+        "season_level": "80",
+        "season_name": "Monarch of Capital 9",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ab34d583959b2084dae77435bbeaf97b.png",
+        "division_level": "8"
+      },
+      {
+        "act_type": "PeriodicActTypeRogueTourn",
+        "season_id": "3",
+        "season_level": "48",
+        "season_name": "Inorganic General",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/36f40adda2d17842379c13c652dd6e12.png",
+        "division_level": "0"
+      },
+      {
+        "act_type": "PeriodicActTypeGridFight",
+        "season_id": "1",
+        "season_level": "170",
+        "season_name": "Wealth Creator 27",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/49306905f73b61ead04f8f0bcfddebc8.png",
+        "division_level": "9"
+      },
+      {
+        "act_type": "PeriodicActTypeRogueTourn",
+        "season_id": "2",
+        "season_level": "120",
+        "season_name": "Inorganic General",
+        "icon": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/76be0ae5f3682b7ce0ea5d0b901d9f01_5106820406413512898.png",
+        "division_level": "0"
+      },
+      {
+        "act_type": "PeriodicActTypeRogueTourn",
+        "season_id": "1",
+        "season_level": "100",
+        "season_name": "Navigation All-Stars",
+        "icon": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/802e02462a5342df0e5360f025e80ead_1004285557602244739.png",
+        "division_level": "0"
+      }
+    ],
+    "rogue_tourn_current_season_id": "3",
+    "grid_fight_current_season_id": "2"
+  }
+}

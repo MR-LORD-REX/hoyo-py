@@ -1,0 +1,5199 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "avatar_list": [
+      {
+        "id": 1506,
+        "level": 80,
+        "name": "은랑 LV.999",
+        "element": "imaginary",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1506@2x.png",
+        "equip": {
+          "id": 23057,
+          "level": 80,
+          "rank": 1,
+          "name": "갤럭시 시티에 오신 것을 환영합니다",
+          "desc": "도시 상공, 소녀의 당당한 그림자가 포털에서 튀어나왔다.\n끝없이 이어지는 자동차의 행렬, 어른거리는 사람 그림자, 여느 때처럼 떠들썩하다.\n<i>「확실히 붐비는 것 같긴 하지만——」</i>\n\n눈앞의 화면이 켜지고, 사람들의 희로애락이 작은 별빛으로 변해 화면 속으로 흘러 들어간다.\n<i>「NPC의 피로도까지 정점을 찍을 기세네…」</i>\n<i>「이렇게 재미없는 던전이라니, 안 해」</i>\n\n손가락의 움직임에 따라 도시의 조명이 깜빡인다.\n인적 드문 구석에서 터져 나온 탄성은 이내 뇌성처럼 울려 퍼지며 하늘에 메아리친다.\n<i>「모든 플레이어 행운 수치 2배, 랜덤 특별 특성, 보상을 꽉꽉 채워서…」</i>\n<i>「게임 로딩 성공! 자, 지금부터 판을 뒤집어보자!」</i>\n\n소녀가 훌쩍 뛰어내리자, 귓가에 익숙한 알림음이 맴돈다.\n그녀만의 게임 시간이 드디어 시작되었다.",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4fcda005a458a2f69712f2567caf09c5.png",
+          "rarity": 5
+        },
+        "relics": [
+          {
+            "id": 61291,
+            "level": 15,
+            "pos": 1,
+            "name": "마법 소녀의 빛나는 훈장",
+            "desc": "마법 소녀의 사탕색 리본 머리핀, 마치 반짝반짝 빛나는 훈장 같다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a1c3d89dfa29f0e3c90eb675b96535fc.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 27,
+              "value": "705",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "50",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "5.4%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "6.4%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61292,
+            "level": 15,
+            "pos": 2,
+            "name": "마법 소녀의 수호 장갑",
+            "desc": "마법 소녀의 다기능 장갑, 엔터테인먼트와 전투의 기능을 하나로 통합했다. 순백의 두 손으로 모두의 소원을 수호하고 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/60963338a921e42e5862d56eb8d7be26.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 29,
+              "value": "352",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 34,
+                "value": "9.1%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "6.1%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "4.3%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61293,
+            "level": 15,
+            "pos": 3,
+            "name": "마법 소녀의 댄스 전투복",
+            "desc": "맞춤 제작된 다용도 전투복으로, 무대 의상으로도 사용할 수 있는 아이돌 미니스커트다. 편안하고 가벼우며, 쉽게 더러워지지 않는다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0834248425423f2a5e021370df8f73a.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 52,
+              "value": "32.4%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "19",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 33,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "7",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "17.4%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61294,
+            "level": 15,
+            "pos": 4,
+            "name": "마법 소녀의 계약 롱부츠",
+            "desc": "마모에 강한 롱부츠, 진정한 약속은 말을 넘어서 행동으로 실천되어야 한다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/737e0e7c4623d6b5a3ada5698be8aa0f.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 51,
+              "value": "25",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "21",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.7%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "19.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 57,
+                "value": "8.2%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63255,
+            "level": 15,
+            "pos": 5,
+            "name": "펑크 로드의 네온 시티",
+            "desc": "차원 구체 안에는 펑크 로드의 네온 시티가 봉인되어 있다. 낮과 밤의 구분이 없고, 허상과 현실의 경계가 없으며, 생명은 마치 반짝이는 바이트와 같다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d7389ce77e78ab74724795710a443bb.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 34,
+              "value": "54.0%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "19",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 63256,
+            "level": 15,
+            "pos": 6,
+            "name": "펑크 로드의 데이터 홍수",
+            "desc": "정보가 넘쳐흐르는 네트워크가 해커들의 카트리지를 서로 연결한다. 그 속을 질주하는 것은 데이터뿐만 아니라 해커의 생명도 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2a4fc99ac782256e6d5b6d1e503dfab0.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 33,
+              "value": "43.2%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 32,
+                "value": "7.7%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "8",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "5.8%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "id": 150601,
+            "pos": 1,
+            "name": "에테르 편집: 성혼+1",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8179a8ae00004f63a3c94fc32334f1d3.png",
+            "desc": "결계 내 적이 받는 피해가 20% 증가한다.\n[무적 플레이어] 상태 종료 시 [히든 스코어]를 초기화하지 않고, [히든 스코어]를 20% 유지하는 것으로 변경된다",
+            "is_unlocked": false
+          },
+          {
+            "id": 150602,
+            "pos": 2,
+            "name": "기믹이지, 버그가 아니야",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ee287d718b32081cff20545426fff9cd.png",
+            "desc": "[무적 플레이어] 상태 진입 후, 자신의 모든 버프 효과를 1턴 연장시킨다. 이번 [무적 플레이어] 상태에서 [히든 스코어]를 120pt 증가시킬 때마다(초기 [히든 스코어] 포함) 「은랑 LV.999」는 보너스 턴을 1개 획득하고 강화된 일반 공격의 발동 가능 횟수를 1회 회복한다",
+            "is_unlocked": false
+          },
+          {
+            "id": 150603,
+            "pos": 3,
+            "name": "Lv.15이 끝? 누가 적은 거야?",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6d13b11280afdcadd824da6288ff1f0a.png",
+            "desc": "전투 스킬 레벨+2, 최대 Lv.15. 일반 공격 레벨+1, 최대 Lv.10. 환락 스킬 레벨+1, 최대 Lv.15",
+            "is_unlocked": false
+          },
+          {
+            "id": 150604,
+            "pos": 4,
+            "name": "왔노라, 보았노라.. 순삭했노라",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/97370a14def719018ce9d1135a1dc217.png",
+            "desc": "[붕괴급 피해 시연]이 가하는 환락 피해는 추가로 5배의 웃음 포인트가 집계된다",
+            "is_unlocked": false
+          },
+          {
+            "id": 150605,
+            "pos": 5,
+            "name": "평타가 곧 필살기",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1d5c361447c2571193468523ddba909f.png",
+            "desc": "필살기 레벨+2, 최대 Lv.15. 특성 레벨+2, 최대 Lv.15. 환락 스킬 레벨+1, 최대 Lv.15",
+            "is_unlocked": false
+          },
+          {
+            "id": 150606,
+            "pos": 6,
+            "name": "나 혼자만 만렙!",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1f1318aea0c5ccd939de624b7230ee0e.png",
+            "desc": "강화된 일반 공격 동안 가하는 환락 피해가 50% 증소한다.\n적이 전투 진입 시, [금지/제한 약점]이 이식된다. [금지/제한 약점]: 모든 속성 약점을 보유하며 모든 속성 기초 저항이 0으로 감소한다(기초 저항이 0일 시 대응하는 속성 저항이 20% 감소하는 것으로 변경)",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [
+          {
+            "property_type": 1,
+            "base": "2212",
+            "add": "877",
+            "final": "3089"
+          },
+          {
+            "property_type": 2,
+            "base": "864",
+            "add": "778",
+            "final": "1643"
+          },
+          {
+            "property_type": 3,
+            "base": "1184",
+            "add": "903",
+            "final": "2087"
+          },
+          {
+            "property_type": 4,
+            "base": "110",
+            "add": "94",
+            "final": "204"
+          },
+          {
+            "property_type": 5,
+            "base": "85.2%",
+            "add": "0.0%",
+            "final": "85.2%"
+          },
+          {
+            "property_type": 6,
+            "base": "109.4%",
+            "add": "0.0%",
+            "final": "109.4%"
+          },
+          {
+            "property_type": 24,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 58,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 71,
+            "base": "18.0%",
+            "add": "0.0%",
+            "final": "18.0%"
+          },
+          {
+            "property_type": 7,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 9,
+            "base": "100.0%",
+            "add": "0.0%",
+            "final": "100.0%"
+          },
+          {
+            "property_type": 10,
+            "base": "12.0%",
+            "add": "0.0%",
+            "final": "12.0%"
+          },
+          {
+            "property_type": 11,
+            "base": "8.2%",
+            "add": "0.0%",
+            "final": "8.2%"
+          }
+        ],
+        "skills": [
+          {
+            "point_id": "1506001",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/78fba164495377695acbd2ef1c375f3e.png",
+            "level": 6,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point01",
+            "remake": "일반 공격",
+            "skill_stages": [
+              {
+                "desc": "지정된 단일 적에게 「은랑 LV.999」 공격력의 100%만큼 허수 속성 피해를 가한다",
+                "name": "주먹이 불끈!",
+                "level": 6,
+                "remake": "일반 공격",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/db3e3a40902f8430e43463bd9487501e.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150601",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              },
+              {
+                "desc": "총 「은랑 LV.999」 공격력의 240%만큼 허수 속성 피해를 가하며, 해당 피해는 100단으로 균등하게 나뉘어 랜덤 단일 적에게 바운스된다. 일정 단수 바운스할 때마다 바운스를 일시 중지하고 [최상급 보급상자]를 1회 발동하며, 총 3회 발동할 수 있다.\n필드 위 모든 적에게 치명적인 피해를 가했을 경우 이번 스킬은 종료되며, 공격 가능한 적이 존재하면 보너스 턴을 1개 획득하고, 남은 바운스 단수와 [최상급 보급상자] 횟수에 기반해 다시 발동한다. 턴마다 처음으로 해당 효과 발동 시, 자신의 모든 버프 효과가 1턴 연장된다.\n위의 피해를 모두 결산하면 마지막 일격을 발동하여 「은랑 LV.999」 공격력의 100%만큼 허수 속성 피해를 가하고, 해당 피해는 모든 적이 균등 분담한다.\n강화된 일반 공격은 전투 스킬 포인트를 회복할 수 없다. 보유한 [히든 스코어] 60pt당 강화된 일반 공격 동안 가하는 피해가 기존 피해의 15%만큼 증가한다, 최대 중첩수: 2스택",
+                "name": "보상 스테이지: 「울프 타임」",
+                "level": 6,
+                "remake": "일반 공격",
+                "item_url": "",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150608",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506002",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ed35e3ad6086dc4736958e4727359aa.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point02",
+            "remake": "전투 스킬",
+            "skill_stages": [
+              {
+                "desc": "웃음 포인트를 5pt 획득하고, 모든 적에게 「은랑 LV.999」 공격력의 160%만큼 허수 속성 피해를 가한다",
+                "name": "Shoot 속성 대폭발",
+                "level": 10,
+                "remake": "전투 스킬",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a92cebea8af8a7c74ca9a3baca3c1da.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150602",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506003",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d6df81edfcb9eb75a5e262067f3b1ea4.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point03",
+            "remake": "필살기",
+            "skill_stages": [
+              {
+                "desc": "[무적 플레이어] 상태에 진입하며, 행동 게이지가 100% 증가한다.\n[무적 플레이어] 상태에서는 결계를 펼친다. 「은랑 LV.999」가 [훌륭한 솜씨에는 보상을] 보유 시, 결계 내 아군이 전투 스킬 포인트를 1pt 소모할 때마다 일정 확률로 「은랑 LV.999」의 [최상급 보급상자]를 1회 발동한다. [최상급 보급상자]: 허수 속성 환락 피해를 90% 가하고, 해당 피해는 모든 적이 균등 분담하며, 랜덤으로 다음 중 1가지 효과를 발동한다.\n[초초초대검]: HP가 가장 높은 적에게 추가로 이번 총 피해량의 20%만큼 확정 피해를 가한다.\n[폭폭폭바알]: 전투 스킬 포인트를 2pt 회복한다.\n[기기괴괴콩]: 웃음 포인트를 3pt 획득한다.\n해당 효과를 발동하는 초기 고정 확률은 100%이며, 발동 성공 후 다음 발동 고정 확률은 현재 확률의 20%로 감소한다. 발동 전 목표가 처치될 경우 새로 등장한 적에게 발동한다",
+                "name": "무적 플레이어, 가동!",
+                "level": 10,
+                "remake": "필살기",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/55ea7394055ee5aa8e579d6e5edcad1b.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150603",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506004",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a77429112797f2316fd358bfd4d8d057.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point04",
+            "remake": "특성",
+            "skill_stages": [
+              {
+                "desc": "[히든 스코어]가 60pt에 도달하면 필살기를 활성화할 수 있으며, 최대치 도달 후에도 240pt 초과할 수 있다.\n웃음 포인트 획득 시 「은랑 LV.999」는 같은 양의 [히든 스코어]를 획득한다. [히든 스코어] 1pt당 치명타 확률이 0.40% 증가한다. 치명타 확률이 100%에 도달하면 나머지 [히든 스코어] 1pt당 치명타 피해가 0.80% 증가하는 것으로 변경된다.\n[무적 플레이어] 상태에서 「은랑 LV.999」는 제어류 디버프 상태에 면역이고, 필살기를 발동할 수 없으며, 강화된 일반 공격 및 강화된 환락 스킬을 보유하고, 강화된 일반 공격을 3회 완전히 발동하면 [무적 플레이어] 상태가 종료된다. [무적 플레이어] 상태 종료 시 [히든 스코어]는 초기화된다.\n[훌륭한 솜씨에는 보상을] 보유 시, 일반 공격 또는 전투 스킬을 발동하면 피격된 적에게 허수 속성 환락 피해를 40% 가하며, 강화된 일반 공격의 스킬 피해가 동일한 배율의 환락 피해로 변경된다",
+                "name": "나만 믿어, 버스 태워줄게",
+                "level": 10,
+                "remake": "특성",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/86edcbde606e81ab8f5bd1cc3a8d3027.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "999 디펜더",
+                  "desc": "「은랑 LV.999」 획득 후 또는 현재 파티에 「은랑 LV.999」가 존재할 시 다음 효과를 획득한다. 전투 중 적이 아군에게 제어류 디버프 상태를 부여하면 모든 아군은 [방화벽]을 획득한다, 지속 시간: 1턴. [방화벽] 상태에서 아군은 적이 부여하는 제어류 디버프 상태에 면역된다. 해당 효과는 웨이브마다 최대 1회 발동한다"
+                },
+                "skill_id": "150604",
+                "special_point_type": "PointTypeSPSilverWolf",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeSPSilverWolf"
+          },
+          {
+            "point_id": "1506007",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5b23c864e579b28653bc33211e99d86d.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point05",
+            "remake": "비술",
+            "skill_stages": [
+              {
+                "desc": "[기기괴괴콩]을 소환한다. 다시 사용하면 소환이 해제된다. 비술 사용 시 비술 포인트를 소모하지 않으며, 비술 포인트가 0일 경우 소환이 해제되고 비술을 사용할 수 없다.\n[기기괴괴콩]은 일정 범위 내의 일반 적을 공포 상태에 빠트리고, 동시에 자동으로 일반 적을 탐색 및 공격하며, 비술 포인트를 1pt 소모해 전투 진입 없이 즉시 처치한다.\n[기기괴괴콩]이 필드에 있을 시, 전투 진입 후 웨이브가 시작될 때마다 [기기괴괴콩]에 해당하는 [최상급 보급상자]를 1회 발동하고, 이번에 가하는 환락 피해는 [훌륭한 솜씨에는 보상을] 99pt로 고정 집계된다",
+                "name": "이게 바로 0티어 비술이야",
+                "level": 1,
+                "remake": "비술",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d1eb1574fa5b48b3bdc5846225a21ab3.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150607",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506101",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ca6981f4df828c411f3eb20c58d5573.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point06",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "속도가 160 이상일 시, 자신의 환락도가 50% 증가하고, 이후 초과한 속도 1pt당 자신의 환락도가 2% 증가한다(초과한 속도는 최대 100pt까지 계산)",
+                "name": "페이크 엔딩 스피드런 공략",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ca6981f4df828c411f3eb20c58d5573.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506102",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4867d9666dd92e7a8d6d0ab8e18f1e57.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point07",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "발동한 환락 스킬에 집계된 웃음 포인트가 20pt 이상일 시, 추가로 [히든 스코어]를 20pt 획득한다(40pt 이상일 시, 다시 추가로 20pt 획득한다)",
+                "name": "진엔딩 개방 조건",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4867d9666dd92e7a8d6d0ab8e18f1e57.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506103",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fe37be6232a3d61198452b34b973ecf3.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point08",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "[무적 플레이어] 상태 진입 후, [히든 스코어]를 20pt 획득한다",
+                "name": "히든 스테이지 업적 올 클리어",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fe37be6232a3d61198452b34b973ecf3.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506201",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point09",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506203",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506101",
+            "anchor": "Point11",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506205",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506102",
+            "anchor": "Point13",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506207",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506206",
+            "anchor": "Point15",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506210",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506209",
+            "anchor": "Point18",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506202",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point10",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506206",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506205",
+            "anchor": "Point14",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506209",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506208",
+            "anchor": "Point17",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506204",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506101",
+            "anchor": "Point12",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "환락도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506208",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1506103",
+            "anchor": "Point16",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "환락도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1506420",
+            "point_type": 4,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63f90db500ac04a30383dbd47062d4cc.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point22",
+            "remake": "환락 스킬",
+            "skill_stages": [
+              {
+                "desc": "[히든 스코어]를 15pt 획득한다",
+                "name": "레전드급 컨트롤 리플레이",
+                "level": 10,
+                "remake": "환락 스킬",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63f90db500ac04a30383dbd47062d4cc.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150620",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "999"
+              },
+              {
+                "desc": "피해를 6회 가하며, 회당 랜덤 단일 적에게 허수 속성 환락 피해를 90% 가한다. [최상급 보급상자]가 발동될 고정 확률을 기본 수치로 초기화한다",
+                "name": "붕괴급 피해 시연",
+                "level": 10,
+                "remake": "환락 스킬",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63f90db500ac04a30383dbd47062d4cc.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150621",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "999"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          }
+        ],
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8b785b8abeecc6181c55c6fc759c213e.png",
+        "element_id": 64,
+        "servant_detail": {
+          "servant_id": "0",
+          "servant_name": "",
+          "servant_icon": "",
+          "servant_properties": [],
+          "servant_skills": [],
+          "is_health_secret": false
+        },
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      },
+      {
+        "id": 1415,
+        "level": 80,
+        "name": "키레네",
+        "element": "ice",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1415@2x.png",
+        "equip": {
+          "id": 21054,
+          "level": 80,
+          "rank": 5,
+          "name": "이야기의 다음 페이지",
+          "desc": "산들바람에 물결치는 밀밭 속에서 소녀는 아무것도 적히지 않은 수기를 들고 그 사이를 거닌다.\n\n엘리사이 에데스 밖, 낯설고도 익숙한 도시 국가에서, 각양각색의 동료들이 서로를 만나고 꿈 같은 여정이 시작될 것이다…….\n\n<i>「이번엔 나와 함께……」</i>\n밀밭의 끝에서 오랫동안 기다려온 소녀가 책장을 덮고 「미래」를 향해 손을 내민다——\n\n<i>「이야기의 새로운 장을 써 보자♪」</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a5d543091a4e8e6ae54875c23a23ca7.png",
+          "rarity": 4
+        },
+        "relics": [
+          {
+            "id": 61271,
+            "level": 15,
+            "pos": 1,
+            "name": "구세주의 등정 후드",
+            "desc": "전설 속 구세주가 비바람을 피할 때 사용했다는 후드. 실제 모습은 음유시인의 묘사와 다를 수 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/28204a09da3ff488f8acfe36d3c7d976.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 27,
+              "value": "705",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "55",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "4.3%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "6.4%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61272,
+            "level": 15,
+            "pos": 2,
+            "name": "구세주의 보호 장갑",
+            "desc": "전설 속 구세주가 역경을 헤쳐나갈 때 착용했다는 보호 장갑. 실제 모습은 음유시인의 묘사와 다를 수 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e8bb74afc8d6e7f977b94839a59b06d1.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 29,
+              "value": "352",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "84",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 33,
+                "value": "8.6%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "5",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61273,
+            "level": 15,
+            "pos": 3,
+            "name": "구세주의 전승 전투복",
+            "desc": "전설 속 구세주가 전투에서 착용했다는 의복. 실제 모습은 음유시인의 묘사와 다를 수 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c8af7fa9a094546929f2e9e23d471a79.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 53,
+              "value": "64.8%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "33",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "4.3%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "9.0%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61274,
+            "level": 15,
+            "pos": 4,
+            "name": "구세주의 개간 부츠",
+            "desc": "전설 속 구세주가 산을 넘고 물을 건널 때 착용했다는 부츠. 실제 모습은 음유시인의 묘사와 다를 수 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59bb71b5ccd5b2dc67dc0c39182c292f.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 51,
+              "value": "25",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "42",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 32,
+                "value": "8.2%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 59,
+                "value": "10.3%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63235,
+            "level": 15,
+            "pos": 5,
+            "name": "앰포리어스의 서풍의 끝",
+            "desc": "차원 구체에 「내가 쓰는 대로」의 한 챕터인 「영원의 페이지」가 봉인되어 있다. 꽃향기, 서풍의 온기… 그리고 열린 결말이 담겨 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cb3a6508b96044481fc4a9721f3b6310.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 16,
+              "value": "38.8%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "57",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "14.5%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "2",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "5.1%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 63236,
+            "level": 15,
+            "pos": 6,
+            "name": "앰포리어스의 영원한 시편",
+            "desc": "이야기의 끝자락에서, 3천만 번의 데이터가 완전한 시편으로 변하고, 집필자가 써 내려간 세월은 은하의 기억 속에 남아 영원히 바래지 않을 것이다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a236112d3de1e400b58ea2401e000849.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 32,
+              "value": "43.2%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "71",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 31,
+                "value": "38",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "9.7%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "4",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "id": 141501,
+            "pos": 1,
+            "name": "시의 시작점에 존재하는 공백",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6b6f3ea06d32242569e36f18b6b8b22a.png",
+            "desc": "데미우르고스가 기억 정령 스킬 [「진아」에 바치는 시]를 발동하여 [꽃과 화살의 무곡] 발동 시 [추억]을 6pt 획득하고, 이번 공격의 바운스 횟수가 추가로 12회 증가한다",
+            "is_unlocked": false
+          },
+          {
+            "id": 141502,
+            "pos": 2,
+            "name": "내일을 투영하는 열세 빛깔",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f18bb3745094212c114b337c043b7b8.png",
+            "desc": "전투 진입 시 추가로 [추억]을 12pt 획득한다. 데미우르고스 기억 정령 스킬의 버프 효과를 획득한 서로 다른 아군 캐릭터 1명당 아군이 전투 스킬의 결계를 통해 가하는 확정 피해 배율이 6% 증가하며, 최대 24% 증가한다",
+            "is_unlocked": false
+          },
+          {
+            "id": 141503,
+            "pos": 3,
+            "name": "너로 인해, 내가 쓰는 대로",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5d322d4d3d1999d7d5e3fd7f49b18d53.png",
+            "desc": "필살기 레벨+2, 최대 Lv.15. 특성 레벨+2, 최대 Lv.15. 기억 정령 스킬 레벨+1, 최대 Lv.10",
+            "is_unlocked": false
+          },
+          {
+            "id": 141504,
+            "pos": 4,
+            "name": "웃으며 다음 페이지를 써 내려가 줘",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/81faae4c1f5ff3de1374bd88ce5de398.png",
+            "desc": "데미우르고스가 [꽃과 화살의 무곡]을 1회 발동할 때마다 이번 전투에서 기억 정령 스킬 [「진아」에 바치는 시] 발동 시 바운스 피해 배율이 6% 증가한다, 최대 중첩수: 24스택",
+            "is_unlocked": false
+          },
+          {
+            "id": 141505,
+            "pos": 5,
+            "name": "어제의 화원이 가득 담긴 눈빛",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8a4aed869500241c8d6ff037ae24b632.png",
+            "desc": "전투 스킬 레벨+2, 최대 Lv.15. 일반 공격 레벨+1, 최대 Lv.10. 기억 정령 특성 레벨+1, 최대 Lv.10",
+            "is_unlocked": false
+          },
+          {
+            "id": 141506,
+            "pos": 6,
+            "name": "잔잔한 물결이 된 기억♪",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c77acc1d1ba2d00180e0c9b2bb2f125.png",
+            "desc": "키레네가 처음으로 필살기 발동 시 모든 아군의 행동 게이지가 100% 증가한다. 데미우르고스가 기억 정령 스킬 [「진아」에 바치는 시]를 발동해 [꽃과 화살의 무곡]을 발동할 때마다 이번 전투에 발동한 횟수에 따라 아래 효과를 획득한다.\n1회: 데미우르고스가 필드에 있을 시 모든 적의 방어력이 20% 감소한다.\n2회 이상: 모든 아군의 행동 게이지가 24% 증가한다",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [
+          {
+            "property_type": 1,
+            "base": "2455",
+            "add": "3189",
+            "final": "5645"
+          },
+          {
+            "property_type": 2,
+            "base": "816",
+            "add": "480",
+            "final": "1297"
+          },
+          {
+            "property_type": 3,
+            "base": "979",
+            "add": "457",
+            "final": "1436"
+          },
+          {
+            "property_type": 4,
+            "base": "101",
+            "add": "59",
+            "final": "160"
+          },
+          {
+            "property_type": 5,
+            "base": "52.1%",
+            "add": "0.0%",
+            "final": "52.1%"
+          },
+          {
+            "property_type": 6,
+            "base": "158.5%",
+            "add": "0.0%",
+            "final": "158.5%"
+          },
+          {
+            "property_type": 16,
+            "base": "38.8%",
+            "add": "0.0%",
+            "final": "38.8%"
+          },
+          {
+            "property_type": 58,
+            "base": "10.3%",
+            "add": "0.0%",
+            "final": "10.3%"
+          },
+          {
+            "property_type": 71,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 7,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 9,
+            "base": "100.0%",
+            "add": "0.0%",
+            "final": "100.0%"
+          },
+          {
+            "property_type": 10,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 11,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          }
+        ],
+        "skills": [
+          {
+            "point_id": "1415001",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b4227156a02308a113cac6a7d370f55d.png",
+            "level": 4,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point01",
+            "remake": "일반 공격",
+            "skill_stages": [
+              {
+                "desc": "[추억]을 1pt 획득하고, 지정된 단일 적에게 키레네 HP 최대치의 40%만큼 얼음 속성 피해를 가한다",
+                "name": "봐, 희망의 시작을!",
+                "level": 4,
+                "remake": "일반 공격",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5f750932774aa0929feb4425070c0b29.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141501",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              },
+              {
+                "desc": "[추억]을 3pt 획득하고, 지정된 단일 적에게 키레네 HP 최대치의 24%만큼 얼음 속성 피해를 가하며, 이후 모든 적에게 키레네 HP 최대치의 24%만큼 얼음 속성 피해를 가한다.\n[사랑과 내일을 향해♪]는 전투 스킬 포인트를 회복할 수 없다",
+                "name": "사랑과 내일을 향해♪",
+                "level": 4,
+                "remake": "일반 공격",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/04ce0ef466ff9ee4e78a612bc0fbca7e.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141508",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415002",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b2c6affe459f28e1cc6a5fb353bbabce.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point02",
+            "remake": "전투 스킬",
+            "skill_stages": [
+              {
+                "desc": "[추억]을 3pt 획득하고 결계를 펼친다, 지속 시간: 2턴, 키레네의 턴이 시작될 때마다 결계 지속 턴 수가 1 감소한다. 결계가 지속되는 동안 모든 아군이 피해를 1회 가할 때마다 추가로 기존 피해의 24%만큼 확정 피해를 1회 더 가한다. 키레네가 전투 불능 상태에 빠질 시 결계도 해제된다",
+                "name": "피어나라, 내세의 낙원이여",
+                "level": 10,
+                "remake": "전투 스킬",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e893ee1e7a1b6d24ead20f7a6b5cde8d.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141502",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415003",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d749fc5075319e28df3f62cecf7d782.png",
+            "level": 9,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point03",
+            "remake": "필살기",
+            "skill_stages": [
+              {
+                "desc": "기억 정령 데미우르고스를 소환하여 대상이 즉시 보너스 턴을 1개 획득하게 하고 모든 동료의 필살기를 활성화한다. 이후 [과거의 물결] 상태에 진입하고 일반 공격이 [사랑과 내일을 향해♪]로 강화되며, 해당 일반 공격만 사용할 수 있다. 또한, 키레네와 데미우르고스의 치명타 확률이 46% 증가하며, 전투 스킬의 결계를 펼치고 전투 스킬의 결계에 지속 시간이 없어진다.\n단일 전투에서 1회만 발동할 수 있으며, 데미우르고스는 기본 상태에서 HP 최대치를 키레네 HP 최대치의 100%만큼 보유한다",
+                "name": "시의 「◦」, 서약의 「∞」",
+                "level": 9,
+                "remake": "필살기",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4de686da60b4e2af28d104f61980b20f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141503",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              },
+              {
+                "desc": "데미우르고스가 즉시 보너스 턴을 1개 획득한다",
+                "name": "첫 만남 같은 재회",
+                "level": 9,
+                "remake": "필살기",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/87939b7fb500926aa7be0f87fcc1f9ff.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141514",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415004",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea387b80cf1a33d57794f0c7895f8a15.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point04",
+            "remake": "특성",
+            "skill_stages": [
+              {
+                "desc": "전투 시작 시 또는 키레네 행동 후 임의 상태의 다른 아군 캐릭터와 해당 캐릭터의 기억 정령이 [미래]를 획득하며, [미래]를 보유한 아군이 행동 시 [미래]를 소모하고 키레네가 [추억]을 1pt 획득한다. 키레네는 [추억] 24pt 도달 시 필살기를 활성화하고 자신의 모든 디버프 효과를 해제할 수 있으며, [과거의 물결] 상태일 경우 [추억] 12pt 도달 시 필살기를 활성화할 수 있고, 최대치 도달 후에도 최대 27pt까지 초과할 수 있다. 키레네가 필드에 있을 시 모든 아군이 가하는 피해가 20.0% 증가한다",
+                "name": "노래처럼 모인 모두의 염원",
+                "level": 10,
+                "remake": "특성",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/62133e354bea0047c919378319c14c90.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141504",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415007",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/08beb84b3f467c7ca8233d136d56977d.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point05",
+            "remake": "비술",
+            "skill_stages": [
+              {
+                "desc": "비술 사용 후 자신의 주위에 30초 동안 지속되는 특수 영역을 1개 만든다. 특수 영역 내의 적은 [이 순간은 영원하리] 상태에 빠지고, [이 순간은 영원하리] 상태의 적은 모든 행동을 중지한다. 특수 영역 내 아군 캐릭터의 이동 속도가 50% 증가한다. 지속 시간 내에 전투에 진입하면 전투 스킬의 결계를 펼친다. 아군이 만든 영역 효과는 최대 1개만 존재할 수 있다",
+                "name": "서풍의 끝자락, 영원한 평안",
+                "level": 1,
+                "remake": "비술",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c9c0982920bd7d95945e0105749236a5.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "141507",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415101",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/91a3256ae9aa8716683b420fe6b8687f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point06",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "동료의 기억 정령이 소환될 시 [미래]를 획득하며, 기억 정령이 보유한 [미래]는 소모되지 않는다",
+                "name": "기억의 순수한 아이",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/91a3256ae9aa8716683b420fe6b8687f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415102",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bd7bde53ca8be04cc8e32d75926904e.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point07",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "아군 파티에 키레네를 제외한 황금의 후예 또는 「기억」 운명의 길 캐릭터가 1명/2명/3명 있으면, 키레네가 전투 시작 시 [추억]을 2/3/6pt 획득한다",
+                "name": "세월의 여행자",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bd7bde53ca8be04cc8e32d75926904e.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415103",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6a8f2fc1ac555201a4717d96e832b0ae.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point08",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "키레네의 속도가 180pt 이상일 시 모든 아군이 가하는 피해가 20% 증가하고, 이후 속도가 1pt 초과할 때마다 키레네와 데미우르고스의 얼음 속성 저항 관통이 2% 증가하며, 초과한 속도는 최대 60pt까지 계산된다",
+                "name": "삼상의 인과",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6a8f2fc1ac555201a4717d96e832b0ae.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415201",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point09",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 피해 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415203",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415201",
+            "anchor": "Point11",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 피해 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415205",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415101",
+            "anchor": "Point13",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 피해 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415207",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415102",
+            "anchor": "Point15",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 피해 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415210",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415209",
+            "anchor": "Point18",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 피해 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24534a23feb11375521b2a86a850f7c6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415202",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415201",
+            "anchor": "Point10",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415206",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415102",
+            "anchor": "Point14",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415209",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415208",
+            "anchor": "Point17",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415204",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415101",
+            "anchor": "Point12",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "HP 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1415208",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1415103",
+            "anchor": "Point16",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "HP 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca8046e6ea0721177109d88134f413b6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          }
+        ],
+        "base_type": 8,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6525119666c56f5aa4ff61a74cff9210.png",
+        "element_id": 4,
+        "servant_detail": {
+          "servant_id": "11415",
+          "servant_name": "데미우르고스",
+          "servant_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ac43a97ea82c35b987adbf79dbcd830f.png",
+          "servant_properties": [
+            {
+              "property_type": 1,
+              "base": "2455",
+              "add": "3189",
+              "final": "5645"
+            },
+            {
+              "property_type": 2,
+              "base": "816",
+              "add": "480",
+              "final": "1297"
+            },
+            {
+              "property_type": 3,
+              "base": "979",
+              "add": "457",
+              "final": "1436"
+            },
+            {
+              "property_type": 4,
+              "base": "0",
+              "add": "0",
+              "final": "0"
+            },
+            {
+              "property_type": 5,
+              "base": "52.1%",
+              "add": "0.0%",
+              "final": "52.1%"
+            },
+            {
+              "property_type": 6,
+              "base": "158.5%",
+              "add": "0.0%",
+              "final": "158.5%"
+            },
+            {
+              "property_type": 16,
+              "base": "38.8%",
+              "add": "0.0%",
+              "final": "38.8%"
+            },
+            {
+              "property_type": 58,
+              "base": "10.3%",
+              "add": "0.0%",
+              "final": "10.3%"
+            },
+            {
+              "property_type": 71,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            },
+            {
+              "property_type": 7,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            },
+            {
+              "property_type": 9,
+              "base": "100.0%",
+              "add": "0.0%",
+              "final": "100.0%"
+            },
+            {
+              "property_type": 10,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            },
+            {
+              "property_type": 11,
+              "base": "0.0%",
+              "add": "0.0%",
+              "final": "0.0%"
+            }
+          ],
+          "servant_skills": [
+            {
+              "point_id": "1415301",
+              "point_type": 4,
+              "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/eae6e7e91757f017184053613de5f0ca.png",
+              "level": 6,
+              "is_activated": true,
+              "is_rank_work": false,
+              "pre_point": "0",
+              "anchor": "Point19",
+              "remake": "기억 정령 스킬",
+              "skill_stages": [
+                {
+                  "desc": "모든 적에게 데미우르고스 HP 최대치의 60%만큼 얼음 속성 피해를 가한다",
+                  "name": "꽃과 화살의 무곡",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2bf07177e665cb3eeb8df73df0d94ddc.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141501",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                },
+                {
+                  "desc": "지정된 단일 아군 캐릭터에게 버프 효과를 부여한다. 해당 캐릭터가 황금의 후예일 시 대상이 <icon SpriteName=AvatarCyrene id=0 width=1 height=1>특수 효과를 획득한다. 해당 캐릭터가 황금의 후예가 아닐 시 대상이 가하는 피해가 40% 증가한다, 지속 시간: 2턴, 이 효과는 대상의 기억 정령에게도 적용된다",
+                  "name": "이 시를, 모든 생명에 바치리",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141502",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {
+                    "AvatarCyrene": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/10/17/534fa564293c081deb385339cf3103c9_3316832398114035216.png"
+                  },
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                }
+              ],
+              "special_point_type": "PointTypeXiLian",
+              "link_to_avatar_skills": [
+                {
+                  "desc": "키레네가 데미우르고스를 제외한 동료 1명으로부터 [추억]을 획득할 때마다, 데미우르고스가 [꽃과 화살의 무곡] 발동 시 추가로 랜덤 단일 적에게 데미우르고스 HP 최대치의 60%만큼 얼음 속성 피해를 1회 가한다. 키레네가 필살기 발동 후 또는 데미우르고스가 소환될 시 데미우르고스가 [이야기]를 1pt 획득하며, [이야기] 3pt 도달 시 데미우르고스가 모든 [이야기]를 소모하고 즉시 보너스 턴을 1개 획득하며, 자동으로 [꽃과 화살의 무곡]을 발동한다",
+                  "name": "「진아」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141526",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1415",
+                    "name": "키레네"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "전투 내내 적용된다. 파이논에게 발동 후 파이논이 [불씨]를 6pt 획득하며, 변신 시 [영원히 이어지는 불길]을 획득한다. 변신 시 [불씨]가 12pt를 초과하면 1pt 초과할 때마다 카오스라나의 치명타 피해가 12% 증가하며, 최대 72% 증가한다. [영원히 이어지는 불길] 보유 시 카오스라나의 치명타 확률이 16.0% 증가하며, 카오스라나의 보너스 턴 소진 후 변신이 종료되지 않고, 모든 카오스라나의 보너스 턴을 초기화하며 [훼멸]을 4pt 획득한다. 보너스 턴 시작 시 카오스라나는 HP를 현재 HP의 15%만큼 소모한다. 공격 발동 후 추가 피해를 5회 가하며, 피해를 가할 때마다 랜덤 단일 적에게 카오스라나 공격력의 10.0%만큼 화염 속성 추가 피해를 가한다",
+                  "name": "「부세」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141521",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1408",
+                    "name": "파이논"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1회만 적용된다. 아낙사에게 발동 시 아군의 전투 스킬 포인트를 1pt 회복하고 아낙사가 즉시 행동하게 하며, 아낙사 전투 스킬의 피해 횟수를 3회 증가시킨다, 지속 시간: 1턴. 아낙사가 다음에 일반 공격, 전투 스킬 발동 시 [참된 지식]을 획득한다. [참된 지식]: 모든 「지식」 운명의 길 캐릭터의 공격력이 60% 증가하고, 가하는 전투 스킬 피해가 40% 증가하며, 아낙사의 다음 턴 시작 시까지 지속된다",
+                  "name": "「이성」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141518",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1405",
+                    "name": "아낙사"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1회만 적용된다. 아글라이아에게 발동 시 아글라이아가 [낭만]을 획득하고 의상공 기억 정령 특성의 속도 증가 효과 스택 수가 즉시 최대치로 중첩된다. 아글라이아 또는 의상공이 공격 후 [낭만]을 소모하고 자신의 에너지를 70pt 회복한다. 아글라이아와 의상공이 가하는 피해가 72% 증가하고, 목표의 방어력을 36% 무시하며, 아글라이아의 [지고의 자태] 상태가 종료될 때까지 지속된다",
+                  "name": "「낭만」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141514",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1402",
+                    "name": "아글라이아"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1회만 적용된다. 마이데이에게 발동 시 마이데이가 빠진 모든 제어류 디버프 상태를 해제한다. 마이데이가 [피의 원한] 상태면 마이데이가 충전을 소모하지 않는 [신을 죽여 신이 된 자]를 자동으로 1회 발동하고, 이번 공격에 마이데이의 치명타 피해가 200% 증가하며, 발동 전에 목표가 처치되면 필드에 새로 등장한 적에게 발동한다. 마이데이가 [피의 원한] 상태가 아니면 마이데이의 행동 게이지가 100% 증가한다",
+                  "name": "「분쟁」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141516",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1404",
+                    "name": "마이데이"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "전투 내내 적용된다. 카스토리스에게 발동 시 [새로운 꽃술]은 200%까지 초과할 수 있다. 죽음의 용 소환 시 초과한 [새로운 꽃술]을 모두 소모하고, 초과 수치를 1% 소모할 때마다 이번에 소환한 죽음의 용이 특성 [묘지를 불사르는 어둠의 날개]의 스킬 효과 발동 시 가하는 피해 배율이 0.24% 증가한다. 소환 시 필드 위 적이 2기 이하면 피해 배율이 추가로 0.48% 증가한다",
+                  "name": "「생사」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141517",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1407",
+                    "name": "카스토리스"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "전투 내내 적용된다. 사이퍼에게 발동 시 사이퍼가 가하는 피해가 36% 증가하고 [단골손님]의 방어력이 20% 감소하며, [단골손님] 이외의 적의 방어력이 12% 감소한다",
+                  "name": "「계략」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141520",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1406",
+                    "name": "사이퍼"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "전투 내내 적용된다. 트리비에게 발동 시 트리비가 가하는 피해가 적의 방어력을 12% 무시한다. 트리비가 추가 공격을 발동해 트리비의 결계의 추가 피해 발동 시 추가 피해를 추가로 1회 가한다",
+                  "name": "「통로」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141515",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1403",
+                    "name": "트리비"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "전투 내내 적용된다. 케리드라에게 발동 후 [군공]을 보유한 캐릭터의 치명타 피해가 30% 증가하고, 기습 종료 후 케리드라가 충전을 1pt 획득한다",
+                  "name": "「율법」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141523",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1412",
+                    "name": "케리드라"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "전투 내내 적용된다. 에버나이트에게 발동 후 「긴 밤」이 기억 정령 스킬 [이슬처럼 사라지는 미몽] 발동 시 가하는 피해가 18% 증가하고, 에버나이트가 전투 스킬/필살기 발동 후 추가로 [기억 물질]을 1pt 획득한다. 에버나이트 전투 스킬의 치명타 피해 증가 효과가 추가로 에버나이트 치명타 피해의 12%만큼 증가한다",
+                  "name": "「세월」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141524",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1413",
+                    "name": "에버나이트"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "데미우르고스가 기억 정령 스킬을 발동하면 히아킨이 [「천공」에 바치는 시]를 2스택 획득한다. 히아킨에게 발동 시 히아킨의 에너지를 24pt 회복한다. 히아킨이 [「천공」에 바치는 시]를 보유한 상태에서 치유를 제공하면, 이카의 기억 정령 스킬에 계산되는 치유 수치가 추가로 이번 치유 수치의 72%만큼 증가한다. 히아킨이 전투 스킬/필살기를 발동하면 [「천공」에 바치는 시]를 1스택 소모한다",
+                  "name": "「천공」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141519",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1409",
+                    "name": "히아킨"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "1회만 적용된다. 히실렌스에게 발동 시 히실렌스가 [따뜻한 해류]를 획득한다. 히실렌스가 공격 발동 후 [따뜻한 해류]를 소모하고 자신의 에너지를 60pt 회복한다. 이번 전투에서 히실렌스가 가하는 피해가 120% 증가하며, 일반 공격/전투 스킬을 발동해 적 공격 후 피격된 적이 현재 받는 모든 지속 피해가 즉시 기존 피해의 60%/80%만큼 피해를 생성한다",
+                  "name": "「바다」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141522",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1410",
+                    "name": "히실렌스"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "데미우르고스가 기억 정령 스킬 발동 시 단항•등황이 [「대지」에 바치는 시]를 획득하고, [용령]의 다음 3회 공격이 상응하는 속성의 추가 피해를 [전우] 실드량의 80%만큼 가한다. 단항•등황이 [「대지」에 바치는 시] 보유 시 [전우]가 가하는 피해가 24.0% 증가한다. 단항•등황에게 발동 시 용령의 행동 게이지가 100% 증가하며, 용령이 다음 행동 시 단항•등황 필살기의 강화 효과를 획득하고, 제공하는 실드량이 기존 실드량의 150%가 되며, 단항•등황 필살기의 강화 횟수를 소모하지 않는다",
+                  "name": "「대지」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141525",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "1414",
+                    "name": "단항•등황"
+                  },
+                  "linked_skill_id": "1141502"
+                },
+                {
+                  "desc": "전투 내내 적용된다. 개척자•기억에게 발동 시 개척자•기억의 공격력이 데미우르고스 HP 최대치의 16%만큼 증가하며, 동시에 개척자•기억의 치명타 확률이 데미우르고스 치명타 확률의 72%만큼 증가한다. 해당 효과는 미미에게도 적용된다. 이번 전투에서 개척자•기억이 강화된 일반 공격 발동 후 데미우르고스는 즉시 보너스 턴을 1개 획득하고 자동으로 [꽃과 화살의 무곡]을 발동하며, 발동 전에 목표가 처치되면 필드에 새로 등장한 적에게 발동한다",
+                  "name": "「창세」에 바치는 시",
+                  "level": 6,
+                  "remake": "기억 정령 스킬",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff58cfdc63f40c1b16ee4ab66774f910.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141513",
+                  "special_point_type": "PointTypeXiLian",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "8007",
+                    "name": "sora"
+                  },
+                  "linked_skill_id": "1141502"
+                }
+              ]
+            },
+            {
+              "point_id": "1415302",
+              "point_type": 4,
+              "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7b33276a476d48cf8bc5bee7bdf745d6.png",
+              "level": 6,
+              "is_activated": true,
+              "is_rank_work": false,
+              "pre_point": "0",
+              "anchor": "Point20",
+              "remake": "기억 정령 특성",
+              "skill_stages": [
+                {
+                  "desc": "데미우르고스의 속도가 0으로 유지되고, 행동 서열에 나타나지 않으며, 필드에 있을 시 경계 밖으로 간주한다. 키레네의 HP 백분율이 변하면 데미우르고스의 HP 백분율도 이에 따라 변한다. 데미우르고스가 필드에 있으면 키레네와 데미우르고스의 HP 최대치가 24% 증가한다. 데미우르고스가 스킬 발동 후 자신의 모든 지속 효과 지속 턴 수가 1 감소한다",
+                  "name": "모든 과거에서의 기다림",
+                  "level": 6,
+                  "remake": "기억 정령 특성",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2713d4a0a940c6921f22779cb3afb69d.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141503",
+                  "special_point_type": "PointTypeNormal",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                },
+                {
+                  "desc": "데미우르고스가 소환될 시 모든 아군의 제어류 디버프 상태를 해제한다",
+                  "name": "「안녕, 세상아♪」",
+                  "level": 6,
+                  "remake": "기억 정령 특성",
+                  "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2713d4a0a940c6921f22779cb3afb69d.png",
+                  "is_activated": true,
+                  "is_rank_work": false,
+                  "exclusive_skill": {
+                    "name": "",
+                    "desc": ""
+                  },
+                  "skill_id": "1141505",
+                  "special_point_type": "PointTypeNormal",
+                  "desc_icon_map": {},
+                  "linked_avatar": {
+                    "avatar_id": "0",
+                    "name": ""
+                  },
+                  "linked_skill_id": "0"
+                }
+              ],
+              "special_point_type": "PointTypeNormal",
+              "link_to_avatar_skills": []
+            }
+          ],
+          "is_health_secret": false
+        },
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      },
+      {
+        "id": 1502,
+        "level": 80,
+        "name": "효광",
+        "element": "physical",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1502@2x.png",
+        "equip": {
+          "id": 21064,
+          "level": 80,
+          "rank": 5,
+          "name": "슈룸 모험기",
+          "desc": "<i>「마치슈룸, 파키 비경에 온 걸 환영해~♥~」</i>\n<i>「단슈룸, 그렇게 굳은 표정 짓지 말고 웃어봐!」</i>\n<i>「그레이슈룸, 벌써 이 대왕님의 매력에 푹 빠진 거야? 아주 좋아!」</i>\n<i>「그리고 꾸꾸 슈룸——그래 너, 아주 맛있어 보이는걸~」</i>\n\n어서 도망쳐, 인간의 욕망은 채울 수 없는 토끼굴이니까——\n이리 와, 웃어봐, 이 화려한 세계의 일원이 되는 거야——\n\n<i>「당신만을 위한 프로그램에 오신 걸 환영합니다. 누구나 귀여운 스파키가 될 수 있어요!」</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png",
+          "rarity": 4
+        },
+        "relics": [
+          {
+            "id": 61301,
+            "level": 15,
+            "pos": 1,
+            "name": "점술가의 연산 옥조",
+            "desc": "경천이 몸에 지니는 외장형 옥조. 인간의 힘으로는 천명을 다 헤아릴 수 없음을 깊이 느끼며, 그는 이것으로 쉬지 않고 미래를 점쳐보았다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1d879fed4e91e27a28516f9455208322.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 27,
+              "value": "705",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "16",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "5.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 31,
+                "value": "38",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61302,
+            "level": 15,
+            "pos": 2,
+            "name": "점술가의 기계 의수",
+            "desc": "탈라사의 전장에서 한쪽 팔을 잃은 후, 경천이 자신을 위해 만든 의수——차갑고 정확하기에, 마치 그의 점괘와도 같았다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a42d973db0e4d973da92249638e08e7b.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 29,
+              "value": "352",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 51,
+                "value": "6",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "5.1%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 59,
+                "value": "11.6%",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 31,
+                "value": "38",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61303,
+            "level": 15,
+            "pos": 3,
+            "name": "점술가의 관천 성포",
+            "desc": "옥궐 태복사의 제식 도포는 일반적으로 격식 있는 자리에서 입는다. 거의 입을 일이 없어서인지 마치 새것처럼 보인다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3c513ff02dc35d9d5d00e5967660b6da.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 52,
+              "value": "32.4%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 31,
+                "value": "61",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 34,
+                "value": "13.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "2",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "11.6%",
+                "times": 2,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 61304,
+            "level": 15,
+            "pos": 4,
+            "name": "점술가의 등운화",
+            "desc": "경천이 만든 신발, 그가 전장을 날아다니며 정보를 수집하는 데 도움을 주었다. 지금은 옥궐 태복사에 전시되어 후세가 볼 수 있게 하였다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea5e3ee974910940b3e22ffa87ebc49e.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 51,
+              "value": "25",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 29,
+                "value": "21",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 52,
+                "value": "8.4%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "16.8%",
+                "times": 3,
+                "is_preview": false
+              },
+              {
+                "property_type": 59,
+                "value": "5.1%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63175,
+            "level": 15,
+            "pos": 5,
+            "name": "루샤카의 물에 잠긴 도시",
+            "desc": "차원에 봉인된 것은 해양 세계 루샤카의 수몰된 도시다. 해수면이 끊임없이 상승해 도시까지 잠겼으며 거대한 「선방」만이 선원들을 태우고 바다를 가르며 다음 항해 방향을 찾고 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90bf9d871aeaeb1de8e6ea1834335f30.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 12,
+              "value": "38.8%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "33",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 29,
+                "value": "16",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 53,
+                "value": "18.1%",
+                "times": 3,
+                "is_preview": false
+              }
+            ]
+          },
+          {
+            "id": 63176,
+            "level": 15,
+            "pos": 6,
+            "name": "루샤카의 쌍생 항로",
+            "desc": "끝없이 펼쳐진 수평선 위에선 아주 작은 흔적만으로도 이 정적을 깨뜨릴 수 있다. 항로에는 선원의 역사가 담겨 있고 물의 정령은 수로에서 희망을 찾고 있다",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/36b71aff3544dde84b6bca109d0c2fce.png",
+            "rarity": 5,
+            "main_property": {
+              "property_type": 54,
+              "value": "19.4%",
+              "times": 0,
+              "is_preview": false
+            },
+            "properties": [
+              {
+                "property_type": 27,
+                "value": "71",
+                "times": 2,
+                "is_preview": false
+              },
+              {
+                "property_type": 51,
+                "value": "9",
+                "times": 4,
+                "is_preview": false
+              },
+              {
+                "property_type": 56,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              },
+              {
+                "property_type": 32,
+                "value": "3.8%",
+                "times": 1,
+                "is_preview": false
+              }
+            ]
+          }
+        ],
+        "ranks": [
+          {
+            "id": 150201,
+            "pos": 1,
+            "name": "옥이 떨어지는 곳에 가득한 웃음소리",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bb1788fd415d0d3f22f529c0f4fed7cf.png",
+            "desc": "필살기로 발동하는 아하의 보너스 턴이 고정으로 집계하는 웃음 포인트가 40pt로 증가한다. 모든 아군이 환락 피해를 가할 시 목표의 방어력을 20% 무시한다",
+            "is_unlocked": false
+          },
+          {
+            "id": 150202,
+            "pos": 2,
+            "name": "화살의 눈이 된 푸른 깃",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ddd5e282e76731b899693be43af8b8f7.png",
+            "desc": "결계 지속 시간 동안 모든 아군의 속도가 12% 증가하고, 환락도가 추가로 16% 증가한다",
+            "is_unlocked": false
+          },
+          {
+            "id": 150203,
+            "pos": 3,
+            "name": "십방세계, 부적에 비치는 빛",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4778331e8575547cf61c0b3f9c67544f.png",
+            "desc": "전투 스킬 레벨+2, 최대 Lv.15. 일반 공격 레벨+1, 최대 Lv.10. 환락 스킬 레벨+1, 최대 Lv.15",
+            "is_unlocked": false
+          },
+          {
+            "id": 150204,
+            "pos": 4,
+            "name": "비단 같은 운명, 깃으로 찍어낸 색채",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3a9628bf76f4691f267451f4542a5010.png",
+            "desc": "효광의 필살기로 발동한 아하의 보너스 턴 동안, 모든 아군 캐릭터의 환락 스킬이 가하는 피해가 기존 피해의 150%가 된다",
+            "is_unlocked": false
+          },
+          {
+            "id": 150205,
+            "pos": 5,
+            "name": "화려한 장신구, 티 없는 마음",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f1520936ff78242a8d632c2e75029cb.png",
+            "desc": "필살기 레벨+2, 최대 Lv.15. 특성 레벨+2, 최대 Lv.15. 환락 스킬 레벨+1, 최대 Lv.15",
+            "is_unlocked": false
+          },
+          {
+            "id": 150206,
+            "pos": 6,
+            "name": "실의 인도로 드리운 천성의 무지개",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3720770994bff031502394a1ec31a4e6.png",
+            "desc": "모든 아군의 환락 피해가 25% 증소한다. 효광 환락 스킬의 피해 배율이 기존 배율의 100%만큼 증가한다",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [
+          {
+            "property_type": 1,
+            "base": "2088",
+            "add": "892",
+            "final": "2981"
+          },
+          {
+            "property_type": 2,
+            "base": "941",
+            "add": "407",
+            "final": "1349"
+          },
+          {
+            "property_type": 3,
+            "base": "1051",
+            "add": "279",
+            "final": "1331"
+          },
+          {
+            "property_type": 4,
+            "base": "101",
+            "add": "77",
+            "final": "178"
+          },
+          {
+            "property_type": 5,
+            "base": "64.5%",
+            "add": "0.0%",
+            "final": "64.5%"
+          },
+          {
+            "property_type": 6,
+            "base": "107.6%",
+            "add": "0.0%",
+            "final": "107.6%"
+          },
+          {
+            "property_type": 12,
+            "base": "38.8%",
+            "add": "0.0%",
+            "final": "38.8%"
+          },
+          {
+            "property_type": 58,
+            "base": "16.8%",
+            "add": "0.0%",
+            "final": "16.8%"
+          },
+          {
+            "property_type": 71,
+            "base": "30.0%",
+            "add": "0.0%",
+            "final": "30.0%"
+          },
+          {
+            "property_type": 7,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          },
+          {
+            "property_type": 9,
+            "base": "124.4%",
+            "add": "0.0%",
+            "final": "124.4%"
+          },
+          {
+            "property_type": 10,
+            "base": "3.8%",
+            "add": "0.0%",
+            "final": "3.8%"
+          },
+          {
+            "property_type": 11,
+            "base": "0.0%",
+            "add": "0.0%",
+            "final": "0.0%"
+          }
+        ],
+        "skills": [
+          {
+            "point_id": "1502001",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6b35fdcfb8b30cf1b8b8b377c592692d.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point01",
+            "remake": "일반 공격",
+            "skill_stages": [
+              {
+                "desc": "지정된 단일 적에게 효광 공격력의 45%만큼 물리 속성 피해를 가하고, 동시에 인접한 목표에게 효광 공격력의 15%만큼 물리 속성 피해를 가한다. 일반 공격이 회복하는 에너지가 30pt로 증가한다",
+                "name": "공작의 명적, 대결의 기쁨",
+                "level": 1,
+                "remake": "일반 공격",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3ef3afb9eaf5d10bc18eaba17f7cba5d.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150201",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502002",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bfc6b7b5d0b17dc878d45ed87dd7b34c.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point02",
+            "remake": "전투 스킬",
+            "skill_stages": [
+              {
+                "desc": "결계를 펼친다, 지속 시간: 3턴, 자신의 턴이 시작될 때마다 결계 지속 턴 수가 1 감소한다. 결계 지속 시간 동안 모든 아군의 환락도가 효광 환락도의 20.0%만큼 증가하며, 효광이 일반 공격, 전투 스킬 발동 후 웃음 포인트를 3pt 획득한다",
+                "name": "십방광영, 만법개명",
+                "level": 10,
+                "remake": "전투 스킬",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4ec7b5c6401a015c6b8eec55df6d92ff.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150202",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502003",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/80411b3877731b50e7cff436d644f2c7.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point03",
+            "remake": "필살기",
+            "skill_stages": [
+              {
+                "desc": "웃음 포인트를 5pt 획득한다. 아하가 즉시 웃음 포인트 20pt로 고정 집계되는 보너스 턴을 1개 획득하고, 해당 턴은 웃음 포인트를 소모하지 않으며, 모든 아군의 모든 속성 저항 관통을 20.0% 증가시킨다, 지속 시간: 3턴",
+                "name": "무지개를 두른 강철 깃, 육효의 길조",
+                "level": 10,
+                "remake": "필살기",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b9b54e67cb5fc9b0a4ae7cc231f6c9af.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150203",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502004",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/44b1c44f462be6d250c7ff69dc579e1d.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point04",
+            "remake": "특성",
+            "skill_stages": [
+              {
+                "desc": "효광이 [훌륭한 솜씨에는 보상을] 보유 시:\n아군이 공격을 발동하면 [만사형통] 효과를 발동하여, 명중한 랜덤 목표 1기에게 추가로 대응하는 속성의 환락 피해를 20.0% 가하고, 이번 공격에서 전투 스킬 포인트를 소모하면 추가로 [만사형통] 효과를 1회 발동한다.\n[만사형통] 효과 발동 시 공격자의 환락도가 효광보다 낮을 경우 해당 환락 피해는 효광의 환락도를 사용하여 계산한다.\n[만사형통] 효과 발동은 공격으로 간주하지 않는다",
+                "name": "세상을 관통하는 천 개의 눈",
+                "level": 10,
+                "remake": "특성",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/273b01dee7f4bbb4e0b05e5c445dbf75.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150204",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502007",
+            "point_type": 2,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e8ef842fabcb760e0d7df26c5a1a5cde.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point05",
+            "remake": "비술",
+            "skill_stages": [
+              {
+                "desc": "비술 사용 후, 다음 전투 시작 시 자동으로 전투 스킬을 1회 발동하며, 이번 발동은 전투 스킬 포인트를 소모하지 않는다. 효광이 파티에 있을 시, 파괴 가능한 물체를 파괴하면 즉시 「행운의 봉투」를 획득하며, 지구주마다 최대 8개 획득할 수 있다",
+                "name": "찰나의 빛, 사라진 금기",
+                "level": 1,
+                "remake": "비술",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5899004371454bf5cfd64043a3c74066.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150207",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502101",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0210e1bfbfe82873a2a5bbd71a52bc94.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point06",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "효광의 속도가 120 이상일 시, 자신의 환락도가 30% 증가하고, 이후 속도가 1pt 초과할 때마다 자신의 환락도가 1% 증가한다(초과한 속도는 최대 200pt까지 계산)",
+                "name": "펼쳐서 선물 증정",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0210e1bfbfe82873a2a5bbd71a52bc94.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502102",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f72fcfee277af8b5c1d9ba0f9d5aaacf.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point07",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "자신의 치명타 피해가 60% 증가하고, 환락 스킬 발동 후 아군의 전투 스킬 포인트를 1pt 회복한다",
+                "name": "여유로운 자태, 흡족한 마음",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f72fcfee277af8b5c1d9ba0f9d5aaacf.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502103",
+            "point_type": 3,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/131967e2a778a09343730f9eae525f3a.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point08",
+            "remake": "추가 능력",
+            "skill_stages": [
+              {
+                "desc": "효광이 [훌륭한 솜씨에는 보상을] 획득 시, 지속 시간이 1턴 증가한다",
+                "name": "행운 집결",
+                "level": 1,
+                "remake": "추가 능력",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/131967e2a778a09343730f9eae525f3a.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502201",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point09",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502203",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502101",
+            "anchor": "Point11",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502205",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502102",
+            "anchor": "Point13",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502207",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502206",
+            "anchor": "Point15",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502210",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502209",
+            "anchor": "Point18",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "치명타 확률 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f4d9ff3bc2a0e08f29351c2104c14710.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502202",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point10",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502206",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502205",
+            "anchor": "Point14",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502209",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502208",
+            "anchor": "Point17",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "속도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a3ed48dd107f2cd87e25ce03fbadc84f.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502204",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502101",
+            "anchor": "Point12",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "환락도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502208",
+            "point_type": 1,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+            "level": 1,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "1502103",
+            "anchor": "Point16",
+            "remake": "속성 보너스",
+            "skill_stages": [
+              {
+                "desc": "",
+                "name": "환락도 강화",
+                "level": 1,
+                "remake": "속성 보너스",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/862c59adda912f1e2bc6ce6752cc1172.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "0",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "0"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          },
+          {
+            "point_id": "1502420",
+            "point_type": 4,
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/863df408614bcd94c45703251d3e0bb6.png",
+            "level": 10,
+            "is_activated": true,
+            "is_rank_work": false,
+            "pre_point": "0",
+            "anchor": "Point22",
+            "remake": "환락 스킬",
+            "skill_stages": [
+              {
+                "desc": "모든 적을 [흉성의 속삭임] 상태에 빠트린다, 지속 시간: 3턴. [흉성의 속삭임] 상태의 적은 받는 피해가 16.0% 증가한다. 모든 적에게 물리 속성 환락 피해를 100% 가하고, 이후 랜덤 단일 적에게 물리 속성 환락 피해를 20% 5회 가한다",
+                "name": "그대에게 주는 점괘, 찬란한 광경",
+                "level": 10,
+                "remake": "환락 스킬",
+                "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/863df408614bcd94c45703251d3e0bb6.png",
+                "is_activated": true,
+                "is_rank_work": false,
+                "exclusive_skill": {
+                  "name": "",
+                  "desc": ""
+                },
+                "skill_id": "150220",
+                "special_point_type": "PointTypeNormal",
+                "linked_avatar_list": [],
+                "desc_icon_map": {},
+                "elation_skill_priority": "116"
+              }
+            ],
+            "special_point_type": "PointTypeNormal"
+          }
+        ],
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a319ea7b8113901a1ae2d473b620ba4.png",
+        "element_id": 1,
+        "servant_detail": {
+          "servant_id": "0",
+          "servant_name": "",
+          "servant_icon": "",
+          "servant_properties": [],
+          "servant_skills": [],
+          "is_health_secret": false
+        },
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      }
+    ],
+    "equip_wiki": {
+      "22001": "https://wiki.hoyolab.com/pc/hsr/entry/1596",
+      "23005": "https://wiki.hoyolab.com/pc/hsr/entry/72",
+      "21005": "https://wiki.hoyolab.com/pc/hsr/entry/49",
+      "23040": "https://wiki.hoyolab.com/pc/hsr/entry/3698",
+      "21019": "https://wiki.hoyolab.com/pc/hsr/entry/594",
+      "21026": "https://wiki.hoyolab.com/pc/hsr/entry/58",
+      "23057": "https://wiki.hoyolab.com/pc/hsr/entry/5218",
+      "21018": "https://wiki.hoyolab.com/pc/hsr/entry/593",
+      "21006": "https://wiki.hoyolab.com/pc/hsr/entry/50",
+      "21064": "https://wiki.hoyolab.com/pc/hsr/entry/4777",
+      "23046": "https://wiki.hoyolab.com/pc/hsr/entry/3901",
+      "22007": "https://wiki.hoyolab.com/pc/hsr/entry/5220",
+      "24000": "https://wiki.hoyolab.com/pc/hsr/entry/76",
+      "20020": "https://wiki.hoyolab.com/pc/hsr/entry/602",
+      "20014": "https://wiki.hoyolab.com/pc/hsr/entry/601",
+      "21042": "https://wiki.hoyolab.com/pc/hsr/entry/1935",
+      "21014": "https://wiki.hoyolab.com/pc/hsr/entry/589",
+      "23002": "https://wiki.hoyolab.com/pc/hsr/entry/69",
+      "21035": "https://wiki.hoyolab.com/pc/hsr/entry/1928",
+      "21011": "https://wiki.hoyolab.com/pc/hsr/entry/55",
+      "22003": "https://wiki.hoyolab.com/pc/hsr/entry/3167",
+      "21003": "https://wiki.hoyolab.com/pc/hsr/entry/47",
+      "24004": "https://wiki.hoyolab.com/pc/hsr/entry/2648",
+      "21051": "https://wiki.hoyolab.com/pc/hsr/entry/3328",
+      "21017": "https://wiki.hoyolab.com/pc/hsr/entry/592",
+      "21054": "https://wiki.hoyolab.com/pc/hsr/entry/3888",
+      "21025": "https://wiki.hoyolab.com/pc/hsr/entry/600",
+      "21015": "https://wiki.hoyolab.com/pc/hsr/entry/590",
+      "20013": "https://wiki.hoyolab.com/pc/hsr/entry/43",
+      "21020": "https://wiki.hoyolab.com/pc/hsr/entry/595",
+      "20019": "https://wiki.hoyolab.com/pc/hsr/entry/605",
+      "21012": "https://wiki.hoyolab.com/pc/hsr/entry/56",
+      "21010": "https://wiki.hoyolab.com/pc/hsr/entry/54",
+      "21013": "https://wiki.hoyolab.com/pc/hsr/entry/57",
+      "23012": "https://wiki.hoyolab.com/pc/hsr/entry/74",
+      "21004": "https://wiki.hoyolab.com/pc/hsr/entry/48",
+      "24005": "https://wiki.hoyolab.com/pc/hsr/entry/3574",
+      "21046": "https://wiki.hoyolab.com/pc/hsr/entry/2954",
+      "23024": "https://wiki.hoyolab.com/pc/hsr/entry/2370",
+      "21001": "https://wiki.hoyolab.com/pc/hsr/entry/45",
+      "21016": "https://wiki.hoyolab.com/pc/hsr/entry/591",
+      "23060": "https://wiki.hoyolab.com/pc/hsr/entry/6574",
+      "21000": "https://wiki.hoyolab.com/pc/hsr/entry/44",
+      "24002": "https://wiki.hoyolab.com/pc/hsr/entry/78",
+      "24006": "https://wiki.hoyolab.com/pc/hsr/entry/5008",
+      "21008": "https://wiki.hoyolab.com/pc/hsr/entry/52"
+    },
+    "relic_wiki": {
+      "61271": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "61132": "https://wiki.hoyolab.com/pc/hsr/entry/1236",
+      "61141": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "61251": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "61234": "https://wiki.hoyolab.com/pc/hsr/entry/3342",
+      "63226": "https://wiki.hoyolab.com/pc/hsr/entry/3904",
+      "61303": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61144": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "61041": "https://wiki.hoyolab.com/pc/hsr/entry/141",
+      "61214": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "63236": "https://wiki.hoyolab.com/pc/hsr/entry/4068",
+      "63076": "https://wiki.hoyolab.com/pc/hsr/entry/143",
+      "61172": "https://wiki.hoyolab.com/pc/hsr/entry/1925",
+      "61164": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "61022": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "61124": "https://wiki.hoyolab.com/pc/hsr/entry/148",
+      "61183": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "63256": "https://wiki.hoyolab.com/pc/hsr/entry/5012",
+      "63116": "https://wiki.hoyolab.com/pc/hsr/entry/1599",
+      "63185": "https://wiki.hoyolab.com/pc/hsr/entry/3059",
+      "63265": "https://wiki.hoyolab.com/pc/hsr/entry/5009",
+      "61212": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "63125": "https://wiki.hoyolab.com/pc/hsr/entry/1598",
+      "61241": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "61221": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61284": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "63156": "https://wiki.hoyolab.com/pc/hsr/entry/2650",
+      "61153": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "61291": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61113": "https://wiki.hoyolab.com/pc/hsr/entry/138",
+      "61213": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "61293": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "63106": "https://wiki.hoyolab.com/pc/hsr/entry/1235",
+      "61162": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "61264": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61281": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "61101": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "63235": "https://wiki.hoyolab.com/pc/hsr/entry/4068",
+      "63176": "https://wiki.hoyolab.com/pc/hsr/entry/3064",
+      "61262": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61152": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "61133": "https://wiki.hoyolab.com/pc/hsr/entry/1236",
+      "63045": "https://wiki.hoyolab.com/pc/hsr/entry/151",
+      "63255": "https://wiki.hoyolab.com/pc/hsr/entry/5012",
+      "61334": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "61204": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "63126": "https://wiki.hoyolab.com/pc/hsr/entry/1598",
+      "61273": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "61302": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61192": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "63225": "https://wiki.hoyolab.com/pc/hsr/entry/3904",
+      "61062": "https://wiki.hoyolab.com/pc/hsr/entry/133",
+      "63246": "https://wiki.hoyolab.com/pc/hsr/entry/4069",
+      "63266": "https://wiki.hoyolab.com/pc/hsr/entry/5009",
+      "61201": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "61294": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61103": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "61123": "https://wiki.hoyolab.com/pc/hsr/entry/148",
+      "61102": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "63245": "https://wiki.hoyolab.com/pc/hsr/entry/4069",
+      "63196": "https://wiki.hoyolab.com/pc/hsr/entry/3566",
+      "61254": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "63146": "https://wiki.hoyolab.com/pc/hsr/entry/2372",
+      "61023": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "61252": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "61311": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "61274": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "61143": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "61202": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "61091": "https://wiki.hoyolab.com/pc/hsr/entry/136",
+      "63135": "https://wiki.hoyolab.com/pc/hsr/entry/2373",
+      "61193": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "63095": "https://wiki.hoyolab.com/pc/hsr/entry/1238",
+      "63026": "https://wiki.hoyolab.com/pc/hsr/entry/144",
+      "61131": "https://wiki.hoyolab.com/pc/hsr/entry/1236",
+      "63166": "https://wiki.hoyolab.com/pc/hsr/entry/2651",
+      "63096": "https://wiki.hoyolab.com/pc/hsr/entry/1238",
+      "61104": "https://wiki.hoyolab.com/pc/hsr/entry/135",
+      "61203": "https://wiki.hoyolab.com/pc/hsr/entry/2655",
+      "61224": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "63195": "https://wiki.hoyolab.com/pc/hsr/entry/3566",
+      "61244": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "61043": "https://wiki.hoyolab.com/pc/hsr/entry/141",
+      "61194": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "61154": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "61304": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "63145": "https://wiki.hoyolab.com/pc/hsr/entry/2372",
+      "63046": "https://wiki.hoyolab.com/pc/hsr/entry/151",
+      "61031": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "61084": "https://wiki.hoyolab.com/pc/hsr/entry/145",
+      "61134": "https://wiki.hoyolab.com/pc/hsr/entry/1236",
+      "61032": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "61182": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "63136": "https://wiki.hoyolab.com/pc/hsr/entry/2373",
+      "61184": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "61263": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61272": "https://wiki.hoyolab.com/pc/hsr/entry/4012",
+      "61061": "https://wiki.hoyolab.com/pc/hsr/entry/133",
+      "63186": "https://wiki.hoyolab.com/pc/hsr/entry/3059",
+      "61223": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61181": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "61161": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "63085": "https://wiki.hoyolab.com/pc/hsr/entry/137",
+      "61034": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "61024": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "61312": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "61191": "https://wiki.hoyolab.com/pc/hsr/entry/2649",
+      "63205": "https://wiki.hoyolab.com/pc/hsr/entry/3565",
+      "61222": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "63165": "https://wiki.hoyolab.com/pc/hsr/entry/2651",
+      "63075": "https://wiki.hoyolab.com/pc/hsr/entry/143",
+      "61142": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "61301": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61292": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "63175": "https://wiki.hoyolab.com/pc/hsr/entry/3064",
+      "61331": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "61211": "https://wiki.hoyolab.com/pc/hsr/entry/3162",
+      "63086": "https://wiki.hoyolab.com/pc/hsr/entry/137",
+      "61021": "https://wiki.hoyolab.com/pc/hsr/entry/139",
+      "61242": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "61314": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "63105": "https://wiki.hoyolab.com/pc/hsr/entry/1235",
+      "61151": "https://wiki.hoyolab.com/pc/hsr/entry/1601",
+      "61253": "https://wiki.hoyolab.com/pc/hsr/entry/3783",
+      "61283": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "61313": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "61243": "https://wiki.hoyolab.com/pc/hsr/entry/3343",
+      "61261": "https://wiki.hoyolab.com/pc/hsr/entry/3782",
+      "61233": "https://wiki.hoyolab.com/pc/hsr/entry/3342",
+      "61332": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "63115": "https://wiki.hoyolab.com/pc/hsr/entry/1599",
+      "61282": "https://wiki.hoyolab.com/pc/hsr/entry/4013",
+      "61042": "https://wiki.hoyolab.com/pc/hsr/entry/141",
+      "61163": "https://wiki.hoyolab.com/pc/hsr/entry/1600",
+      "63155": "https://wiki.hoyolab.com/pc/hsr/entry/2650",
+      "63025": "https://wiki.hoyolab.com/pc/hsr/entry/144",
+      "61333": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "61033": "https://wiki.hoyolab.com/pc/hsr/entry/142",
+      "63206": "https://wiki.hoyolab.com/pc/hsr/entry/3565"
+    },
+    "property_info": {
+      "20": {
+        "property_type": 20,
+        "name": "바람 속성 피해 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/73d6d43b5f0c07247fc0dce3a66c6392.png",
+        "property_name_relic": "바람 속성 피해 증가",
+        "property_name_filter": "바람 속성 피해 증가"
+      },
+      "58": {
+        "property_type": 58,
+        "name": "격파 특수효과",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0b00d76a8c76abb2aafadb58e756122.png",
+        "property_name_relic": "격파 특수효과",
+        "property_name_filter": "격파 특수효과"
+      },
+      "60": {
+        "property_type": 60,
+        "name": "에너지 최대치",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/addc7cf4e63c801c2b0b6b54a771a044.png",
+        "property_name_relic": "에너지 최대치",
+        "property_name_filter": "에너지 최대치"
+      },
+      "59": {
+        "property_type": 59,
+        "name": "격파 특수효과",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0b00d76a8c76abb2aafadb58e756122.png",
+        "property_name_relic": "격파 특수효과",
+        "property_name_filter": "격파 특수효과"
+      },
+      "5": {
+        "property_type": 5,
+        "name": "치명타 확률",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afbf7ddf0b4ce3d7b3eaa5768965e3e6.png",
+        "property_name_relic": "치명타 확률",
+        "property_name_filter": "치명타 확률"
+      },
+      "53": {
+        "property_type": 53,
+        "name": "치명타 피해",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9d49914beb5673edcf3b1056e8da9984.png",
+        "property_name_relic": "치명타 피해",
+        "property_name_filter": "치명타 피해"
+      },
+      "36": {
+        "property_type": 36,
+        "name": "받는 치유량 #1[f1]% 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "치유량 보너스",
+        "property_name_filter": "치유량 보너스"
+      },
+      "43": {
+        "property_type": 43,
+        "name": "허수 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/955d392a57fc99bfc76d434a54459c01.png",
+        "property_name_relic": "허수 속성 저항 증가",
+        "property_name_filter": "허수 속성 저항 증가"
+      },
+      "4": {
+        "property_type": 4,
+        "name": "속도",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "속도",
+        "property_name_filter": "속도"
+      },
+      "57": {
+        "property_type": 57,
+        "name": "효과 저항",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c6b41bb1adbb71a7414e53f338229210.png",
+        "property_name_relic": "효과 저항",
+        "property_name_filter": "효과 저항"
+      },
+      "14": {
+        "property_type": 14,
+        "name": "화염 속성 피해 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9947c4d6db753ef82ff03c5bd704d06c.png",
+        "property_name_relic": "화염 속성 피해 증가",
+        "property_name_filter": "화염 속성 피해 증가"
+      },
+      "19": {
+        "property_type": 19,
+        "name": "번개 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf89a76793529830aef228973a4f170f.png",
+        "property_name_relic": "번개 속성 저항 증가",
+        "property_name_filter": "번개 속성 저항 증가"
+      },
+      "26": {
+        "property_type": 26,
+        "name": "기초 HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "기초 HP #1[i] 증가",
+        "property_name_filter": "기초 HP #1[i] 증가"
+      },
+      "34": {
+        "property_type": 34,
+        "name": "방어력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "방어력",
+        "property_name_filter": "방어력 백분율"
+      },
+      "21": {
+        "property_type": 21,
+        "name": "바람 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89483128c316d22980a2497f9c3ab7ce.png",
+        "property_name_relic": "바람 속성 저항 증가",
+        "property_name_filter": "바람 속성 저항 증가"
+      },
+      "27": {
+        "property_type": 27,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP"
+      },
+      "35": {
+        "property_type": 35,
+        "name": "속도",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "속도",
+        "property_name_filter": "속도"
+      },
+      "10": {
+        "property_type": 10,
+        "name": "효과 명중",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bf3458ad6e9fa982363f37f658177eff.png",
+        "property_name_relic": "효과 명중",
+        "property_name_filter": "효과 명중"
+      },
+      "17": {
+        "property_type": 17,
+        "name": "얼음 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c68892c96352aa3b1476087d03a38515.png",
+        "property_name_relic": "얼음 속성 저항 증가",
+        "property_name_filter": "얼음 속성 저항 증가"
+      },
+      "61": {
+        "property_type": 61,
+        "name": "",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3304e6332f3f84b930bd98412dc3ab0f.png",
+        "property_name_relic": "",
+        "property_name_filter": ""
+      },
+      "7": {
+        "property_type": 7,
+        "name": "치유량 보너스",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "치유량 보너스",
+        "property_name_filter": "치유량 보너스"
+      },
+      "12": {
+        "property_type": 12,
+        "name": "물리 속성 피해 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f3808925a65777aa1b11222c3465acef.png",
+        "property_name_relic": "물리 속성 피해 증가",
+        "property_name_filter": "물리 속성 피해 증가"
+      },
+      "25": {
+        "property_type": 25,
+        "name": "허수 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/955d392a57fc99bfc76d434a54459c01.png",
+        "property_name_relic": "허수 속성 저항 증가",
+        "property_name_filter": "허수 속성 저항 증가"
+      },
+      "71": {
+        "property_type": 71,
+        "name": "환락도",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b3ad10e2da687ac5a0e878ec502ce29d.png",
+        "property_name_relic": "환락도",
+        "property_name_filter": "환락도"
+      },
+      "38": {
+        "property_type": 38,
+        "name": "화염 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/72716b6437676a82fdc271e2ce8c1e4d.png",
+        "property_name_relic": "화염 속성 저항 증가",
+        "property_name_filter": "화염 속성 저항 증가"
+      },
+      "28": {
+        "property_type": 28,
+        "name": "기초 공격력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "기초 공격력 #1[i] 증가",
+        "property_name_filter": "기초 공격력 #1[i] 증가"
+      },
+      "41": {
+        "property_type": 41,
+        "name": "바람 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89483128c316d22980a2497f9c3ab7ce.png",
+        "property_name_relic": "바람 속성 저항 증가",
+        "property_name_filter": "바람 속성 저항 증가"
+      },
+      "8": {
+        "property_type": 8,
+        "name": "",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/00f5289d696473f77d18f0087f52a17b.png",
+        "property_name_relic": "",
+        "property_name_filter": ""
+      },
+      "32": {
+        "property_type": 32,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP 백분율"
+      },
+      "1": {
+        "property_type": 1,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP"
+      },
+      "22": {
+        "property_type": 22,
+        "name": "양자 속성 피해 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c627b8c72978778956e2a96493a6a7e.png",
+        "property_name_relic": "양자 속성 피해 증가",
+        "property_name_filter": "양자 속성 피해 증가"
+      },
+      "39": {
+        "property_type": 39,
+        "name": "얼음 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c68892c96352aa3b1476087d03a38515.png",
+        "property_name_relic": "얼음 속성 저항 증가",
+        "property_name_filter": "얼음 속성 저항 증가"
+      },
+      "56": {
+        "property_type": 56,
+        "name": "효과 명중",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bf3458ad6e9fa982363f37f658177eff.png",
+        "property_name_relic": "효과 명중",
+        "property_name_filter": "효과 명중"
+      },
+      "16": {
+        "property_type": 16,
+        "name": "얼음 속성 피해 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9d6f727d7bc63a34850961a457ed58c.png",
+        "property_name_relic": "얼음 속성 피해 증가",
+        "property_name_filter": "얼음 속성 피해 증가"
+      },
+      "40": {
+        "property_type": 40,
+        "name": "번개 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf89a76793529830aef228973a4f170f.png",
+        "property_name_relic": "번개 속성 저항 증가",
+        "property_name_filter": "번개 속성 저항 증가"
+      },
+      "51": {
+        "property_type": 51,
+        "name": "속도",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "속도",
+        "property_name_filter": "속도"
+      },
+      "52": {
+        "property_type": 52,
+        "name": "치명타 확률",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afbf7ddf0b4ce3d7b3eaa5768965e3e6.png",
+        "property_name_relic": "치명타 확률",
+        "property_name_filter": "치명타 확률"
+      },
+      "15": {
+        "property_type": 15,
+        "name": "화염 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/72716b6437676a82fdc271e2ce8c1e4d.png",
+        "property_name_relic": "화염 속성 저항 증가",
+        "property_name_filter": "화염 속성 저항 증가"
+      },
+      "2": {
+        "property_type": 2,
+        "name": "공격력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "공격력",
+        "property_name_filter": "공격력"
+      },
+      "31": {
+        "property_type": 31,
+        "name": "방어력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "방어력",
+        "property_name_filter": "방어력"
+      },
+      "18": {
+        "property_type": 18,
+        "name": "번개 속성 피해 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f4e2e9499c7b4cd4b0445c5db6ed54a.png",
+        "property_name_relic": "번개 속성 피해 증가",
+        "property_name_filter": "번개 속성 피해 증가"
+      },
+      "3": {
+        "property_type": 3,
+        "name": "방어력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "방어력",
+        "property_name_filter": "방어력"
+      },
+      "54": {
+        "property_type": 54,
+        "name": "에너지 회복효율",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce0e1c1ac6056e6c017f5ebe55e9fb96.png",
+        "property_name_relic": "에너지 회복효율",
+        "property_name_filter": "에너지 회복효율"
+      },
+      "29": {
+        "property_type": 29,
+        "name": "공격력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "공격력",
+        "property_name_filter": "공격력"
+      },
+      "23": {
+        "property_type": 23,
+        "name": "양자 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/952b200030acc5927392f1ff07706253.png",
+        "property_name_relic": "양자 속성 저항 증가",
+        "property_name_filter": "양자 속성 저항 증가"
+      },
+      "37": {
+        "property_type": 37,
+        "name": "물리 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce2cc597b81b324e478b095b4fc7b030.png",
+        "property_name_relic": "물리 속성 저항 증가",
+        "property_name_filter": "물리 속성 저항 증가"
+      },
+      "24": {
+        "property_type": 24,
+        "name": "허수 속성 피해 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ec04f1a25d474d2c475067330bdd4377.png",
+        "property_name_relic": "허수 속성 피해 증가",
+        "property_name_filter": "허수 속성 피해 증가"
+      },
+      "13": {
+        "property_type": 13,
+        "name": "물리 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce2cc597b81b324e478b095b4fc7b030.png",
+        "property_name_relic": "물리 속성 저항 증가",
+        "property_name_filter": "물리 속성 저항 증가"
+      },
+      "11": {
+        "property_type": 11,
+        "name": "효과 저항",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c6b41bb1adbb71a7414e53f338229210.png",
+        "property_name_relic": "효과 저항",
+        "property_name_filter": "효과 저항"
+      },
+      "72": {
+        "property_type": 72,
+        "name": "환락도",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b3ad10e2da687ac5a0e878ec502ce29d.png",
+        "property_name_relic": "환락도",
+        "property_name_filter": "환락도"
+      },
+      "42": {
+        "property_type": 42,
+        "name": "양자 속성 저항 증가",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/952b200030acc5927392f1ff07706253.png",
+        "property_name_relic": "양자 속성 저항 증가",
+        "property_name_filter": "양자 속성 저항 증가"
+      },
+      "55": {
+        "property_type": 55,
+        "name": "치유량 보너스",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "치유량 보너스",
+        "property_name_filter": "치유량 보너스"
+      },
+      "33": {
+        "property_type": 33,
+        "name": "공격력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "공격력",
+        "property_name_filter": "공격력 백분율"
+      },
+      "30": {
+        "property_type": 30,
+        "name": "기초 방어력",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "기초 방어력 #1[i] 증가",
+        "property_name_filter": "기초 방어력 #1[i] 증가"
+      },
+      "9": {
+        "property_type": 9,
+        "name": "에너지 회복효율",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce0e1c1ac6056e6c017f5ebe55e9fb96.png",
+        "property_name_relic": "에너지 회복효율",
+        "property_name_filter": "에너지 회복효율"
+      },
+      "6": {
+        "property_type": 6,
+        "name": "치명타 피해",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9d49914beb5673edcf3b1056e8da9984.png",
+        "property_name_relic": "치명타 피해",
+        "property_name_filter": "치명타 피해"
+      }
+    },
+    "recommend_property": {
+      "1104": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          56,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1203": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1217": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1224": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1112": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1108": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1409": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1503": {
+        "recommend_relic_properties": [
+          34,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1015": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1222": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1509": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1408": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1511": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1111": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          59,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1220": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1412": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1309": {
+        "recommend_relic_properties": [
+          33,
+          29,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1402": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1308": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1014": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1512": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1406": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          53,
+          52
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1212": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1002": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1008": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1204": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8008": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1004": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1502": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1210": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1209": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1405": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1101": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1213": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1301": {
+        "recommend_relic_properties": [
+          51,
+          59,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8010": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1105": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1110": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1307": {
+        "recommend_relic_properties": [
+          33,
+          56,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1321": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1202": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1313": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8009": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8006": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1506": {
+        "recommend_relic_properties": [
+          51,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1303": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1410": {
+        "recommend_relic_properties": [
+          56,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8004": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1403": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1507": {
+        "recommend_relic_properties": [
+          32,
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1315": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1513": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1107": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1207": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8005": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1504": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1106": {
+        "recommend_relic_properties": [
+          51,
+          56,
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1206": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51,
+          59
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8007": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1009": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1003": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1102": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1205": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1201": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1214": {
+        "recommend_relic_properties": [
+          59,
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1415": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1109": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1508": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1401": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1211": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1304": {
+        "recommend_relic_properties": [
+          34,
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1005": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1218": {
+        "recommend_relic_properties": [
+          56,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1305": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1223": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1013": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1006": {
+        "recommend_relic_properties": [
+          51,
+          56,
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8001": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8003": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1317": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1215": {
+        "recommend_relic_properties": [
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1312": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1414": {
+        "recommend_relic_properties": [
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8002": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1208": {
+        "recommend_relic_properties": [
+          32,
+          34,
+          57,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1225": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1505": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1306": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1310": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1501": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1001": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          56,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1510": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1314": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1302": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1407": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1221": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1103": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1404": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1413": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      }
+    },
+    "relic_properties": [
+      {
+        "property_type": 27,
+        "modify_property_type": 1
+      },
+      {
+        "property_type": 32,
+        "modify_property_type": 1
+      },
+      {
+        "property_type": 29,
+        "modify_property_type": 2
+      },
+      {
+        "property_type": 33,
+        "modify_property_type": 2
+      },
+      {
+        "property_type": 31,
+        "modify_property_type": 3
+      },
+      {
+        "property_type": 34,
+        "modify_property_type": 3
+      },
+      {
+        "property_type": 51,
+        "modify_property_type": 4
+      },
+      {
+        "property_type": 52,
+        "modify_property_type": 5
+      },
+      {
+        "property_type": 53,
+        "modify_property_type": 6
+      },
+      {
+        "property_type": 59,
+        "modify_property_type": 58
+      },
+      {
+        "property_type": 56,
+        "modify_property_type": 10
+      },
+      {
+        "property_type": 57,
+        "modify_property_type": 11
+      }
+    ]
+  }
+}

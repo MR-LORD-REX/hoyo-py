@@ -1,0 +1,50 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "act_info_list": [
+      {
+        "act_type": "PeriodicActTypeGridFight",
+        "season_id": "2",
+        "season_level": "11",
+        "season_name": "Amethyst Gold 1",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e073f583384e314af4e37631dfaa5215.png",
+        "division_level": "6"
+      },
+      {
+        "act_type": "PeriodicActTypeRogueTourn",
+        "season_id": "3",
+        "season_level": "29",
+        "season_name": "Mechanical Aristocrat",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/db097ecaebec9a37d5211410ce8077de.png",
+        "division_level": "0"
+      },
+      {
+        "act_type": "PeriodicActTypeGridFight",
+        "season_id": "1",
+        "season_level": "156",
+        "season_name": "Wealth Creator 5",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/49306905f73b61ead04f8f0bcfddebc8.png",
+        "division_level": "9"
+      },
+      {
+        "act_type": "PeriodicActTypeRogueTourn",
+        "season_id": "2",
+        "season_level": "112",
+        "season_name": "Mechanical Aristocrat",
+        "icon": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/7d2385b9c73148bf6ad9381258d5b4f0_225015973087844420.png",
+        "division_level": "0"
+      },
+      {
+        "act_type": "PeriodicActTypeRogueTourn",
+        "season_id": "1",
+        "season_level": "100",
+        "season_name": "Trailblaze",
+        "icon": "https://fastcdn.hoyoverse.com/mi18n/bbs_oversea/m11241040191111/upload/802e02462a5342df0e5360f025e80ead_373619123808191716.png",
+        "division_level": "0"
+      }
+    ],
+    "rogue_tourn_current_season_id": "3",
+    "grid_fight_current_season_id": "2"
+  }
+}

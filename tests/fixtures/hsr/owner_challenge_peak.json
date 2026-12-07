@@ -1,0 +1,77 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "challenge_peak_records": [
+      {
+        "group": {
+          "group_id": 11,
+          "begin_time": {
+            "year": 2026,
+            "month": 11,
+            "day": 11,
+            "hour": 7,
+            "minute": 0
+          },
+          "end_time": {
+            "year": 2026,
+            "month": 12,
+            "day": 23,
+            "hour": 6,
+            "minute": 0
+          },
+          "status": "End",
+          "name_mi18n": "Hidden Stage",
+          "game_version": "4.7",
+          "theme_pic_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/486fe7d1c16ee82bd7e688fc4bd7fda2.png"
+        },
+        "boss_info": {
+          "maze_id": 1104,
+          "name_mi18n": "Lord of Saṃvartasthāyi, Asat Pramad",
+          "hard_mode_name_mi18n": "King in Check: Plight",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/19346cfbd9b92fe342afd1544367ec51.png"
+        },
+        "mob_infos": [
+          {
+            "maze_id": 1101,
+            "name": "Knight (I)",
+            "monster_name": "Blood of the Fallen God: Yabuli",
+            "monster_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d564c590ba8268283883c35bdf1c7820.png"
+          },
+          {
+            "maze_id": 1102,
+            "name": "Knight (II)",
+            "monster_name": "Murata Graphia, Founding Artist",
+            "monster_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0584b023f3bdeb31fe46512b2a4db1fb.png"
+          },
+          {
+            "maze_id": 1103,
+            "name": "Knight (III)",
+            "monster_name": "Wonder Forest's Banacademic Office Staff",
+            "monster_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/af9222dcad9e567fad4c2bb5c3f711f9.png"
+          }
+        ],
+        "has_challenge_record": false,
+        "battle_num": 0,
+        "boss_record": null,
+        "mob_records": [],
+        "boss_stars": 0,
+        "mob_stars": 0
+      }
+    ],
+    "has_more_boss_record": false,
+    "challenge_peak_best_record_brief": {
+      "total_battle_num": 1,
+      "mob_stars": 0,
+      "boss_stars": 0,
+      "challenge_peak_rank_icon_type": "ChallengePeakRankIconTypeNone",
+      "challenge_peak_rank_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/486fe7d1c16ee82bd7e688fc4bd7fda2.png"
+    },
+    "role": {
+      "server": "prod_official_asia",
+      "nickname": "Fixture Player",
+      "level": 70,
+      "role_id": "800000001"
+    }
+  }
+}

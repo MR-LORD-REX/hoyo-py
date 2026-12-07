@@ -1,0 +1,594 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "world_list": [
+      {
+        "world_id": "602",
+        "name": "Astropolis",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0f7929247a8db0b835add2406b6f20e7.png",
+        "world_cur": "0",
+        "world_max": "71",
+        "map_entrances": [
+          {
+            "id": "20561001",
+            "name": "Life Sciences Institute",
+            "cur_chest": "0",
+            "max_chest": "19"
+          },
+          {
+            "id": "10552001",
+            "name": "Skycall Aery",
+            "cur_chest": "0",
+            "max_chest": "2"
+          },
+          {
+            "id": "20551001",
+            "name": "Lodestar Tower",
+            "cur_chest": "0",
+            "max_chest": "22"
+          },
+          {
+            "id": "10551001",
+            "name": "Astropolis Central District",
+            "cur_chest": "0",
+            "max_chest": "28"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc123084cc64b52aa87ef09d48015338.png"
+      },
+      {
+        "world_id": "601",
+        "name": "Planarcadia",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d09dfc960ebb85bbd2d0599e8b62b20f.png",
+        "world_cur": "76",
+        "world_max": "335",
+        "map_entrances": [
+          {
+            "id": "20571001",
+            "name": "Starfroster",
+            "cur_chest": "0",
+            "max_chest": "28"
+          },
+          {
+            "id": "20521001",
+            "name": "Seafeld TV Tower",
+            "cur_chest": "6",
+            "max_chest": "27"
+          },
+          {
+            "id": "10521001",
+            "name": "Seafeld City",
+            "cur_chest": "5",
+            "max_chest": "25"
+          },
+          {
+            "id": "20511001",
+            "name": "Lookout Cloud Station",
+            "cur_chest": "5",
+            "max_chest": "28"
+          },
+          {
+            "id": "20513001",
+            "name": "Pearluxe Tower",
+            "cur_chest": "3",
+            "max_chest": "18"
+          },
+          {
+            "id": "20503001",
+            "name": "Dovebrook District",
+            "cur_chest": "9",
+            "max_chest": "25"
+          },
+          {
+            "id": "20501001",
+            "name": "Graphia Academy",
+            "cur_chest": "12",
+            "max_chest": "35"
+          },
+          {
+            "id": "10501001",
+            "name": "Duomension City",
+            "cur_chest": "25",
+            "max_chest": "34"
+          },
+          {
+            "id": "20572001",
+            "name": "Moment of Joy",
+            "cur_chest": "0",
+            "max_chest": "16"
+          },
+          {
+            "id": "20542001",
+            "name": "Fallen Star's Cradle",
+            "cur_chest": "0",
+            "max_chest": "21"
+          },
+          {
+            "id": "20541001",
+            "name": "Desolate Maw's Demonhold",
+            "cur_chest": "0",
+            "max_chest": "27"
+          },
+          {
+            "id": "20531001",
+            "name": "Inkford Hermitage",
+            "cur_chest": "5",
+            "max_chest": "23"
+          },
+          {
+            "id": "20502001",
+            "name": "\"World's End\" Tavern",
+            "cur_chest": "6",
+            "max_chest": "26"
+          },
+          {
+            "id": "10502001",
+            "name": "Phantasmoon Courtyard",
+            "cur_chest": "0",
+            "max_chest": "2"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b793c9291cf5058847e9bd79c1a7abfb.png"
+      },
+      {
+        "world_id": "501",
+        "name": "Amphoreus",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/25abf5ecb046f6d48efb242cafa87ae7.png",
+        "world_cur": "180",
+        "world_max": "464",
+        "map_entrances": [
+          {
+            "id": "20462001",
+            "name": "\"Universal Matrix\" Great Tomb of the Nameless Titan",
+            "cur_chest": "5",
+            "max_chest": "16"
+          },
+          {
+            "id": "20431001",
+            "name": "\"Fortress of Dome\" Eye of Twilight",
+            "cur_chest": "7",
+            "max_chest": "24"
+          },
+          {
+            "id": "20451001",
+            "name": "\"Warbling Shores\" Styxia",
+            "cur_chest": "3",
+            "max_chest": "28"
+          },
+          {
+            "id": "10403001",
+            "name": "\"Demigod Council\" Dawncloud",
+            "cur_chest": "2",
+            "max_chest": "14"
+          },
+          {
+            "id": "20461001",
+            "name": "\"Radiant Scarwood\" Grove of Epiphany",
+            "cur_chest": "5",
+            "max_chest": "23"
+          },
+          {
+            "id": "20422001",
+            "name": "\"Sanctum of Prophecy\" Janusopolis",
+            "cur_chest": "7",
+            "max_chest": "33"
+          },
+          {
+            "id": "20413001",
+            "name": "\"Bloodbathed Battlefront\" Castrum Kremnos",
+            "cur_chest": "11",
+            "max_chest": "29"
+          },
+          {
+            "id": "10401001",
+            "name": "\"Eternal Holy City\" Okhema",
+            "cur_chest": "36",
+            "max_chest": "36"
+          },
+          {
+            "id": "20482001",
+            "name": "\"Nightmare's Echo\" Great Tomb of the Nameless Titan",
+            "cur_chest": "0",
+            "max_chest": "13"
+          },
+          {
+            "id": "20432001",
+            "name": "\"Cloudedge Bastion Ruins\" Eye of Twilight",
+            "cur_chest": "11",
+            "max_chest": "34"
+          },
+          {
+            "id": "20423001",
+            "name": "\"Dragonbone City\" Styxia",
+            "cur_chest": "8",
+            "max_chest": "34"
+          },
+          {
+            "id": "20433001",
+            "name": "\"Lightless Chapel\" Dawncloud",
+            "cur_chest": "14",
+            "max_chest": "14"
+          },
+          {
+            "id": "20421001",
+            "name": "\"Murmuring Woods\" Grove of Epiphany",
+            "cur_chest": "14",
+            "max_chest": "23"
+          },
+          {
+            "id": "20412001",
+            "name": "\"Abyss of Fate\" Janusopolis",
+            "cur_chest": "5",
+            "max_chest": "20"
+          },
+          {
+            "id": "20411001",
+            "name": "\"Strife Ruins\" Castrum Kremnos",
+            "cur_chest": "26",
+            "max_chest": "26"
+          },
+          {
+            "id": "10404001",
+            "name": "\"Fallen Twilight City\" Okhema",
+            "cur_chest": "4",
+            "max_chest": "36"
+          },
+          {
+            "id": "20481001",
+            "name": "\"Memortis Shore\" Ruins of Time",
+            "cur_chest": "4",
+            "max_chest": "36"
+          },
+          {
+            "id": "10441001",
+            "name": "Aedes Elysiae",
+            "cur_chest": "15",
+            "max_chest": "15"
+          },
+          {
+            "id": "10402001",
+            "name": "Vortex of Genesis",
+            "cur_chest": "2",
+            "max_chest": "2"
+          },
+          {
+            "id": "10405001",
+            "name": "Beyond Time: An Eternal Page",
+            "cur_chest": "1",
+            "max_chest": "8"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10b27366e4dcfe268045f6bab526869d.png"
+      },
+      {
+        "world_id": "401",
+        "name": "Penacony",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3389fdeaf797cea6eef2d8aa756c061d.png",
+        "world_cur": "192",
+        "world_max": "276",
+        "map_entrances": [
+          {
+            "id": "10305001",
+            "name": "The Reverie (Reality)",
+            "cur_chest": "16",
+            "max_chest": "16"
+          },
+          {
+            "id": "10307001",
+            "name": "Dream of Gnawing Oak",
+            "cur_chest": "0",
+            "max_chest": "12"
+          },
+          {
+            "id": "10306001",
+            "name": "Penacony Paperfold University College",
+            "cur_chest": "12",
+            "max_chest": "15"
+          },
+          {
+            "id": "10341001",
+            "name": "The Radiant Feldspar",
+            "cur_chest": "16",
+            "max_chest": "16"
+          },
+          {
+            "id": "20332001",
+            "name": "Penacony Grand Theater",
+            "cur_chest": "21",
+            "max_chest": "28"
+          },
+          {
+            "id": "20331001",
+            "name": "SoulGlad™ Scorchsand Audition Venue",
+            "cur_chest": "13",
+            "max_chest": "29"
+          },
+          {
+            "id": "10304001",
+            "name": "Dreamflux Reef",
+            "cur_chest": "10",
+            "max_chest": "17"
+          },
+          {
+            "id": "20321001",
+            "name": "Clock Studios Theme Park",
+            "cur_chest": "16",
+            "max_chest": "24"
+          },
+          {
+            "id": "20322001",
+            "name": "Dewlight Pavilion",
+            "cur_chest": "22",
+            "max_chest": "24"
+          },
+          {
+            "id": "20311001",
+            "name": "The Reverie (Dreamscape)",
+            "cur_chest": "8",
+            "max_chest": "29"
+          },
+          {
+            "id": "20312001",
+            "name": "A Child's Dream",
+            "cur_chest": "12",
+            "max_chest": "12"
+          },
+          {
+            "id": "20313001",
+            "name": "Dream's Edge",
+            "cur_chest": "16",
+            "max_chest": "24"
+          },
+          {
+            "id": "10301001",
+            "name": "Golden Hour",
+            "cur_chest": "30",
+            "max_chest": "30"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/807394d0b9995d07ce80ba34906f98d9.png"
+      },
+      {
+        "world_id": "301",
+        "name": "The Xianzhou Luofu",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/772a3aff19d94c0bf0b5c3ac5306cb0f.png",
+        "world_cur": "113",
+        "world_max": "147",
+        "map_entrances": [
+          {
+            "id": "20242001",
+            "name": "Skysplitter",
+            "cur_chest": "8",
+            "max_chest": "18"
+          },
+          {
+            "id": "20241001",
+            "name": "The Shackling Prison",
+            "cur_chest": "6",
+            "max_chest": "22"
+          },
+          {
+            "id": "20232001",
+            "name": "Scalegorge Waterscape",
+            "cur_chest": "14",
+            "max_chest": "14"
+          },
+          {
+            "id": "20231001",
+            "name": "Alchemy Commission",
+            "cur_chest": "12",
+            "max_chest": "14"
+          },
+          {
+            "id": "20223001",
+            "name": "Fyxestroll Garden",
+            "cur_chest": "13",
+            "max_chest": "14"
+          },
+          {
+            "id": "20222001",
+            "name": "Artisanship Commission",
+            "cur_chest": "8",
+            "max_chest": "10"
+          },
+          {
+            "id": "20221001",
+            "name": "Divination Commission",
+            "cur_chest": "9",
+            "max_chest": "10"
+          },
+          {
+            "id": "10202004",
+            "name": "Aurum Alley",
+            "cur_chest": "7",
+            "max_chest": "7"
+          },
+          {
+            "id": "10202001",
+            "name": "Exalting Sanctum",
+            "cur_chest": "7",
+            "max_chest": "7"
+          },
+          {
+            "id": "20212001",
+            "name": "Stargazer Navalia",
+            "cur_chest": "9",
+            "max_chest": "10"
+          },
+          {
+            "id": "20211001",
+            "name": "Cloudford",
+            "cur_chest": "9",
+            "max_chest": "10"
+          },
+          {
+            "id": "10201001",
+            "name": "Central Starskiff Haven",
+            "cur_chest": "11",
+            "max_chest": "11"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9941eb64ae3a4541c895eded0b135276.png"
+      },
+      {
+        "world_id": "201",
+        "name": "Jarilo-VI",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7c99c40af94b9b05db3c91f9e8b64d08.png",
+        "world_cur": "82",
+        "world_max": "82",
+        "map_entrances": [
+          {
+            "id": "20123001",
+            "name": "Robot Settlement",
+            "cur_chest": "7",
+            "max_chest": "7"
+          },
+          {
+            "id": "20122001",
+            "name": "Rivet Town",
+            "cur_chest": "8",
+            "max_chest": "8"
+          },
+          {
+            "id": "20121001",
+            "name": "Great Mine",
+            "cur_chest": "10",
+            "max_chest": "10"
+          },
+          {
+            "id": "10102001",
+            "name": "Boulder Town",
+            "cur_chest": "7",
+            "max_chest": "7"
+          },
+          {
+            "id": "20136001",
+            "name": "Old Weapon Testing Ground",
+            "cur_chest": "5",
+            "max_chest": "5"
+          },
+          {
+            "id": "20135001",
+            "name": "Pillars of Creation",
+            "cur_chest": "5",
+            "max_chest": "5"
+          },
+          {
+            "id": "20134001",
+            "name": "Everwinter Hill",
+            "cur_chest": "3",
+            "max_chest": "3"
+          },
+          {
+            "id": "20132001",
+            "name": "Corridor of Fading Echoes",
+            "cur_chest": "9",
+            "max_chest": "9"
+          },
+          {
+            "id": "20131001",
+            "name": "Silvermane Guard Restricted Zone",
+            "cur_chest": "9",
+            "max_chest": "9"
+          },
+          {
+            "id": "20111001",
+            "name": "Backwater Pass",
+            "cur_chest": "7",
+            "max_chest": "7"
+          },
+          {
+            "id": "20101001",
+            "name": "Outlying Snow Plains",
+            "cur_chest": "2",
+            "max_chest": "2"
+          },
+          {
+            "id": "10101001",
+            "name": "Administrative District",
+            "cur_chest": "10",
+            "max_chest": "10"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0f378585720906952001bb690d0dbe42.png"
+      },
+      {
+        "world_id": "101",
+        "name": "Herta Space Station",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7aada2c7f219900336218912851675fd.png",
+        "world_cur": "31",
+        "world_max": "32",
+        "map_entrances": [
+          {
+            "id": "20004001",
+            "name": "Seclusion Zone",
+            "cur_chest": "9",
+            "max_chest": "10"
+          },
+          {
+            "id": "20003001",
+            "name": "Supply Zone",
+            "cur_chest": "6",
+            "max_chest": "6"
+          },
+          {
+            "id": "20002001",
+            "name": "Storage Zone",
+            "cur_chest": "9",
+            "max_chest": "9"
+          },
+          {
+            "id": "20001001",
+            "name": "Base Zone",
+            "cur_chest": "7",
+            "max_chest": "7"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e1c00d828b96bd08a0b8815e160011b5.png"
+      },
+      {
+        "world_id": "999",
+        "name": "Aether Divide",
+        "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/08/02/dc94e0998efd63ee222c8e23f239bf3d_7552072688671958816.png",
+        "world_cur": "11",
+        "world_max": "20",
+        "map_entrances": [
+          {
+            "id": "43103004",
+            "name": "Victory Zone: Great Mine",
+            "cur_chest": "2",
+            "max_chest": "5"
+          },
+          {
+            "id": "43103003",
+            "name": "Victory Zone: Herta Space Station",
+            "cur_chest": "5",
+            "max_chest": "5"
+          },
+          {
+            "id": "43103002",
+            "name": "Victory Zone: Cloudford",
+            "cur_chest": "1",
+            "max_chest": "5"
+          },
+          {
+            "id": "43103001",
+            "name": "Victory Zone: Corridor of Fading Echoes",
+            "cur_chest": "3",
+            "max_chest": "5"
+          }
+        ],
+        "strategy": "",
+        "bg_icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/08/02/2050d205ae0529333c2aa302d52dc1f0_5070232483306638150.png"
+      }
+    ]
+  }
+}

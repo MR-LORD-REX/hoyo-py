@@ -1,0 +1,222 @@
+{
+  "captured_at": "2026-12-07T15:14:10.487284+00:00",
+  "source": "https://sg-act-public-api.hoyolab.com/event/game_record/hkrpg/api/",
+  "synthetic_account_identifiers": true,
+  "files": {
+    "owner_note.json": {
+      "endpoint": "note",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_index.json": {
+      "endpoint": "index",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_achievement_info.json": {
+      "endpoint": "achievement_info",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_chest_info.json": {
+      "endpoint": "chest_info",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_get_act_calender.json": {
+      "endpoint": "get_act_calender",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_grid_fight.json": {
+      "endpoint": "grid_fight",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_challenge_peak.json": {
+      "endpoint": "challenge_peak",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_periodic_act.json": {
+      "endpoint": "periodic_act",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_challenge_1.json": {
+      "endpoint": "challenge",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_challenge_2.json": {
+      "endpoint": "challenge",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_challenge_story_1.json": {
+      "endpoint": "challenge_story",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_challenge_story_2.json": {
+      "endpoint": "challenge_story",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_avatar_info.json": {
+      "endpoint": "avatar/info",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_challenge_boss_1.json": {
+      "endpoint": "challenge_boss",
+      "locale": "en",
+      "retcode": 0
+    },
+    "owner_challenge_boss_2.json": {
+      "endpoint": "challenge_boss",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_note.json": {
+      "endpoint": "note",
+      "locale": "en",
+      "retcode": 10104
+    },
+    "public_achievement_info.json": {
+      "endpoint": "achievement_info",
+      "locale": "en",
+      "retcode": 10104
+    },
+    "public_index.json": {
+      "endpoint": "index",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_chest_info.json": {
+      "endpoint": "chest_info",
+      "locale": "en",
+      "retcode": 10104
+    },
+    "public_get_act_calender.json": {
+      "endpoint": "get_act_calender",
+      "locale": "en",
+      "retcode": 10104
+    },
+    "public_grid_fight.json": {
+      "endpoint": "grid_fight",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_challenge_peak.json": {
+      "endpoint": "challenge_peak",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_periodic_act.json": {
+      "endpoint": "periodic_act",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_challenge_1.json": {
+      "endpoint": "challenge",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_challenge_2.json": {
+      "endpoint": "challenge",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_avatar_info.json": {
+      "endpoint": "avatar/info",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_challenge_story_1.json": {
+      "endpoint": "challenge_story",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_challenge_story_2.json": {
+      "endpoint": "challenge_story",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_challenge_boss_1.json": {
+      "endpoint": "challenge_boss",
+      "locale": "en",
+      "retcode": 0
+    },
+    "public_challenge_boss_2.json": {
+      "endpoint": "challenge_boss",
+      "locale": "en",
+      "retcode": 0
+    },
+    "localized_en.json": {
+      "endpoint": "avatar/info",
+      "locale": "en",
+      "retcode": 0
+    },
+    "localized_ru.json": {
+      "endpoint": "avatar/info",
+      "locale": "ru",
+      "retcode": 0
+    },
+    "localized_vi.json": {
+      "endpoint": "avatar/info",
+      "locale": "vi",
+      "retcode": 0
+    },
+    "localized_th.json": {
+      "endpoint": "avatar/info",
+      "locale": "th",
+      "retcode": 0
+    },
+    "localized_pt.json": {
+      "endpoint": "avatar/info",
+      "locale": "pt",
+      "retcode": 0
+    },
+    "localized_ko.json": {
+      "endpoint": "avatar/info",
+      "locale": "ko",
+      "retcode": 0
+    },
+    "localized_ja.json": {
+      "endpoint": "avatar/info",
+      "locale": "ja",
+      "retcode": 0
+    },
+    "localized_id.json": {
+      "endpoint": "avatar/info",
+      "locale": "id",
+      "retcode": 0
+    },
+    "localized_fr.json": {
+      "endpoint": "avatar/info",
+      "locale": "fr",
+      "retcode": 0
+    },
+    "localized_es.json": {
+      "endpoint": "avatar/info",
+      "locale": "es",
+      "retcode": 0
+    },
+    "localized_de.json": {
+      "endpoint": "avatar/info",
+      "locale": "de",
+      "retcode": 0
+    },
+    "localized_zh-tw.json": {
+      "endpoint": "avatar/info",
+      "locale": "zh-tw",
+      "retcode": 0
+    },
+    "localized_zh-cn.json": {
+      "endpoint": "avatar/info",
+      "locale": "zh-cn",
+      "retcode": 0
+    }
+  }
+}

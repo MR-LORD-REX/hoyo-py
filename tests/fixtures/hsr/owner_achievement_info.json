@@ -1,0 +1,75 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "gold_num": "24",
+    "silver_num": "220",
+    "copper_num": "741",
+    "list": [
+      {
+        "series_id": "1",
+        "name": "I, Trailblazer",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3c7250a7b201323fbb8ae418f80d1dab.png",
+        "cur": "25",
+        "max": "25"
+      },
+      {
+        "series_id": "3",
+        "name": "The Rail Unto the Stars",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e79f46303bebde658ec686989d297f7a.png",
+        "cur": "147",
+        "max": "192"
+      },
+      {
+        "series_id": "7",
+        "name": "Eager for Battle",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d888ca52603f49e8fa116be8fe793940.png",
+        "cur": "271",
+        "max": "304"
+      },
+      {
+        "series_id": "2",
+        "name": "Vestige of Luminflux",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7f80f83111cfaa2b3755a0cb41811c36.png",
+        "cur": "14",
+        "max": "14"
+      },
+      {
+        "series_id": "9",
+        "name": "Universe in a Nutshell",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/39f1eab795ccc9ae199342dc943eea78.png",
+        "cur": "101",
+        "max": "126"
+      },
+      {
+        "series_id": "6",
+        "name": "Glory of the Unyielding",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/472ab1363c1a7bf795e07ca88fadd9b3.png",
+        "cur": "12",
+        "max": "12"
+      },
+      {
+        "series_id": "8",
+        "name": "Moment of Joy",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c6ffdc3da4b0094d7512cb589cc34651.png",
+        "cur": "32",
+        "max": "46"
+      },
+      {
+        "series_id": "5",
+        "name": "The Memories We Share",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/76168c06f050407e75dee3a5c358d8fb.png",
+        "cur": "261",
+        "max": "442"
+      },
+      {
+        "series_id": "4",
+        "name": "Fathom the Unfathomable",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/88f94623120c44b8e1d238344df304ce.png",
+        "cur": "122",
+        "max": "321"
+      }
+    ],
+    "strategy_url": ""
+  }
+}

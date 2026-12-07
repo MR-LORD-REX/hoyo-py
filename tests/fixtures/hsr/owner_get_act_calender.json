@@ -1,0 +1,1382 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "avatar_card_pool_list": [
+      {
+        "name": "",
+        "type": "CardPoolRole",
+        "avatar_list": [
+          {
+            "item_id": "1511",
+            "item_name": "Aeon ★ Aha",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+            "damage_type": "32",
+            "rarity": "5",
+            "avatar_base_type": "9",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10393",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf7ba8e8069067428c34e68368ce6c21.png",
+            "damage_type_name": "quantum"
+          },
+          {
+            "item_id": "1009",
+            "item_name": "Asta",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
+            "damage_type": "2",
+            "rarity": "4",
+            "avatar_base_type": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/12",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/906de7ecc16d2a397061da52b4ccc2de.png",
+            "damage_type_name": "fire"
+          },
+          {
+            "item_id": "1110",
+            "item_name": "Lynx",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
+            "damage_type": "32",
+            "rarity": "4",
+            "avatar_base_type": "7",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1228",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ac027e51b4826e21ba4685b3c1740c29.png",
+            "damage_type_name": "quantum"
+          },
+          {
+            "item_id": "1207",
+            "item_name": "Yukong",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
+            "damage_type": "64",
+            "rarity": "4",
+            "avatar_base_type": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/712",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fa8c4017c0d36d11d3d5f86166f794ba.png",
+            "damage_type_name": "imaginary"
+          }
+        ],
+        "equip_list": [],
+        "is_after_version": true,
+        "time_info": {
+          "start_ts": "1794362400",
+          "end_ts": "1797922800",
+          "start_time": "2026-11-11 10:00:00",
+          "end_time": "2026-12-22 15:00:00",
+          "now": "1796656452"
+        },
+        "version": "4.7",
+        "id": "105",
+        "gacha_time_type": "GachaTimeTypeDefault"
+      },
+      {
+        "name": "",
+        "type": "CardPoolRole",
+        "avatar_list": [
+          {
+            "item_id": "1308",
+            "item_name": "Acheron",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c071bbe4c455985e206fa702b6a56723.png",
+            "damage_type": "8",
+            "rarity": "5",
+            "avatar_base_type": "5",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1919",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0e5c7083e3138cdaa1455271a7e0a745.png",
+            "damage_type_name": "lightning"
+          },
+          {
+            "item_id": "1213",
+            "item_name": "Dan Heng • Imbibitor Lunae",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d80986246f00f89f2a2407f5da4be04.png",
+            "damage_type": "64",
+            "rarity": "5",
+            "avatar_base_type": "1",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1226",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/dae1848a67ef2937f1176bfd06eceebd.png",
+            "damage_type_name": "imaginary"
+          },
+          {
+            "item_id": "1204",
+            "item_name": "Jing Yuan",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/48100fa519fabfee8fab7b836e27f128.png",
+            "damage_type": "8",
+            "rarity": "5",
+            "avatar_base_type": "3",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/26",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1ee4a10b62f2ecb3a64df4dbc2f6f894.png",
+            "damage_type_name": "lightning"
+          },
+          {
+            "item_id": "1009",
+            "item_name": "Asta",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
+            "damage_type": "2",
+            "rarity": "4",
+            "avatar_base_type": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/12",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/906de7ecc16d2a397061da52b4ccc2de.png",
+            "damage_type_name": "fire"
+          },
+          {
+            "item_id": "1110",
+            "item_name": "Lynx",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
+            "damage_type": "32",
+            "rarity": "4",
+            "avatar_base_type": "7",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1228",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ac027e51b4826e21ba4685b3c1740c29.png",
+            "damage_type_name": "quantum"
+          },
+          {
+            "item_id": "1207",
+            "item_name": "Yukong",
+            "icon_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
+            "damage_type": "64",
+            "rarity": "4",
+            "avatar_base_type": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/712",
+            "item_avatar_icon_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fa8c4017c0d36d11d3d5f86166f794ba.png",
+            "damage_type_name": "imaginary"
+          }
+        ],
+        "equip_list": [],
+        "is_after_version": false,
+        "time_info": {
+          "start_ts": "1796184000",
+          "end_ts": "1797922800",
+          "start_time": "2026-12-02 12:00:00",
+          "end_time": "2026-12-22 15:00:00",
+          "now": "1796656452"
+        },
+        "version": "4.7",
+        "id": "102",
+        "gacha_time_type": "GachaTimeTypeDefault"
+      }
+    ],
+    "equip_card_pool_list": [
+      {
+        "name": "",
+        "type": "CardPoolEquipment",
+        "avatar_list": [],
+        "equip_list": [
+          {
+            "item_id": "23065",
+            "item_name": "Upon the First Echo of \"Aha\"",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/51fdfae17038d54f46df6b6b15c4aa9c.png",
+            "avatar_base_type": "9",
+            "rarity": "5",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/10632"
+          },
+          {
+            "item_id": "21016",
+            "item_name": "Trend of the Universal Market",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/25899fdae555d7010e1b48e30dcf9578.png",
+            "avatar_base_type": "6",
+            "rarity": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/591"
+          },
+          {
+            "item_id": "21020",
+            "item_name": "Geniuses' Repose",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png",
+            "avatar_base_type": "3",
+            "rarity": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/595"
+          },
+          {
+            "item_id": "21047",
+            "item_name": "Shadowed by Night",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59d7499623af58d53f5ea7240e8d57e8.png",
+            "avatar_base_type": "2",
+            "rarity": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/3067"
+          }
+        ],
+        "is_after_version": true,
+        "time_info": {
+          "start_ts": "1794362400",
+          "end_ts": "1797922800",
+          "start_time": "2026-11-11 10:00:00",
+          "end_time": "2026-12-22 15:00:00",
+          "now": "1796656452"
+        },
+        "version": "4.7",
+        "id": "106",
+        "gacha_time_type": "GachaTimeTypeDefault"
+      },
+      {
+        "name": "",
+        "type": "CardPoolEquipment",
+        "avatar_list": [],
+        "equip_list": [
+          {
+            "item_id": "23024",
+            "item_name": "Along the Passing Shore",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8174bc61c339e3283d6d313144cc2cf.png",
+            "avatar_base_type": "5",
+            "rarity": "5",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/2370"
+          },
+          {
+            "item_id": "23015",
+            "item_name": "Brighter Than the Sun",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/23e12d71d0f1c60956189af9292dae6c.png",
+            "avatar_base_type": "1",
+            "rarity": "5",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1398"
+          },
+          {
+            "item_id": "23010",
+            "item_name": "Before Dawn",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bf84b42bbe169fc7f3d953b10191356.png",
+            "avatar_base_type": "3",
+            "rarity": "5",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/73"
+          },
+          {
+            "item_id": "21016",
+            "item_name": "Trend of the Universal Market",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/25899fdae555d7010e1b48e30dcf9578.png",
+            "avatar_base_type": "6",
+            "rarity": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/591"
+          },
+          {
+            "item_id": "21020",
+            "item_name": "Geniuses' Repose",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png",
+            "avatar_base_type": "3",
+            "rarity": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/595"
+          },
+          {
+            "item_id": "21047",
+            "item_name": "Shadowed by Night",
+            "item_url": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59d7499623af58d53f5ea7240e8d57e8.png",
+            "avatar_base_type": "2",
+            "rarity": "4",
+            "is_forward": false,
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/3067"
+          }
+        ],
+        "is_after_version": false,
+        "time_info": {
+          "start_ts": "1796184000",
+          "end_ts": "1797922800",
+          "start_time": "2026-12-02 12:00:00",
+          "end_time": "2026-12-22 15:00:00",
+          "now": "1796656452"
+        },
+        "version": "4.7",
+        "id": "104",
+        "gacha_time_type": "GachaTimeTypeDefault"
+      }
+    ],
+    "act_list": [
+      {
+        "id": 293,
+        "version": "4.7",
+        "name": "Aha Reckons You Need This",
+        "act_type": "ActivityTypeSign",
+        "act_status": "SignStatusUnclaimed",
+        "reward_list": [
+          {
+            "item_id": 102,
+            "name": "Star Rail Special Pass",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3424b76ffd1d245c9191272593339e7a.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/346",
+            "num": 20,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          }
+        ],
+        "total_progress": 7,
+        "current_progress": 4,
+        "time_info": {
+          "start_ts": "1794351600",
+          "end_ts": "1797976740",
+          "start_time": "2026-11-11 07:00:00",
+          "end_time": "2026-12-23 05:59:00",
+          "now": "1796656452"
+        },
+        "panel_id": 10189,
+        "panel_desc": "",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": true,
+        "sort_weight": 7900,
+        "special_reward": {
+          "item_id": 102,
+          "name": "Star Rail Special Pass",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3424b76ffd1d245c9191272593339e7a.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/346",
+          "num": 20,
+          "rarity": "5",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": false,
+        "show_text": "Unclaimed",
+        "act_time_type": "ActTimeTypeDefault"
+      },
+      {
+        "id": 295,
+        "version": "4.7",
+        "name": "The Fluffy Movie: Overheated",
+        "act_type": "ActivityTypeOther",
+        "act_status": "OtherActStatusUnFinish",
+        "reward_list": [
+          {
+            "item_id": 236,
+            "name": "Self-Modeling Resin",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/616",
+            "num": 1,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 241,
+            "name": "Tracks of Destiny",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fed0e3a332401dcf18f9989667a5a2d8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/250",
+            "num": 2,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 1,
+            "name": "Stellar Jade",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+            "num": 1200,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 220013,
+            "name": "Cooking Master",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1cdd1e471c4fc1c55bb4e255a75b8694.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 213,
+            "name": "Traveler's Guide",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/330",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 223,
+            "name": "Refined Aether",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/225",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 233,
+            "name": "Lost Crystal",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/283",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 110262,
+            "name": "<i>The Fluffy</i> Serialization Memorial Issue",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7e78377ee6edafe2a7f0d06990b0567.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4767",
+            "num": 0,
+            "rarity": "3",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 2,
+            "name": "Credit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/181",
+            "num": 0,
+            "rarity": "3",
+            "reward_type": "RewardTypeNormal"
+          }
+        ],
+        "total_progress": 6,
+        "current_progress": 0,
+        "time_info": {
+          "start_ts": "1794168000",
+          "end_ts": "1797969599",
+          "start_time": "2026-11-09 04:00:00",
+          "end_time": "2026-12-23 03:59:59",
+          "now": "1796656452"
+        },
+        "panel_id": 50142,
+        "panel_desc": "Finish <i>Fluffy Across the Blue</i> with an unsatisfactory ending? Sorry, but the greatest and most responsible comic artist, Blurry_QR_Colt, could never do such a thing. In fact, she's even going to draw a gourmet theatrical version! She has left behind an inheritance waiting to be claimed. To get your hands on it, you'll have to first finish this masterpiece. However, \"drawing\" comics isn't as simple as you think...",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": true,
+        "sort_weight": 5995,
+        "special_reward": {
+          "item_id": 1,
+          "name": "Stellar Jade",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+          "num": 1200,
+          "rarity": "5",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": false,
+        "show_text": "Incomplete",
+        "act_time_type": "ActTimeTypeDefault"
+      },
+      {
+        "id": 294,
+        "version": "4.7",
+        "name": "Interastral Peace Gala: Road to Fame",
+        "act_type": "ActivityTypeOther",
+        "act_status": "OtherActStatusUnFinish",
+        "reward_list": [
+          {
+            "item_id": 241,
+            "name": "Tracks of Destiny",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fed0e3a332401dcf18f9989667a5a2d8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/250",
+            "num": 1,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 1,
+            "name": "Stellar Jade",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+            "num": 500,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 235,
+            "name": "Relic Remains",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89a6b0a21f470d3abda1532d755319f3.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/617",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 213,
+            "name": "Traveler's Guide",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/330",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 223,
+            "name": "Refined Aether",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/225",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 232,
+            "name": "Lost Gold Fragment",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5d456a3e8dda6982c06a255b0ee444bc.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/229",
+            "num": 0,
+            "rarity": "3",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 2,
+            "name": "Credit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/181",
+            "num": 0,
+            "rarity": "3",
+            "reward_type": "RewardTypeNormal"
+          }
+        ],
+        "total_progress": 10,
+        "current_progress": 0,
+        "time_info": {
+          "start_ts": "1794351600",
+          "end_ts": "1797969599",
+          "start_time": "2026-11-11 07:00:00",
+          "end_time": "2026-12-23 03:59:59",
+          "now": "1796656452"
+        },
+        "panel_id": 50143,
+        "panel_desc": "Want to become the star of the show? Step onto the stage, take down your rivals, and win cheers and applause with your brilliance!",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": true,
+        "sort_weight": 5990,
+        "special_reward": {
+          "item_id": 1,
+          "name": "Stellar Jade",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+          "num": 500,
+          "rarity": "5",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": false,
+        "show_text": "Incomplete",
+        "act_time_type": "ActTimeTypeDefault"
+      },
+      {
+        "id": 296,
+        "version": "4.7",
+        "name": "Relic Recon",
+        "act_type": "ActivityTypeOther",
+        "act_status": "OtherActStatusUnFinish",
+        "reward_list": [],
+        "total_progress": 120,
+        "current_progress": 18,
+        "time_info": {
+          "start_ts": "1794168000",
+          "end_ts": "1797969599",
+          "start_time": "2026-11-09 04:00:00",
+          "end_time": "2026-12-23 03:59:59",
+          "now": "1796656452"
+        },
+        "panel_id": 50141,
+        "panel_desc": "",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": true,
+        "sort_weight": 5985,
+        "special_reward": {
+          "item_id": 0,
+          "name": "",
+          "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/12/11/1d9837f6a364a2d32396dcb9191cafd8_764559257890272735.png",
+          "wiki_url": "",
+          "num": 0,
+          "rarity": "0",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": false,
+        "show_text": "Incomplete",
+        "act_time_type": "ActTimeTypeDefault"
+      },
+      {
+        "id": 297,
+        "version": "4.7",
+        "name": "Currency Wars: Voyage Into the Canvas",
+        "act_type": "ActivityTypeGridFight",
+        "act_status": "RogueTournActStatusProgress",
+        "reward_list": [
+          {
+            "item_id": 238,
+            "name": "Variable Dice",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/590aa1c4a19b0f50324ce7cdcf912a10.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/3353",
+            "num": 2,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 236,
+            "name": "Self-Modeling Resin",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/616",
+            "num": 2,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 241,
+            "name": "Tracks of Destiny",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fed0e3a332401dcf18f9989667a5a2d8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/250",
+            "num": 3,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 1,
+            "name": "Stellar Jade",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+            "num": 4000,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 295612,
+            "name": "\"Currency Wars: Voyage Into the Canvas\" Gift Trophy",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f2eebe53c44a66505edaf88858636847.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": ""
+          },
+          {
+            "item_id": 235,
+            "name": "Relic Remains",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89a6b0a21f470d3abda1532d755319f3.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/617",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 202057,
+            "name": "Radiant Comic Artist",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/05c5dd2968a7d5c836e6499fca812412.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 110,
+            "name": "Fuel Vouchers",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5ac83f169ff5b4a3058ec029bb35793a.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/3785",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 213,
+            "name": "Traveler's Guide",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/330",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 223,
+            "name": "Refined Aether",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/225",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 233,
+            "name": "Lost Crystal",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/283",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 110101,
+            "name": "Tears of Dreams",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/74a359cfcb48758ab559fa9ae077ee6b.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1816",
+            "num": 0,
+            "rarity": "4",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 2,
+            "name": "Credit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/181",
+            "num": 0,
+            "rarity": "3",
+            "reward_type": "RewardTypeNormal"
+          }
+        ],
+        "total_progress": 80,
+        "current_progress": 11,
+        "time_info": {
+          "start_ts": "0",
+          "end_ts": "0",
+          "start_time": "",
+          "end_time": "",
+          "now": "1796656452"
+        },
+        "panel_id": 71101,
+        "panel_desc": "Now that the Voracity crisis has come to a close, the Strategic Investment Department invites you to use the brand-new Currency Wars system to turn your grand adventures aboard the Starfroster into comics and satisfy the public's curiosity.",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": false,
+        "sort_weight": 7005,
+        "special_reward": {
+          "item_id": 1,
+          "name": "Stellar Jade",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+          "num": 4000,
+          "rarity": "5",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": false,
+        "show_text": "进行中",
+        "act_time_type": "ActTimeTypeLong"
+      },
+      {
+        "id": 289,
+        "version": "4.7",
+        "name": "Realm of the Strange",
+        "act_type": "ActivityTypeDouble",
+        "act_status": "DoubleRewardActStatusUnopened",
+        "reward_list": [],
+        "total_progress": 21,
+        "current_progress": 21,
+        "time_info": {
+          "start_ts": "1796932800",
+          "end_ts": "1797969599",
+          "start_time": "2026-12-11 04:00:00",
+          "end_time": "2026-12-23 03:59:59",
+          "now": "1796656452"
+        },
+        "panel_id": 10113,
+        "panel_desc": "During the event, successfully challenge Caverns of Corrosion to earn double rewards.",
+        "strategy": "",
+        "multiple_drop_type": 1,
+        "multiple_drop_type_list": [
+          4
+        ],
+        "count_refresh_type": 0,
+        "count_value": 21,
+        "drop_multiple": 2,
+        "is_after_version": false,
+        "sort_weight": 6002,
+        "special_reward": {
+          "item_id": 0,
+          "name": "",
+          "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/12/11/7078fbf540a3b37dbfdd991941b94194_3749373775179281152.png",
+          "wiki_url": "",
+          "num": 0,
+          "rarity": "0",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": false,
+        "show_text": "Locked",
+        "act_time_type": "ActTimeTypeDefault"
+      },
+      {
+        "id": 292,
+        "version": "4.7",
+        "name": "Magic Invitation",
+        "act_type": "ActivityTypeOther",
+        "act_status": "OtherActStatusFinish",
+        "reward_list": [
+          {
+            "item_id": 1308,
+            "name": "Acheron",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5117d1996da6d60397c94506dc1883b8.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeAvatar"
+          },
+          {
+            "item_id": 1213,
+            "name": "Dan Heng • Imbibitor Lunae",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/99514c9f36815e22bfb84bd0b1c16aa7.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeAvatar"
+          },
+          {
+            "item_id": 1204,
+            "name": "Jing Yuan",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84dcc6f5544b88198384d527cb2e14e5.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeAvatar"
+          }
+        ],
+        "total_progress": 1,
+        "current_progress": 1,
+        "time_info": {
+          "start_ts": "1794351600",
+          "end_ts": "1797976740",
+          "start_time": "2026-11-11 07:00:00",
+          "end_time": "2026-12-23 05:59:00",
+          "now": "1796656452"
+        },
+        "panel_id": 50144,
+        "panel_desc": "",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": true,
+        "sort_weight": 7005,
+        "special_reward": {
+          "item_id": 0,
+          "name": "",
+          "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/12/11/1d9837f6a364a2d32396dcb9191cafd8_764559257890272735.png",
+          "wiki_url": "",
+          "num": 0,
+          "rarity": "0",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": true,
+        "show_text": "Completed",
+        "act_time_type": "ActTimeTypeDefault"
+      },
+      {
+        "id": 291,
+        "version": "4.7",
+        "name": "Affinitive Starveil",
+        "act_type": "ActivityTypeOther",
+        "act_status": "OtherActStatusFinish",
+        "reward_list": [
+          {
+            "item_id": 131308,
+            "name": "Acheron's Affinitive Eidolon",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/663c243bc211c85c474b6eda0025bb6d.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 131213,
+            "name": "Dan Heng • Imbibitor Lunae's Affinitive Eidolon",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5f1d57f9724a7408891cb9f8d0388f6.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          },
+          {
+            "item_id": 131204,
+            "name": "Jing Yuan's Affinitive Eidolon",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/52f9f9e0e2ebd66aa1563538beb0e0a1.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          }
+        ],
+        "total_progress": 1,
+        "current_progress": 1,
+        "time_info": {
+          "start_ts": "1794351600",
+          "end_ts": "1797976740",
+          "start_time": "2026-11-11 07:00:00",
+          "end_time": "2026-12-23 05:59:00",
+          "now": "1796656452"
+        },
+        "panel_id": 50145,
+        "panel_desc": "",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": true,
+        "sort_weight": 7004,
+        "special_reward": {
+          "item_id": 0,
+          "name": "",
+          "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/12/11/1d9837f6a364a2d32396dcb9191cafd8_764559257890272735.png",
+          "wiki_url": "",
+          "num": 0,
+          "rarity": "0",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": true,
+        "show_text": "Completed",
+        "act_time_type": "ActTimeTypeDefault"
+      },
+      {
+        "id": 7,
+        "version": "4.7",
+        "name": "Stellar Companions",
+        "act_type": "ActivityTypeOther",
+        "act_status": "OtherActStatusFinish",
+        "reward_list": [
+          {
+            "item_id": 281,
+            "name": "Golden Companion Spirit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d2fe7069533cd3d200a258e281ef2e87.png",
+            "wiki_url": "",
+            "num": 0,
+            "rarity": "5",
+            "reward_type": "RewardTypeNormal"
+          }
+        ],
+        "total_progress": 1,
+        "current_progress": 1,
+        "time_info": {
+          "start_ts": "1794351600",
+          "end_ts": "1797976800",
+          "start_time": "2026-11-11 07:00:00",
+          "end_time": "2026-12-23 06:00:00",
+          "now": "1796656452"
+        },
+        "panel_id": 7,
+        "panel_desc": "",
+        "strategy": "",
+        "multiple_drop_type": 0,
+        "multiple_drop_type_list": [],
+        "count_refresh_type": 0,
+        "count_value": 0,
+        "drop_multiple": 0,
+        "is_after_version": true,
+        "sort_weight": 0,
+        "special_reward": {
+          "item_id": 0,
+          "name": "",
+          "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/12/11/1d9837f6a364a2d32396dcb9191cafd8_764559257890272735.png",
+          "wiki_url": "",
+          "num": 0,
+          "rarity": "0",
+          "reward_type": "RewardTypeNormal"
+        },
+        "all_finished": true,
+        "show_text": "Completed",
+        "act_time_type": "ActTimeTypeDefault"
+      }
+    ],
+    "challenge_list": [
+      {
+        "group_id": 2028,
+        "name_mi18n": "Fiction Made Truth",
+        "challenge_type": "ChallengeTypeStory",
+        "total_progress": 12,
+        "current_progress": 9,
+        "status": "challengeStatusInProgress",
+        "time_info": {
+          "start_ts": "1795982400",
+          "end_ts": "1799611200",
+          "start_time": "2026-11-30 04:00:00",
+          "end_time": "2027-01-11 04:00:00",
+          "now": "1796656452"
+        },
+        "reward_list": [
+          {
+            "item_id": 1,
+            "name": "Stellar Jade",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+            "num": 900,
+            "rarity": "5"
+          },
+          {
+            "item_id": 262,
+            "name": "Jade Feather",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1817",
+            "num": 600,
+            "rarity": "5"
+          },
+          {
+            "item_id": 213,
+            "name": "Traveler's Guide",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/330",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 223,
+            "name": "Refined Aether",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/225",
+            "num": 12,
+            "rarity": "4"
+          },
+          {
+            "item_id": 233,
+            "name": "Lost Crystal",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/283",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 261,
+            "name": "Lucent Afterglow",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/465",
+            "num": 96,
+            "rarity": "4"
+          },
+          {
+            "item_id": 2,
+            "name": "Credit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/181",
+            "num": 360000,
+            "rarity": "3"
+          }
+        ],
+        "special_reward": {
+          "item_id": 1,
+          "name": "Stellar Jade",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+          "num": 900,
+          "rarity": "5"
+        },
+        "show_text": "9/12",
+        "challenge_peak_rank_icon_type": "ChallengePeakRankIconTypeNone",
+        "challenge_peak_rank_icon": "",
+        "challenge_peak_start_version": "",
+        "extra_progress": 0
+      },
+      {
+        "group_id": 3022,
+        "name_mi18n": "Navigator's Netherveil",
+        "challenge_type": "ChallengeTypeBoss",
+        "total_progress": 12,
+        "current_progress": 9,
+        "status": "challengeStatusInProgress",
+        "time_info": {
+          "start_ts": "1794772800",
+          "end_ts": "1798401600",
+          "start_time": "2026-11-16 04:00:00",
+          "end_time": "2026-12-28 04:00:00",
+          "now": "1796656452"
+        },
+        "reward_list": [
+          {
+            "item_id": 1,
+            "name": "Stellar Jade",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+            "num": 900,
+            "rarity": "5"
+          },
+          {
+            "item_id": 262,
+            "name": "Jade Feather",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1817",
+            "num": 600,
+            "rarity": "5"
+          },
+          {
+            "item_id": 213,
+            "name": "Traveler's Guide",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/330",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 223,
+            "name": "Refined Aether",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/225",
+            "num": 12,
+            "rarity": "4"
+          },
+          {
+            "item_id": 233,
+            "name": "Lost Crystal",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/283",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 261,
+            "name": "Lucent Afterglow",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/465",
+            "num": 96,
+            "rarity": "4"
+          },
+          {
+            "item_id": 2,
+            "name": "Credit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/181",
+            "num": 360000,
+            "rarity": "3"
+          }
+        ],
+        "special_reward": {
+          "item_id": 1,
+          "name": "Stellar Jade",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+          "num": 900,
+          "rarity": "5"
+        },
+        "show_text": "9/12",
+        "challenge_peak_rank_icon_type": "ChallengePeakRankIconTypeNone",
+        "challenge_peak_rank_icon": "",
+        "challenge_peak_start_version": "",
+        "extra_progress": 0
+      },
+      {
+        "group_id": 11,
+        "name_mi18n": "Hidden Stage",
+        "challenge_type": "ChallengeTypePeak",
+        "total_progress": 9,
+        "current_progress": 0,
+        "status": "challengeStatusInProgress",
+        "time_info": {
+          "start_ts": "1794351600",
+          "end_ts": "1797976800",
+          "start_time": "2026-11-11 07:00:00",
+          "end_time": "2026-12-23 06:00:00",
+          "now": "1796656452"
+        },
+        "reward_list": [
+          {
+            "item_id": 263,
+            "name": "Lone Stardust",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c2f8c8a4b9606a3138aa08cbe11dec34.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4028",
+            "num": 1200,
+            "rarity": "5"
+          },
+          {
+            "item_id": 239,
+            "name": "Interference Key",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef800305efa812044c827de53932935.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/4023",
+            "num": 1,
+            "rarity": "5"
+          },
+          {
+            "item_id": 236,
+            "name": "Self-Modeling Resin",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/616",
+            "num": 3,
+            "rarity": "5"
+          }
+        ],
+        "special_reward": null,
+        "show_text": "0/9",
+        "challenge_peak_rank_icon_type": "ChallengePeakRankIconTypeNone",
+        "challenge_peak_rank_icon": "",
+        "challenge_peak_start_version": "4.7",
+        "extra_progress": 0
+      },
+      {
+        "group_id": 1036,
+        "name_mi18n": "Survival of the Fittest",
+        "challenge_type": "ChallengeTypeChasm",
+        "total_progress": 36,
+        "current_progress": 33,
+        "status": "challengeStatusInProgress",
+        "time_info": {
+          "start_ts": "1793563200",
+          "end_ts": "1797192000",
+          "start_time": "2026-11-02 04:00:00",
+          "end_time": "2026-12-14 04:00:00",
+          "now": "1796656452"
+        },
+        "reward_list": [
+          {
+            "item_id": 1,
+            "name": "Stellar Jade",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+            "num": 900,
+            "rarity": "5"
+          },
+          {
+            "item_id": 262,
+            "name": "Jade Feather",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1817",
+            "num": 600,
+            "rarity": "5"
+          },
+          {
+            "item_id": 213,
+            "name": "Traveler's Guide",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/330",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 223,
+            "name": "Refined Aether",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/225",
+            "num": 12,
+            "rarity": "4"
+          },
+          {
+            "item_id": 233,
+            "name": "Lost Crystal",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/283",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 261,
+            "name": "Lucent Afterglow",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/465",
+            "num": 96,
+            "rarity": "4"
+          },
+          {
+            "item_id": 2,
+            "name": "Credit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/181",
+            "num": 360000,
+            "rarity": "3"
+          }
+        ],
+        "special_reward": {
+          "item_id": 1,
+          "name": "Stellar Jade",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+          "num": 900,
+          "rarity": "5"
+        },
+        "show_text": "33/36",
+        "challenge_peak_rank_icon_type": "ChallengePeakRankIconTypeNone",
+        "challenge_peak_rank_icon": "",
+        "challenge_peak_start_version": "",
+        "extra_progress": 0
+      },
+      {
+        "group_id": 1037,
+        "name_mi18n": "Echo of Darkness",
+        "challenge_type": "ChallengeTypeChasm",
+        "total_progress": 36,
+        "current_progress": 0,
+        "status": "challengeStatusUnopened",
+        "time_info": {
+          "start_ts": "1797192000",
+          "end_ts": "1800820800",
+          "start_time": "2026-12-14 04:00:00",
+          "end_time": "2027-01-25 04:00:00",
+          "now": "1796656452"
+        },
+        "reward_list": [
+          {
+            "item_id": 1,
+            "name": "Stellar Jade",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+            "num": 900,
+            "rarity": "5"
+          },
+          {
+            "item_id": 262,
+            "name": "Jade Feather",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/1817",
+            "num": 600,
+            "rarity": "5"
+          },
+          {
+            "item_id": 213,
+            "name": "Traveler's Guide",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/330",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 223,
+            "name": "Refined Aether",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/225",
+            "num": 12,
+            "rarity": "4"
+          },
+          {
+            "item_id": 233,
+            "name": "Lost Crystal",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/283",
+            "num": 24,
+            "rarity": "4"
+          },
+          {
+            "item_id": 261,
+            "name": "Lucent Afterglow",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/465",
+            "num": 96,
+            "rarity": "4"
+          },
+          {
+            "item_id": 2,
+            "name": "Credit",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+            "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/181",
+            "num": 360000,
+            "rarity": "3"
+          }
+        ],
+        "special_reward": {
+          "item_id": 1,
+          "name": "Stellar Jade",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+          "wiki_url": "https://wiki.hoyolab.com/pc/hsr/entry/211",
+          "num": 900,
+          "rarity": "5"
+        },
+        "show_text": "Locked",
+        "challenge_peak_rank_icon_type": "ChallengePeakRankIconTypeNone",
+        "challenge_peak_rank_icon": "",
+        "challenge_peak_start_version": "",
+        "extra_progress": 0
+      }
+    ],
+    "now": "1796656452",
+    "cur_game_version": "4.7"
+  }
+}

@@ -1,0 +1,1904 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "avatar_list": [
+      {
+        "id": 8005,
+        "level": 80,
+        "name": "Trailblazer",
+        "element": "imaginary",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8c16baa59a231b326b5dc04ad48cfb88.png",
+        "rarity": 5,
+        "rank": 6,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/8005@2x.png",
+        "equip": {
+          "id": 21004,
+          "level": 80,
+          "rank": 3,
+          "name": "Memories of the Past",
+          "desc": "An old photo lies on the far end of the table in the guardian's residence.\nShe would always subconsciously move her eyes away whenever she happened to see it.\nThe memories of the past had already become distant, but the dreams of today still linger.",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5e7332dda11ca0972c6182d0f435159.png",
+          "rarity": 4
+        },
+        "relics": [
+          {
+            "id": 61181,
+            "level": 15,
+            "pos": 1,
+            "name": "Watchmaker's Telescoping Lens",
+            "desc": "An eyepiece with gold carvings. The lens reflects the wonders from far away to help its owner peer through the illusory dreams.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e3c0795e931d08ee360df4e4d3afbc5d.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61182,
+            "level": 15,
+            "pos": 2,
+            "name": "Watchmaker's Fortuitous Wristwatch",
+            "desc": "A wristwatch of fine craftsmanship. It contains a unique watch face and clock hands. It is said to be the symbol of good luck in the Dreamscape.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/42b76f3338abac757022f7838e99971d.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61143,
+            "level": 15,
+            "pos": 3,
+            "name": "Messenger's Secret Satchel",
+            "desc": "A trendy courier satchel. It's adorned with many cute accessories.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e495d639fb6e04726b53bc1f82708a6f.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61144,
+            "level": 15,
+            "pos": 4,
+            "name": "Messenger's Par-kool Sneakers",
+            "desc": "A pair of sneakers that support parkour activities. It is comfortable, and that is all it needs.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4c7cc151c5b7be3f316467e23ec71a0c.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63165,
+            "level": 15,
+            "pos": 5,
+            "name": "Forge's Lotus Lantern Wick",
+            "desc": "Encapsulated in the plane is the Flamewheel Forge, the location of the Xianzhou Zhuming's Artisanship Commission. A sphere the size of a celestial body, constructed around the progenitor of all heliobi, the Flint Emperor. Ingenious artisans draw energy from it and mold wondrous thoughts and inspirations into form.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/380ed249aab8873ed1ae737e16233c42.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 63166,
+            "level": 15,
+            "pos": 6,
+            "name": "Forge's Heavenly Flamewheel Silk",
+            "desc": "The heliobus progenitor, as grand in scope and size as a star, drowns in an endless dream. As it slumbers, the atoms and molecules around its body clash and spark, endlessly permeating outward from the external shell crafted from the Flamewheel, ultimately appearing as iridescent light bands resembling strands of celestial silk.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/85a3949d37cfa842e465973884def6ab.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          }
+        ],
+        "ranks": [
+          {
+            "id": 800501,
+            "pos": 1,
+            "name": "Best Seat in the House",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/13773ba1f16b5e83a65be76c81d9bf4d.png",
+            "desc": "After using Skill for the first time, immediately recovers 1 Skill Point(s).",
+            "is_unlocked": true
+          },
+          {
+            "id": 800502,
+            "pos": 2,
+            "name": "Jailbreaking Rainbowwalk",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca49e538e02a9f6a40096245a0e68b0d.png",
+            "desc": "When the battle starts, the Trailblazer's Energy Regeneration Rate increases by 25%, lasting for 3 turn(s).",
+            "is_unlocked": true
+          },
+          {
+            "id": 800503,
+            "pos": 3,
+            "name": "Sanatorium for Rest Notes",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/04f67b1fb0cf87d9bd54c191d4955300.png",
+            "desc": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+            "is_unlocked": true
+          },
+          {
+            "id": 800504,
+            "pos": 4,
+            "name": "Dove in Tophat",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8e7627d5efe03ca232b4c6f819f37191.png",
+            "desc": "While the Trailblazer is on the field, increases the Break Effect of all teammates (excluding the Trailblazer), by an amount equal to 15% of the Trailblazer's Break Effect.",
+            "is_unlocked": true
+          },
+          {
+            "id": 800505,
+            "pos": 5,
+            "name": "Poem Favors Rhythms of Old",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9b665df39e5ea23b29b0e5d67907be8c.png",
+            "desc": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+            "is_unlocked": true
+          },
+          {
+            "id": 800506,
+            "pos": 6,
+            "name": "Tomorrow, Rest in Spotlight",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3d6a5e987455cbe0f86182a5d8685b03.png",
+            "desc": "The number of additional DMG applications by the Skill increases by 2.",
+            "is_unlocked": true
+          }
+        ],
+        "properties": [],
+        "skills": [],
+        "base_type": 4,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ffd81395321e267c41229a008c49d5b0.png",
+        "element_id": 64,
+        "servant_detail": null,
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      },
+      {
+        "id": 1511,
+        "level": 80,
+        "name": "Aeon ★ Aha",
+        "element": "quantum",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1511@2x.png",
+        "equip": {
+          "id": 21064,
+          "level": 80,
+          "rank": 5,
+          "name": "Mushy Shroomy's Adventures",
+          "desc": "<i>\"Marchshroom, welcome to the flowery realm~♥~\"</i>\n<i>\"Danshroom, don't be so stiff, give us a smile!\"</i>\n<i>\"Grayie Shroom, have you already fallen for my irresistible charm? Wonderful!\"</i>\n<i>\"And as for Hoot-Hoot Shroom... I'll choose you, you're looking quite delicious~\"</i>\n\nRun, run, the desires of a human are a bottomless rabbit hole.\nCome, come, put on a smile, become part of the flowery world!\n\n<i>\"Welcome to Sparxie's special show: Everyone Can Become a Cute Sparxie!\"</i>",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png",
+          "rarity": 4
+        },
+        "relics": [
+          {
+            "id": 61331,
+            "level": 15,
+            "pos": 1,
+            "name": "Actor's Weeping Masque",
+            "desc": "The mask the Actors wear conceals their trembling sorrow when performing, yet cannot hide those weeping eyes.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4ed01db337eda45504f305f3d462ac19.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61332,
+            "level": 15,
+            "pos": 2,
+            "name": "Actor's Vibrant Handfan",
+            "desc": "The folding fan carried by Actors can be transformed into all manner of props on stage.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c54a8aa37d8d0fa4d8c3e96a1ab644f6.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61333,
+            "level": 15,
+            "pos": 3,
+            "name": "Actor's Jester Garb",
+            "desc": "A cinched stage costume adorned with ornate decorations. The Actors perform in countless plays, and the audience's tears are the greatest reward.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/524f71bdc8e1c997235b1ac47ccb7494.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61334,
+            "level": 15,
+            "pos": 4,
+            "name": "Actor's Crescent Dance Boots",
+            "desc": "A pair of theatrical boots with a peculiar design. Some say the shape was inspired by a moon somewhere out there. Others claim it's actually the curve of Aha's smile.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d5d9f442dcf353f76a2d7de15e7ccb3f.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63295,
+            "level": 15,
+            "pos": 5,
+            "name": "Moment of Joy's Eternal Stage",
+            "desc": "The Planar Sphere encapsulates the stage in the realm of the Moment of Joy, where every laugh and every tear is etched with a moment Aha holds dear.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8d564b0f8b928bc6b0239261f7ebdfc3.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 63296,
+            "level": 15,
+            "pos": 6,
+            "name": "Moment of Joy's Magic Prop",
+            "desc": "A magic prop preserved in the realm of the Moment of Joy. Ribbons entwine THEIR fingertips as the stars spin and sing for THEM.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1d2fd8feb0fa4adf425d5469df46e360.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          }
+        ],
+        "ranks": [
+          {
+            "id": 151101,
+            "pos": 1,
+            "name": "Who Giggled at the Primordial Hush?",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fdd0a33021a4d99c24522837dc8bfcbe.png",
+            "desc": "When entering combat, immediately gains 5 \"Wishpower.\" When Aeon ★ Aha is present, Elation DMG dealt by all ally targets merrymakes by 15%.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151102,
+            "pos": 2,
+            "name": "Between THEIR Eyes and Yours",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/79c4c70e7333f4145951f5f76b02d338.png",
+            "desc": "Enhances the \"Elation\" Path Ascension effects.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151103,
+            "pos": 3,
+            "name": "A Stacked Deck of Sorrow and Joy",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e4b8d909f80e35824d4eaafdc0ec479c.png",
+            "desc": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.\nElation Skill Lv. +1, up to a maximum of Lv. 15.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151104,
+            "pos": 4,
+            "name": "A Joke's Fate Boxed in Black",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/65fd4c56ee507fafa0b972718ae3bdfd.png",
+            "desc": "The multiplier of the True DMG dealt by Elation Skill increases by 25% of its original value. When Aeon ★ Aha deals Elation DMG, an additional 100% of the total \"Certified Banger\" held by teammates will be taken into account.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151105,
+            "pos": 5,
+            "name": "Moi Onstage and Me Offstage",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a2e16a79034023466c9e56b201902504.png",
+            "desc": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.\nElation Skill Lv. +1, up to a maximum of Lv. 15.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151106,
+            "pos": 6,
+            "name": "For THEY Said: You Are Elation",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9cb2d2e9969c3b4e8deee5e46922d84d.png",
+            "desc": "Enemy targets always carry an \"Elation Debt\" effect that claims at least 20% of their Max HP. After Aeon ★ Aha uses Ultimate for the first time, Aha's action advances by 100%, and Aha gains 100 Punchline.",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [],
+        "skills": [],
+        "base_type": 9,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf7ba8e8069067428c34e68368ce6c21.png",
+        "element_id": 32,
+        "servant_detail": null,
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      },
+      {
+        "id": 1510,
+        "level": 80,
+        "name": "Himeko • Nova",
+        "element": "fire",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/45fe4333169df99705ab6cd332d7e174.png",
+        "rarity": 5,
+        "rank": 0,
+        "image": "https://act-webstatic.hoyoverse.com/game_record/hkrpg/custom/avatar_image/1510@2x.png",
+        "equip": {
+          "id": 24004,
+          "level": 80,
+          "rank": 5,
+          "name": "Eternal Calculus",
+          "desc": "Eternally suspended in the void,\nStreams of shimmering data flood into THEIR mind.\nTurning all things past and future into symbols,\nTHEY deduce the end from the beginning.\nKnowledge, answers, truths...\nIn the mist of information, a brilliant light arises,\nAnd everything becomes clear to THEM.",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/743c846bb03d4c7ebf70f79941e3b5cb.png",
+          "rarity": 5
+        },
+        "relics": [
+          {
+            "id": 61311,
+            "level": 15,
+            "pos": 1,
+            "name": "Navigator's Deep Space Mirror",
+            "desc": "A telescope meticulously crafted by the Navigator. He witnessed life being born from barren stardust, and also saw destruction rise from the beyond.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7ca8014d05a0240deca663c3f7515d8c.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61312,
+            "level": 15,
+            "pos": 2,
+            "name": "Navigator's Game Die",
+            "desc": "The Navigator's die ring: every spin poses a curious riddle. He seems to have played the game with many. Some walked away winners, others vanished without a trace.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3fe06cbf0284d4871c1a0ecf8d0f7796.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61313,
+            "level": 15,
+            "pos": 3,
+            "name": "Navigator's Astral Chart Uniform",
+            "desc": "Woven into the unassuming patterns on the Navigator's uniform are intricate astral charts mapping every journey the Astral Express has ever taken. Each golden thread traces a voyage across the stars.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9e8bf52dd7737309ec18021b2a90eb75.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 61314,
+            "level": 15,
+            "pos": 4,
+            "name": "Navigator's Everstride Boots",
+            "desc": "The Navigator's tailor-made leather boots, rumored to possess a special magical power that guides their wearer to every place where they're decidedly not welcome.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2db33816655cabe6edc17426588a06ef.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          }
+        ],
+        "ornaments": [
+          {
+            "id": 63275,
+            "level": 15,
+            "pos": 5,
+            "name": "Stranded Express at the Anchorage",
+            "desc": "Sealed within this Planar Sphere is the Astral Express, which once came crashing down here. A silent starscape, a cold and voiceless engine, a trailblazing expedition forged through the fires of war.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3bed0d35374242d1b0be868636e37255.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          },
+          {
+            "id": 63276,
+            "level": 15,
+            "pos": 6,
+            "name": "Silver Rails of the Anchorage",
+            "desc": "A girl gazes up at the starry sky, tracing the cosmic star rail of her dreams, aspiring to one day voyage into the boundless future.",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f7849b133fb564b6a1cd9ffefe75d8fa.png",
+            "rarity": 5,
+            "main_property": null,
+            "properties": []
+          }
+        ],
+        "ranks": [
+          {
+            "id": 151001,
+            "pos": 1,
+            "name": "That Which We Stride Is the Trailblaze",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/df63b9ae9f19592b358f05b5d1b9d005.png",
+            "desc": "The number of extra Assist Skill uses from Talent additionally increases by 1. While in the \"Companion Protocol: Verdict\" state, reduces the number of Ultimate uses required to launch Assist Skill by 1. While in the \"Companion Protocol: Decimation\" state, reduces the Charge required to launch Assist Skill by 3. When Himeko • Nova launches Assist Skill, the number of extra DMG instances increases by 1.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151002,
+            "pos": 2,
+            "name": "The Colors We Never Strike",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/46f5203ccd0d1c9d181d731f2fc31c9b.png",
+            "desc": "The cap of Himeko • Nova's Assist Skill uses increases to 2, and the DMG dealt by Ultimate and Assist Skill becomes 130% of their original DMG. During the \"Navigator's Semaphore\" state, at the start of each turn, additionally recovers 1 use of Assist Skill immediately. When a non-Trailblaze Companions character uses Assist Skill, the Trace \"Hark! The Express's Pulse Roars\" now also grants them 1 extra turn.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151003,
+            "pos": 3,
+            "name": "We Who Are Starborn Muse Starward",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/81e31632c9e20be3d3433534123e10d6.png",
+            "desc": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151004,
+            "pos": 4,
+            "name": "Let No Skyward Hand Stay Unheld",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/14d975d557830d33cb3a85bf48289eb4.png",
+            "desc": "When using Assist Skill via the Talent \"Of Fire and Far Faring,\" the All-Type RES PEN boost now applies to all allies. And when Himeko • Nova gains this effect, her All-Type RES PEN additionally increases by 10%.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151005,
+            "pos": 5,
+            "name": "To Cross the Cosmos and Beyond",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/97f591a89f39b84cbc263a7fdd682326.png",
+            "desc": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+            "is_unlocked": false
+          },
+          {
+            "id": 151006,
+            "pos": 6,
+            "name": "Ours Is the Oath to Sail Starward",
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b27a61d3447c3e2d56d5c2fb7ce0b477.png",
+            "desc": "Himeko • Nova's Fire RES PEN increases by 20%. The cap of \"Source Energy\" increases to 6. When an ally uses or launches Assist Skill, DMG dealt by Assist Skill increases by 75%, and Himeko • Nova gains 1 \"Source Energy.\" When launching \"Hyperluminal Particle Beam\" during Ultimate, additionally gains 1 \"Source Energy\". When launching \"Orbital Annihilation Pulse,\" if the current \"Source Energy\" is 6 or more, additionally deals 1 instance of Fire DMG to all enemies, equal to 160% of Himeko • Nova's ATK.",
+            "is_unlocked": false
+          }
+        ],
+        "properties": [],
+        "skills": [],
+        "base_type": 3,
+        "figure_path": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f64be67efd07df09830d047538db7e47.png",
+        "element_id": 2,
+        "servant_detail": null,
+        "avatar_ld_type": "AvatarLDTypeNone",
+        "cur_enhanced_id": 0,
+        "special_skills": [],
+        "series_skill": [],
+        "ex_ranks": []
+      }
+    ],
+    "equip_wiki": {
+      "23054": "https://wiki.hoyolab.com/pc/hsr/entry/4779",
+      "24005": "https://wiki.hoyolab.com/pc/hsr/entry/3574",
+      "21004": "https://wiki.hoyolab.com/pc/hsr/entry/48",
+      "21064": "https://wiki.hoyolab.com/pc/hsr/entry/4777",
+      "24004": "https://wiki.hoyolab.com/pc/hsr/entry/2648",
+      "24000": "https://wiki.hoyolab.com/pc/hsr/entry/76",
+      "23037": "https://wiki.hoyolab.com/pc/hsr/entry/3331",
+      "23057": "https://wiki.hoyolab.com/pc/hsr/entry/5218"
+    },
+    "relic_wiki": {
+      "61303": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61182": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "63176": "https://wiki.hoyolab.com/pc/hsr/entry/3064",
+      "63166": "https://wiki.hoyolab.com/pc/hsr/entry/2651",
+      "63275": "https://wiki.hoyolab.com/pc/hsr/entry/6580",
+      "63175": "https://wiki.hoyolab.com/pc/hsr/entry/3064",
+      "61313": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "61331": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "61333": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "61223": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61143": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "63255": "https://wiki.hoyolab.com/pc/hsr/entry/5012",
+      "61294": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61181": "https://wiki.hoyolab.com/pc/hsr/entry/1926",
+      "63256": "https://wiki.hoyolab.com/pc/hsr/entry/5012",
+      "61224": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61301": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61332": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "61291": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61221": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "63295": "https://wiki.hoyolab.com/pc/hsr/entry/10637",
+      "63145": "https://wiki.hoyolab.com/pc/hsr/entry/2372",
+      "63245": "https://wiki.hoyolab.com/pc/hsr/entry/4069",
+      "61293": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61144": "https://wiki.hoyolab.com/pc/hsr/entry/1237",
+      "61312": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "61302": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "61292": "https://wiki.hoyolab.com/pc/hsr/entry/4770",
+      "61311": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "63246": "https://wiki.hoyolab.com/pc/hsr/entry/4069",
+      "63296": "https://wiki.hoyolab.com/pc/hsr/entry/10637",
+      "61314": "https://wiki.hoyolab.com/pc/hsr/entry/5345",
+      "63276": "https://wiki.hoyolab.com/pc/hsr/entry/6580",
+      "61222": "https://wiki.hoyolab.com/pc/hsr/entry/3161",
+      "61304": "https://wiki.hoyolab.com/pc/hsr/entry/4769",
+      "63146": "https://wiki.hoyolab.com/pc/hsr/entry/2372",
+      "61334": "https://wiki.hoyolab.com/pc/hsr/entry/10399",
+      "63165": "https://wiki.hoyolab.com/pc/hsr/entry/2651"
+    },
+    "property_info": {
+      "52": {
+        "property_type": 52,
+        "name": "CRIT Rate",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afbf7ddf0b4ce3d7b3eaa5768965e3e6.png",
+        "property_name_relic": "CRIT Rate",
+        "property_name_filter": "CRIT Rate"
+      },
+      "60": {
+        "property_type": 60,
+        "name": "Max Energy",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/addc7cf4e63c801c2b0b6b54a771a044.png",
+        "property_name_relic": "Max Energy",
+        "property_name_filter": "Max Energy"
+      },
+      "2": {
+        "property_type": 2,
+        "name": "ATK",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "ATK",
+        "property_name_filter": "ATK"
+      },
+      "39": {
+        "property_type": 39,
+        "name": "Ice RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c68892c96352aa3b1476087d03a38515.png",
+        "property_name_relic": "Ice RES Boost",
+        "property_name_filter": "Ice RES Boost"
+      },
+      "29": {
+        "property_type": 29,
+        "name": "ATK",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "ATK",
+        "property_name_filter": "ATK"
+      },
+      "4": {
+        "property_type": 4,
+        "name": "SPD",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "SPD",
+        "property_name_filter": "SPD"
+      },
+      "55": {
+        "property_type": 55,
+        "name": "Outgoing Healing Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "Outgoing Healing Boost",
+        "property_name_filter": "Outgoing Healing Boost"
+      },
+      "41": {
+        "property_type": 41,
+        "name": "Wind RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89483128c316d22980a2497f9c3ab7ce.png",
+        "property_name_relic": "Wind RES Boost",
+        "property_name_filter": "Wind RES Boost"
+      },
+      "23": {
+        "property_type": 23,
+        "name": "Quantum RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/952b200030acc5927392f1ff07706253.png",
+        "property_name_relic": "Quantum RES Boost",
+        "property_name_filter": "Quantum RES Boost"
+      },
+      "32": {
+        "property_type": 32,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP Percentage"
+      },
+      "71": {
+        "property_type": 71,
+        "name": "Elation",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b3ad10e2da687ac5a0e878ec502ce29d.png",
+        "property_name_relic": "Elation",
+        "property_name_filter": "Elation"
+      },
+      "21": {
+        "property_type": 21,
+        "name": "Wind RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89483128c316d22980a2497f9c3ab7ce.png",
+        "property_name_relic": "Wind RES Boost",
+        "property_name_filter": "Wind RES Boost"
+      },
+      "22": {
+        "property_type": 22,
+        "name": "Quantum DMG Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c627b8c72978778956e2a96493a6a7e.png",
+        "property_name_relic": "Quantum DMG Boost",
+        "property_name_filter": "Quantum DMG Boost"
+      },
+      "3": {
+        "property_type": 3,
+        "name": "DEF",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "DEF",
+        "property_name_filter": "DEF"
+      },
+      "13": {
+        "property_type": 13,
+        "name": "Physical RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce2cc597b81b324e478b095b4fc7b030.png",
+        "property_name_relic": "Physical RES Boost",
+        "property_name_filter": "Physical RES Boost"
+      },
+      "24": {
+        "property_type": 24,
+        "name": "Imaginary DMG Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ec04f1a25d474d2c475067330bdd4377.png",
+        "property_name_relic": "Imaginary DMG Boost",
+        "property_name_filter": "Imaginary DMG Boost"
+      },
+      "38": {
+        "property_type": 38,
+        "name": "Fire RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/72716b6437676a82fdc271e2ce8c1e4d.png",
+        "property_name_relic": "Fire RES Boost",
+        "property_name_filter": "Fire RES Boost"
+      },
+      "59": {
+        "property_type": 59,
+        "name": "Break Effect",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0b00d76a8c76abb2aafadb58e756122.png",
+        "property_name_relic": "Break Effect",
+        "property_name_filter": "Break Effect"
+      },
+      "28": {
+        "property_type": 28,
+        "name": "Base ATK",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "Base ATK increases by #1[i]",
+        "property_name_filter": "Base ATK increases by #1[i]"
+      },
+      "36": {
+        "property_type": 36,
+        "name": "Incoming Healing increases by #1[f1]%",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "Outgoing Healing Boost",
+        "property_name_filter": "Outgoing Healing Boost"
+      },
+      "31": {
+        "property_type": 31,
+        "name": "DEF",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "DEF",
+        "property_name_filter": "DEF"
+      },
+      "7": {
+        "property_type": 7,
+        "name": "Outgoing Healing Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/90aeb58116c22d3cbdfb9a77ed2758eb.png",
+        "property_name_relic": "Outgoing Healing Boost",
+        "property_name_filter": "Outgoing Healing Boost"
+      },
+      "17": {
+        "property_type": 17,
+        "name": "Ice RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c68892c96352aa3b1476087d03a38515.png",
+        "property_name_relic": "Ice RES Boost",
+        "property_name_filter": "Ice RES Boost"
+      },
+      "16": {
+        "property_type": 16,
+        "name": "Ice DMG Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9d6f727d7bc63a34850961a457ed58c.png",
+        "property_name_relic": "Ice DMG Boost",
+        "property_name_filter": "Ice DMG Boost"
+      },
+      "43": {
+        "property_type": 43,
+        "name": "Imaginary RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/955d392a57fc99bfc76d434a54459c01.png",
+        "property_name_relic": "Imaginary RES Boost",
+        "property_name_filter": "Imaginary RES Boost"
+      },
+      "25": {
+        "property_type": 25,
+        "name": "Imaginary RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/955d392a57fc99bfc76d434a54459c01.png",
+        "property_name_relic": "Imaginary RES Boost",
+        "property_name_filter": "Imaginary RES Boost"
+      },
+      "42": {
+        "property_type": 42,
+        "name": "Quantum RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/952b200030acc5927392f1ff07706253.png",
+        "property_name_relic": "Quantum RES Boost",
+        "property_name_filter": "Quantum RES Boost"
+      },
+      "20": {
+        "property_type": 20,
+        "name": "Wind DMG Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/73d6d43b5f0c07247fc0dce3a66c6392.png",
+        "property_name_relic": "Wind DMG Boost",
+        "property_name_filter": "Wind DMG Boost"
+      },
+      "54": {
+        "property_type": 54,
+        "name": "Energy Regeneration Rate",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce0e1c1ac6056e6c017f5ebe55e9fb96.png",
+        "property_name_relic": "Energy Regeneration Rate",
+        "property_name_filter": "Energy Regeneration Rate"
+      },
+      "9": {
+        "property_type": 9,
+        "name": "Energy Regeneration Rate",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce0e1c1ac6056e6c017f5ebe55e9fb96.png",
+        "property_name_relic": "Energy Regeneration Rate",
+        "property_name_filter": "Energy Regeneration Rate"
+      },
+      "35": {
+        "property_type": 35,
+        "name": "SPD",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "SPD",
+        "property_name_filter": "SPD"
+      },
+      "18": {
+        "property_type": 18,
+        "name": "Lightning DMG Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6f4e2e9499c7b4cd4b0445c5db6ed54a.png",
+        "property_name_relic": "Lightning DMG Boost",
+        "property_name_filter": "Lightning DMG Boost"
+      },
+      "40": {
+        "property_type": 40,
+        "name": "Lightning RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf89a76793529830aef228973a4f170f.png",
+        "property_name_relic": "Lightning RES Boost",
+        "property_name_filter": "Lightning RES Boost"
+      },
+      "26": {
+        "property_type": 26,
+        "name": "Base HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "Base HP increases by #1[i]",
+        "property_name_filter": "Base HP increases by #1[i]"
+      },
+      "14": {
+        "property_type": 14,
+        "name": "Fire DMG Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9947c4d6db753ef82ff03c5bd704d06c.png",
+        "property_name_relic": "Fire DMG Boost",
+        "property_name_filter": "Fire DMG Boost"
+      },
+      "51": {
+        "property_type": 51,
+        "name": "SPD",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/066f82c30e24e68110efa7d6c2b1fae3.png",
+        "property_name_relic": "SPD",
+        "property_name_filter": "SPD"
+      },
+      "56": {
+        "property_type": 56,
+        "name": "Effect Hit Rate",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bf3458ad6e9fa982363f37f658177eff.png",
+        "property_name_relic": "Effect Hit Rate",
+        "property_name_filter": "Effect Hit Rate"
+      },
+      "58": {
+        "property_type": 58,
+        "name": "Break Effect",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d0b00d76a8c76abb2aafadb58e756122.png",
+        "property_name_relic": "Break Effect",
+        "property_name_filter": "Break Effect"
+      },
+      "30": {
+        "property_type": 30,
+        "name": "Base DEF",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "Base DEF increases by #1[i]",
+        "property_name_filter": "Base DEF increases by #1[i]"
+      },
+      "27": {
+        "property_type": 27,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP"
+      },
+      "34": {
+        "property_type": 34,
+        "name": "DEF",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/53eb1bc06e9d12621c62e00907e2e141.png",
+        "property_name_relic": "DEF",
+        "property_name_filter": "DEF Percentage"
+      },
+      "19": {
+        "property_type": 19,
+        "name": "Lightning RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cf89a76793529830aef228973a4f170f.png",
+        "property_name_relic": "Lightning RES Boost",
+        "property_name_filter": "Lightning RES Boost"
+      },
+      "11": {
+        "property_type": 11,
+        "name": "Effect RES",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c6b41bb1adbb71a7414e53f338229210.png",
+        "property_name_relic": "Effect RES",
+        "property_name_filter": "Effect RES"
+      },
+      "10": {
+        "property_type": 10,
+        "name": "Effect Hit Rate",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bf3458ad6e9fa982363f37f658177eff.png",
+        "property_name_relic": "Effect Hit Rate",
+        "property_name_filter": "Effect Hit Rate"
+      },
+      "57": {
+        "property_type": 57,
+        "name": "Effect RES",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c6b41bb1adbb71a7414e53f338229210.png",
+        "property_name_relic": "Effect RES",
+        "property_name_filter": "Effect RES"
+      },
+      "61": {
+        "property_type": 61,
+        "name": "",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3304e6332f3f84b930bd98412dc3ab0f.png",
+        "property_name_relic": "",
+        "property_name_filter": ""
+      },
+      "12": {
+        "property_type": 12,
+        "name": "Physical DMG Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f3808925a65777aa1b11222c3465acef.png",
+        "property_name_relic": "Physical DMG Boost",
+        "property_name_filter": "Physical DMG Boost"
+      },
+      "53": {
+        "property_type": 53,
+        "name": "CRIT DMG",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9d49914beb5673edcf3b1056e8da9984.png",
+        "property_name_relic": "CRIT DMG",
+        "property_name_filter": "CRIT DMG"
+      },
+      "6": {
+        "property_type": 6,
+        "name": "CRIT DMG",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9d49914beb5673edcf3b1056e8da9984.png",
+        "property_name_relic": "CRIT DMG",
+        "property_name_filter": "CRIT DMG"
+      },
+      "8": {
+        "property_type": 8,
+        "name": "",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/00f5289d696473f77d18f0087f52a17b.png",
+        "property_name_relic": "",
+        "property_name_filter": ""
+      },
+      "5": {
+        "property_type": 5,
+        "name": "CRIT Rate",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afbf7ddf0b4ce3d7b3eaa5768965e3e6.png",
+        "property_name_relic": "CRIT Rate",
+        "property_name_filter": "CRIT Rate"
+      },
+      "1": {
+        "property_type": 1,
+        "name": "HP",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7a2963a0c8f73fd1d04862a9c2f45799.png",
+        "property_name_relic": "HP",
+        "property_name_filter": "HP"
+      },
+      "15": {
+        "property_type": 15,
+        "name": "Fire RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/72716b6437676a82fdc271e2ce8c1e4d.png",
+        "property_name_relic": "Fire RES Boost",
+        "property_name_filter": "Fire RES Boost"
+      },
+      "72": {
+        "property_type": 72,
+        "name": "Elation",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b3ad10e2da687ac5a0e878ec502ce29d.png",
+        "property_name_relic": "Elation",
+        "property_name_filter": "Elation"
+      },
+      "33": {
+        "property_type": 33,
+        "name": "ATK",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/10676a7ddc4e893c3a5fe7850428fc6b.png",
+        "property_name_relic": "ATK",
+        "property_name_filter": "ATK Percentage"
+      },
+      "37": {
+        "property_type": 37,
+        "name": "Physical RES Boost",
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce2cc597b81b324e478b095b4fc7b030.png",
+        "property_name_relic": "Physical RES Boost",
+        "property_name_filter": "Physical RES Boost"
+      }
+    },
+    "recommend_property": {
+      "1222": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1408": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1502": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1205": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1009": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1314": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1006": {
+        "recommend_relic_properties": [
+          51,
+          56,
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1207": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1104": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          56,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1501": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1303": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8002": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1307": {
+        "recommend_relic_properties": [
+          33,
+          56,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1407": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1312": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8008": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1214": {
+        "recommend_relic_properties": [
+          59,
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1506": {
+        "recommend_relic_properties": [
+          51,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1003": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1220": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1503": {
+        "recommend_relic_properties": [
+          34,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1223": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1225": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1403": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1005": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1013": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1317": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1206": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51,
+          59
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1221": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1415": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1112": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1510": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1301": {
+        "recommend_relic_properties": [
+          51,
+          59,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1302": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1202": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1402": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1211": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1002": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1210": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1413": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          32
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1414": {
+        "recommend_relic_properties": [
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1212": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1509": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8003": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1410": {
+        "recommend_relic_properties": [
+          56,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1213": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1015": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1102": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1014": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1504": {
+        "recommend_relic_properties": [
+          51,
+          53,
+          52,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1001": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          56,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8010": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8006": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8005": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1304": {
+        "recommend_relic_properties": [
+          34,
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1107": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1306": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1108": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8001": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1208": {
+        "recommend_relic_properties": [
+          32,
+          34,
+          57,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1008": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1217": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1201": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1103": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1111": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          59,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1209": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1203": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1404": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8007": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1305": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1315": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33,
+          52,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1215": {
+        "recommend_relic_properties": [
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1412": {
+        "recommend_relic_properties": [
+          33,
+          51,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1204": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8009": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1224": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1313": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1513": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1511": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1218": {
+        "recommend_relic_properties": [
+          56,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1406": {
+        "recommend_relic_properties": [
+          51,
+          33,
+          53,
+          52
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1004": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51,
+          56
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1405": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1106": {
+        "recommend_relic_properties": [
+          51,
+          56,
+          52,
+          53,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "8004": {
+        "recommend_relic_properties": [
+          34,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1505": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1507": {
+        "recommend_relic_properties": [
+          32,
+          52,
+          53,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1508": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1321": {
+        "recommend_relic_properties": [
+          59,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1101": {
+        "recommend_relic_properties": [
+          53,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1109": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1110": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1308": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1409": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57,
+          53
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1310": {
+        "recommend_relic_properties": [
+          59,
+          51,
+          33
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1309": {
+        "recommend_relic_properties": [
+          33,
+          29,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1105": {
+        "recommend_relic_properties": [
+          32,
+          51,
+          57
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1512": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          32,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      },
+      "1401": {
+        "recommend_relic_properties": [
+          52,
+          53,
+          33,
+          51
+        ],
+        "custom_relic_properties": [],
+        "is_custom_property_valid": false
+      }
+    },
+    "relic_properties": [
+      {
+        "property_type": 27,
+        "modify_property_type": 1
+      },
+      {
+        "property_type": 32,
+        "modify_property_type": 1
+      },
+      {
+        "property_type": 29,
+        "modify_property_type": 2
+      },
+      {
+        "property_type": 33,
+        "modify_property_type": 2
+      },
+      {
+        "property_type": 31,
+        "modify_property_type": 3
+      },
+      {
+        "property_type": 34,
+        "modify_property_type": 3
+      },
+      {
+        "property_type": 51,
+        "modify_property_type": 4
+      },
+      {
+        "property_type": 52,
+        "modify_property_type": 5
+      },
+      {
+        "property_type": 53,
+        "modify_property_type": 6
+      },
+      {
+        "property_type": 59,
+        "modify_property_type": 58
+      },
+      {
+        "property_type": 56,
+        "modify_property_type": 10
+      },
+      {
+        "property_type": 57,
+        "modify_property_type": 11
+      }
+    ]
+  }
+}
