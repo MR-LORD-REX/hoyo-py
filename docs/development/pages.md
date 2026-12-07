@@ -1,23 +1,33 @@
 # Documentation and GitHub Pages
 
-Install `.[docs]`, then run `python -m mkdocs serve` for a local preview or
-`python -m mkdocs build --strict` to produce `site/`. API signatures and model
-attributes are generated from the same source used by the SDK.
+Install the contributor dependencies, then run `python -m mkdocs serve` to
+preview the site or `python -m mkdocs build --strict` to produce `site/`.
+API signatures and model attributes are generated from the SDK source.
 
-The documentation is grouped into guides, public API methods, return-model
-families and maintainer references. Update the appropriate folder whenever a
-method, alias, return type or availability guarantee changes.
+## Documentation layout
 
-To publish in your GitHub repository:
+- `guides/`: common setup, credentials, languages and error/lifecycle behavior.
+- `reference/`: shared configuration and response types.
+- `games/<game>/`: each game's overview, regions, assets, public methods and
+  return models. Game API pages live in `api/`, with return types in `models/`.
+- `development/`: contributor workflows and upstream maintenance.
 
-1. Push the source and workflows to your chosen repository.
-2. In **Settings ? Pages ? Build and deployment**, choose **GitHub Actions**.
-3. Keep the default branch `main`, or edit `.github/workflows/pages.yml` to match.
-4. Push to that branch or run the Documentation workflow manually.
+A new game receives one navigation group and its own directory; shared guides
+and existing game URLs stay stable. Follow [Adding a game](architecture.md#adding-a-game)
+when expanding the site. Keep links relative between source pages so the site
+works both in a preview and beneath the project's Pages URL.
 
-The build job installs the SDK/docs dependencies, runs a strict build and uploads
-the native Pages artifact. Only the deployment job has Pages write permissions.
-The `github-pages` environment records the actual deployment URL. No repository
-URL or published site is assumed in this checkout; add `site_url` to
-`mkdocs.yml` when you know your final domain. Relative navigation works for a
-project Pages site without baking in a guessed organization name.
+## Publish
+
+The repository is [MR-LORD-REX/hoyo-py](https://github.com/MR-LORD-REX/hoyo-py).
+The configured Pages address is `https://mr-lord-rex.github.io/hoyo-py/`;
+publication is performed by the Documentation workflow.
+
+1. Push the source and workflows to the repository's `main` branch.
+2. Under **Settings > Pages > Build and deployment**, choose **GitHub Actions**.
+3. Push another documentation update or run the Documentation workflow manually.
+
+The build job performs a strict MkDocs build and uploads the Pages artifact.
+Only the deployment job has Pages write permissions. The `github-pages`
+environment records the actual deployment URL. `site_url`, repository links and
+edit links are already configured in `mkdocs.yml`.

@@ -1,10 +1,14 @@
 # Quickstart
 
-From a checkout:
+Install the distribution from PyPI after its first release:
 
 ```sh
-python -m pip install -e ".[dev,docs]"
+pip install hoyo-py
 ```
+
+Until publication, use the [contributor setup](../development/fixtures.md).
+The examples below use [HSR](../games/hsr/index.md), the first supported game;
+each game's documentation owns its client names, models and region rules.
 
 Set `HOYO_LTOKEN_V2`, `HOYO_LTUID_V2` and `HOYO_GAME_UID` in your environment or
 local `.env`. The UID is a game UID; `ltuid_v2` is a HoYoLAB account ID. They are

@@ -1,4 +1,4 @@
-# Calendar and schedules
+# HSR calendar and schedules
 
 One calendar endpoint returns separate banner, event and challenge arrays.
 `fetch_endgames` reads only challenge entries. It does not include events and

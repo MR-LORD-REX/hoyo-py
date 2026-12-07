@@ -1,4 +1,4 @@
-# Profile and partial data
+# HSR profile and partial data
 
 `fetch_profile` fetches a public overview and concurrently fetches five endgame
 record summaries. Detailed floors/lineups are excluded from ordinary mode

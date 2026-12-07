@@ -1,4 +1,4 @@
-# Character builds
+# HSR character builds
 
 Import shared build types from `hoyo.games.hsr.models.character`. The models and
 Enka calculations were copied from enka-py 2.8.0 and adapted locally under GPL;
@@ -31,7 +31,7 @@ Prefer `RelicType.PLANAR_SPHERE` and `LINK_ROPE`; historical upstream aliases
 Native traces preserve activation/stages and eidolon boosts. Memosprite details,
 special/series skills and enhancement IDs remain typed/preserved separately;
 they are not silently folded into conventional trace/stat calculations.
-See [image variants](../guides/assets.md) before selecting artwork.
+See [image variants](../assets.md) before selecting artwork.
 
 ::: hoyo.games.hsr.models.showcase
     options:

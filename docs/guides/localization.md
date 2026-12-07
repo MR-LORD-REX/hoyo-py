@@ -5,22 +5,20 @@ supported keys are `en`, `ru`, `vi`, `th`, `pt`, `ko`, `ja`, `id`, `fr`, `es`,
 `de`, `zh-tw`, and `zh-cn`. Examples: `en-us` resolves to `en`, and `ja-jp`
 resolves to `ja`. Unsupported codes raise `ConfigurationError`.
 
-HoYoLAB calls carry `x-rpc-language`. Names, descriptions, property labels,
-calendar labels and owner character equipment are parsed directly from that
-localized response. Native names do not require Enka's text map.
+HoYoLAB calls carry `x-rpc-language`. Names and descriptions are parsed directly
+from localized responses. A game parser does not need Enka's text map to use
+native names. Check the [game reference](../games/index.md) for provider and
+metadata coverage as additional games are introduced.
 
-Enka builds use the selected language from the cached 13-language text map.
-The asset updater verifies all supported languages are present. Required
-missing metadata fails explicitly by default; see [Assets](assets.md).
+HSR Enka builds use the selected language from the cached 13-language text map.
+The HSR asset updater verifies all supported languages are present. Required
+missing metadata fails explicitly by default; see [HSR assets](../games/hsr/assets.md).
 
-The fixture capture also writes `tests/fixtures/hsr/locales/*.json` containing
-HoYoLAB names and property labels observed in the authenticated owner's roster.
-Its declared coverage is `observed_owner_roster`: HoYoLAB's character endpoint
-does not establish a complete downloadable multilingual game catalog. These
-maps are research fixtures, not a promised full-catalog runtime API. No absent
-name is silently translated or fabricated.
+HoYoLAB names cover the entries returned for the authenticated account; they
+do not establish a complete downloadable multilingual game catalog. Missing
+names are not silently translated or fabricated.
 
-Numeric native display values retain `raw_value`; percentage values normalize
+HSR numeric display values retain `raw_value`; percentage values normalize
 to ratios (`6.4%` becomes `0.064`). Both decimal commas and decimal points are
 handled. Unix timestamps become timezone-aware UTC instants. Calendar
 available/upcoming projections use the provider's `server_time`, not the local

@@ -1,4 +1,4 @@
-# Authentication and regions
+# Authentication
 
 ## General credentials
 
@@ -12,12 +12,11 @@ Preferred keys are `HOYO_LTOKEN_V2`, `HOYO_LTUID_V2`, `HOYO_GAME_UID`. Legacy
 still needs a game UID, either from configuration or the constructor.
 
 ```python
-from hoyo import Credentials, Hoyo
+from hoyo import Credentials
 
 general = Credentials(
     ltoken_v2="replace-token", ltuid_v2="replace-account-id", game_uid="800000001"
 )
-client = Hoyo.HSR(general, env_file=None)
 ```
 
 `Credentials` masks secrets in representations and ordinary JSON dumps.
@@ -25,35 +24,26 @@ client = Hoyo.HSR(general, env_file=None)
 
 ## Owner methods
 
-`fetch_notes`, `fetch_showcase`, `fetch_achievements`, and `fetch_exploration`
-require a `private_cookies=` argument on every call. A supplied `game_uid` in
-that credential object must match the requested UID. If omitted, the upstream
-service determines whether the pair owns the target. The library cannot infer
-game ownership from `ltuid_v2`.
+Owner methods require a `private_cookies=` argument on every call. A supplied
+`game_uid` in that credential object must match the requested UID. If omitted,
+the upstream service determines whether the pair owns the target. The library
+cannot infer game ownership from `ltuid_v2`. Each game's client reference lists
+which methods require owner access.
 
-## Calendar overrides and public records
+## General and public methods
 
-`fetch_calendar`, `fetch_events`, `fetch_banners`, and `fetch_endgames` use
-general credentials/default UID. To personalize them for another account,
-provide `private_cookies` plus `uid`, or include `game_uid` in those cookies.
-A UID-only override is rejected.
+General methods use the client's general credentials/default UID. When a method
+supports a personalized override, provide `private_cookies` plus `uid`, or
+include `game_uid` in those cookies. A UID-only override is rejected.
 
-Public endgame/profile methods always require `uid`. Their optional
+Public record methods always require `uid`. Their optional
 `private_cookies` argument changes authentication, without assuming those
 cookies own a public target. There is no fallback when an explicit override
 is invalid.
 
-## Regions
+## Game-specific rules
 
-The accepted renderer-compatible names are `prod_official_asia`,
-`prod_official_usa`, `prod_official_eur`, `prod_official_eu`,
-`prod_official_cn`, and `prod_official_sea`. `Server` exposes each value.
-Inference follows `hsr_cards`: prefixes `1`/`8` map to Asia, `6` to USA, `7`
-to Europe. Prefix `5` raises `UnsupportedRegionError` (HK/TW unsupported).
-Other UID formats need an explicit supported server.
-
-These names preserve the renderer contract; they do not route to a separate
-mainland service or imply every regional alias was live-tested. The current
-provider base is the international HoYoLAB service. An explicit region can be
-supplied per call; another target never accidentally inherits the general
-account's inferred region.
+Game UIDs, supported regions, owner methods and record availability belong to
+the [game reference](../games/index.md). For the current implementation, see
+[HSR methods](../games/hsr/api/hoyolab.md) and [HSR regions](../games/hsr/regions.md).
+Enka clients are independent and never resolve HoYoLAB credentials.

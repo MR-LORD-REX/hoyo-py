@@ -1,37 +1,54 @@
-# Fixtures and tests
+# Development and tests
 
-Run `python -m pytest`. Tests block external `aiohttp` requests and use either
-sanitized fixture JSON or loopback HTTP servers. No real cookies are required.
-`test.py` in the original workspace is a legacy network script, intentionally
-excluded by the `tests/` discovery configuration.
+Clone the repository and install contributor dependencies:
 
-Recorded HSR fixtures cover owner/public responses, current/previous clear
-periods, all 13 owner-response languages, observed localized name maps and raw
-Enka builds. `manifest.json` records capture provenance. Account IDs, UIDs,
-nicknames, signatures and cosmetic owner information are sanitized before
-writing. Fixture UIDs are synthetic and must not be used for live expectations.
+```sh
+git clone https://github.com/MR-LORD-REX/hoyo-py.git
+cd hoyo-py
+python -m pip install -e ".[dev,docs]"
+```
 
-`assets.json` is a reduced offline metadata subset for the recorded Enka roster.
-`expected_enka_stats.json` records the independently run enka-py 2.8.0 baseline;
-tests compare the locally copied calculator against it for every fixture build.
-Its fixture provenance identifies the pinned baseline, not a runtime dependency.
+## Validation
 
-To deliberately recapture, run `python scripts/capture_fixtures.py --owner-uid
-YOUR_OWNER_UID --public-uid YOUR_PUBLIC_TARGET` after reviewing the local
-`cookies.json` input. Pass `--cookies` to use another path. It performs
-read-only owner/public calls, sanitizes before writes and emits only status/count
-summaries. Review the resulting files before committing them. Never add `.env`,
-`cookies.json`, `uids.txt`, raw inventories or legacy personal output to Git.
-`scripts/build_asset_fixture.py` trims an existing local Enka metadata directory.
+```sh
+python -m pytest
+python -m ruff check .
+python -m ruff format --check .
+python -m mypy
+python -m mkdocs build --strict
+python -m build
+```
 
-Coverage includes credential precedence/isolation, owner access enforcement,
-regions, locale units, JSON round trips, parser precision, partial profile states,
-typed retcodes/errors, retries/timeouts, cancellation/deduplication, cache copies,
-stateless sessions and atomic asset updates. CI also checks strict typing,
-format/lint, the documentation build and package builds on Python 3.11?3.13.
+Tests live under `tests/` and block external `aiohttp` requests. They use
+sanitized recorded JSON or loopback HTTP servers; no real cookies are required.
+CI checks Python 3.11 through 3.13, strict typing, formatting/lint, the
+reference-site build and package builds.
 
-`scripts/smoke_live.py --owner-uid YOUR_OWNER_UID --public-uid YOUR_PUBLIC_TARGET`
-deliberately exercises the real read-only clients using local `cookies.json`.
-It prints only counts/statuses, parses all owner builds, refreshes all asset
-tables and checks an independent Enka showcase. This is separate from offline
-CI and should not be run without valid local credentials.
+## Game fixtures
+
+Each game owns a `tests/fixtures/<game>/` directory. The HSR fixtures cover
+owner/public responses, current/previous clear periods, all thirteen response
+languages, observed localized name maps and raw Enka builds. The fixture
+manifest records capture provenance. Identifiers, player labels and cosmetic
+owner information are sanitized before writing. Fixture UIDs are synthetic.
+
+The HSR asset fixture is a reduced offline metadata subset for the recorded
+roster. Its expected-stat fixture records the independently run enka-py 2.8.0
+baseline, allowing comparisons against the locally adapted calculator without
+a runtime dependency on that package.
+
+To deliberately capture HSR fixtures, supply a cookie export explicitly:
+
+```sh
+python scripts/capture_fixtures.py --cookies /path/to/export.json --owner-uid OWNER_UID --public-uid PUBLIC_UID
+```
+
+The capture performs read-only calls and sanitizes before writing. Review its
+output before committing it. Keep credential exports, environment secrets and
+unsanitized responses outside source control. `scripts/build_asset_fixture.py`
+trims metadata for deterministic offline tests.
+
+`scripts/smoke_live.py` accepts the same explicit cookie-export and UID arguments
+for a deliberate live validation run. It prints counts/statuses and exercises
+the real clients separately from offline CI. Never provide private credentials
+to public CI jobs.

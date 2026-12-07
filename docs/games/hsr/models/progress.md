@@ -1,4 +1,4 @@
-# Notes and progress
+# HSR notes and progress
 
 `fetch_notes` returns `Notes`: stamina/training/weekly counters, assignments and
 provider timestamps. Durations are Python `timedelta`, not formatted strings;

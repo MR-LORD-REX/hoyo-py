@@ -1,17 +1,29 @@
-# hoyo-async
+# hoyo-py
 
-Typed async data access for Honkai: Star Rail. `Hoyo.HSR` uses HoYoLAB cookies;
-`Hoyo.EnkaHSR` fetches public showcases independently. Both return the same
-character-build types. This initial alpha targets Python 3.11+ under GPL-3.0-only.
+An async, typed Python library for HoYoLAB data and Enka public showcases.
+The shared core handles credentials, HTTP, caching, errors and languages;
+each supported game has its own clients, enums and return models.
+Requires Python 3.11+ and is licensed under GPL-3.0-only.
 
-Start with [Quickstart](guides/quickstart.md), then choose a client under
-**Public methods** and inspect its model family under **Return models**.
+Start with [Quickstart](guides/quickstart.md), then choose a
+[supported game](games/index.md) for its public methods and return models.
+The [shared reference](reference/core.md) covers configuration used across clients.
 
-The supported scope is international HoYoLAB battle records, owner notes and
-progress, owner builds, calendar schedules, and Enka featured builds. There is
-no rendering, login automation or automatic cookie refresh. Endgame schedules
-and endgame clear records have separate APIs.
+## Supported games
 
-The implementation was checked against sanitized observations captured on
-December 7, 2026. Endpoint access, asset coverage and upstream schemas can change.
-See [Fixtures and tests](development/fixtures.md) for the reproducible baseline.
+[Honkai: Star Rail](games/hsr/index.md) is currently implemented: HoYoLAB records,
+owner notes/progress/builds, calendar schedules and Enka featured builds.
+Additional games can reuse the shared core without mixing their models or docs.
+
+This is a data library: it does not render cards, automate logins or renew cookies.
+Owner methods require explicit per-call owner credentials. Enka clients do not
+read HoYoLAB credentials.
+
+## Installation
+
+```sh
+pip install hoyo-py
+```
+
+PyPI publication is planned. To contribute before the first release, see the
+[development guide](development/fixtures.md).

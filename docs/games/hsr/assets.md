@@ -1,4 +1,4 @@
-# Assets and image variants
+# HSR assets and image variants
 
 ## Metadata lifecycle
 

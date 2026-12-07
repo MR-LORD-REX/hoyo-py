@@ -1,4 +1,4 @@
-# Endgame records
+# HSR endgame records
 
 MoC, PF and Shadow return `EndgameRecord` for `Schedule.CURRENT` or `PREVIOUS`.
 `best_floor`/`stars` describe that period, not a lifetime maximum. `need_all`

@@ -1,4 +1,4 @@
-# Shared metadata
+# Shared response metadata
 
 Response wrappers contain `ResponseMeta` with provider, requested language,
 schema version, normalization timestamp and partial-data issues. `fetched_at`

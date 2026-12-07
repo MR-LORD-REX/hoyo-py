@@ -1,0 +1,31 @@
+# Honkai: Star Rail
+
+HSR provides two independent asynchronous clients:
+
+- [HoYoLAB](api/hoyolab.md): `Hoyo.HSR` fetches authenticated game records,
+  calendar schedules, and owner data with explicitly supplied private cookies.
+- [Enka](api/enka.md): `Hoyo.EnkaHSR` fetches public featured builds without
+  HoYoLAB credentials.
+
+Both providers use the same [character-build types](models/characters.md).
+Native HoYoLAB owner builds do not depend on Enka metadata being available.
+
+## Setup
+
+Read the shared [authentication guide](../../guides/authentication.md), then
+check [HSR region rules](regions.md) and [assets/image variants](assets.md).
+HSR supports all thirteen languages listed in the
+[language guide](../../guides/localization.md).
+
+## Public methods and return models
+
+- Owner methods return [notes/progress](models/progress.md) and
+  [detailed character builds](models/characters.md).
+- Calendar methods return separate [events, banners and endgame schedules](models/calendar.md).
+- Public clear methods return [MoC, PF, Shadow, Anomaly and Currency Wars records](models/endgame.md).
+- Profile aggregation returns a [concise profile with explicit section states](models/profile.md).
+- [Game enums](api/enums.md) describe regions, periods, modes and character properties.
+
+Endgame schedules mean available/upcoming challenge windows, excluding events.
+Clear records describe the selected period rather than a claimed lifetime best.
+HK/TW is currently unsupported; the provider uses international HoYoLAB routing.
