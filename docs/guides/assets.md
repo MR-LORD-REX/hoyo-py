@@ -1,0 +1,77 @@
+# Assets and image variants
+
+## Metadata lifecycle
+
+`AssetStore` loads lazily. Enka's first showcase fetch loads a cached snapshot
+or downloads eleven metadata JSON tables. Updates resolve source repositories
+to commit SHAs, download those revisions, check structure/coverage and write
+checksums. One snapshot file is committed with an atomic replace. A failed
+update leaves the previous snapshot intact.
+
+```python
+from hoyo import AssetStore, Hoyo
+
+
+async def refresh() -> None:
+    async with Hoyo.EnkaHSR(asset_store=AssetStore(".cache/hsr")) as client:
+        update = await client.update_assets(force=True)
+        print(update.version, update.files)
+```
+
+The platform cache is used by default. `force=True` communicates explicit
+refresh intent; every update revalidates sources. A corrupt snapshot raises
+`AssetError`; an explicit update repairs it. A new character absent from a
+snapshot raises `MissingAssetError` with the table/key/version and update
+guidance. There is no silent provider fallback.
+
+For deterministic offline work, inject `AssetStore.from_tables(...)` or
+explicitly load an existing eleven-file directory with
+`AssetStore.from_directory(...)`. The updater's source declarations are in
+`hoyo.games.hsr.assets.store.SOURCES`. Snapshots retain source revisions.
+
+Owner HoYoLAB builds use native names, stats and URLs and do not wait for Enka
+metadata or availability. A reviewed built-in property/path mapping supplies
+semantic enums. Unknown properties raise in strict mode; `BEST_EFFORT` preserves
+them as `hoyolab:<id>` and reports an issue. Unknown paths/elements still require
+a mapping update.
+
+## Partial data
+
+`AssetPolicy.STRICT` is the default. `BEST_EFFORT` permits missing Enka enrichment
+and marks `character.issues`, `character.missing_fields` and `result.meta.issues`.
+It does not invent equipment stats, exact relic rolls or missing localized
+metadata. Partial characters may be unusable for calculations until refreshed.
+
+## Image sources
+
+`IconSources` contains `hoyolab`, `enka`, `prefer` and `preferred_url`. A source
+URL is metadata, not proof that the image server is currently reachable.
+The SDK does not download images or probe alternate hosts during a fetch.
+
+Relic item icons, stat symbols, trace symbols and eidolon symbols can pair by
+stable IDs. A shared `AssetStore` remembers observed native URLs **in memory**
+and supplies Enka paths from loaded metadata:
+
+```python
+from hoyo import AssetStore, Credentials, Hoyo
+
+
+async def compare(general: Credentials, owner: Credentials) -> None:
+    assets = AssetStore.from_directory("path/to/existing/hsr/assets")
+    async with Hoyo.HSR(general, asset_store=assets) as hoyolab:
+        owned = await hoyolab.fetch_showcase("800000001", private_cookies=owner)
+        print(owned.characters[0].relics[0].icon_sources.preferred_url)
+    async with Hoyo.EnkaHSR(asset_store=assets) as enka:
+        public = await enka.fetch_showcase("800000002")
+        print(public.characters[0].relics[0].icon_sources)
+```
+
+Without a native observation, Enka results leave `hoyolab=None`; hashed CDN URLs
+are never guessed. Without loaded metadata, native results retain native URLs.
+
+Character round icons, gacha artwork, native avatar thumbnails and native
+portraits are different variants and stay under distinct `character.icons`
+keys. Similarly, a native light-cone item icon is not Enka's full-size light-cone
+figure: `light_cone.icon_sources` describes the native item variant, while
+`light_cone.icon.image` is the Enka figure helper. Legacy `.card`/`.item`
+helpers point to Project Yatta and are not mislabeled as Enka alternatives.
