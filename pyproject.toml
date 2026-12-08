@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hoyo-py"
-version = "0.1.0a1"
+dynamic = ["version"]
 description = "Typed asynchronous HoYoLAB and Enka data clients"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -24,6 +24,9 @@ docs = ["mkdocs>=1.6,<2", "mkdocs-material>=9.6,<10", "mkdocstrings[python]>=0.2
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "hoyo.version.__version__"}
 
 [tool.setuptools.package-data]
 hoyo = ["py.typed"]

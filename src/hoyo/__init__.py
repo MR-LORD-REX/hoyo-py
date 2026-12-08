@@ -11,9 +11,10 @@ from .games.hsr.assets import AssetStore
 from .games.hsr.client import HSRClient
 from .games.hsr.enka_client import EnkaHSRClient
 from .games.hsr.enums import Element, Mode, Path, RelicType, Schedule, Server, StatType, TraceType
+from .version import __version__
 
-__version__ = "0.1.0a1"
 __all__ = [
+    "__version__",
     "Hoyo",
     "Credentials",
     "Cache",

@@ -25,6 +25,7 @@ from .errors import (
     ResponseValidationError,
     TransportError,
 )
+from ..version import __version__
 
 logger = logging.getLogger("hoyo.http")
 
@@ -67,7 +68,7 @@ class HttpClient:
             self._session = aiohttp.ClientSession(
                 cookie_jar=aiohttp.DummyCookieJar(),
                 timeout=aiohttp.ClientTimeout(total=self.timeout),
-                headers={"User-Agent": "hoyo-py/0.1.0a1 (async Python data SDK)"},
+                headers={"User-Agent": f"hoyo-py/{__version__} (async Python data SDK)"},
             )
             self.event("session.open")
         if self._session.closed:

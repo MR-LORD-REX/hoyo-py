@@ -6,6 +6,7 @@ import string
 import time
 
 from ...core.locale import Language
+from ...version import __version__
 
 
 def make_ds(*, timestamp: int | None = None, nonce: str | None = None) -> str:
@@ -26,5 +27,5 @@ def record_headers(language: Language) -> dict[str, str]:
         "x-rpc-app_version": "1.5.0",
         "x-rpc-client_type": "5",
         "x-rpc-language": language.hoyolab,
-        "User-Agent": "hoyo-py/0.1.0a1 (async Python data SDK)",
+        "User-Agent": f"hoyo-py/{__version__} (async Python data SDK)",
     }

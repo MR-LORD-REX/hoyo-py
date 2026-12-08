@@ -19,6 +19,6 @@ private output out of CI. HTTP 200 does not establish API success, and a missing
 record must not be interpreted as a zero clear.
 
 The PyPI distribution name is `hoyo-py`; the Python import remains `hoyo`.
-The initial version is `0.1.0a1`; PyPI publication is planned and backward
+The first alpha release is `0.1.0a1`; PyPI publication is planned and backward
 compatibility is not yet promised. Broader roster/region coverage and ongoing
 upstream monitoring remain part of production qualification.
