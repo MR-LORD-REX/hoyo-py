@@ -4,13 +4,15 @@ from unittest.mock import AsyncMock
 
 import pytest
 
-from hoyo import AssetPolicy, Credentials, Hoyo, Language, PlayerInfo, default_cache
+from hoyo import AssetPolicy, AssetStore, Credentials, Hoyo, Language, PlayerInfo, default_cache
 from hoyo.core.http import HttpClient
 from hoyo.errors import (
+    AssetError,
     CharacterNotFoundError,
     ConfigurationError,
     RateLimitError,
     RecordUnavailableError,
+    ResponseValidationError,
     UIDMismatchError,
     VerificationRequiredError,
 )
@@ -436,3 +438,74 @@ async def test_empty_owner_profile_needs_no_asset_download(client, cookies, monk
     profile = await client.fetch_profile("800000001", private_cookies=cookies)
     assert profile.characters == []
     ensure.assert_not_called()
+
+
+@pytest.mark.parametrize("method", ["fetch_character", "fetch_characters"])
+async def test_detailed_owner_methods_load_cone_metadata(client, cookies, load_fixture, method):
+    client.assets.ensure = AsyncMock(wraps=client.assets.ensure)
+    arguments = ["800000001"]
+    if method == "fetch_character":
+        arguments.append(load_fixture("owner_avatar_info")["data"]["avatar_list"][0]["id"])
+    result = await getattr(client, method)(*arguments, private_cookies=cookies)
+    client.assets.ensure.assert_awaited_once_with(client._http)
+    character = result.character if method == "fetch_character" else result.characters[0]
+    assert character.light_cone.stats_available and len(character.light_cone.stats) == 3
+
+
+@pytest.mark.parametrize("method", ["fetch_character", "fetch_characters"])
+async def test_unequipped_owner_builds_do_not_load_assets(client, cookies, load_fixture, method):
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "avatar/info":
+            entries = raw["data"]["avatar_list"]
+            for entry in entries[:1] if method == "fetch_character" else entries:
+                entry["equip"] = None
+        return raw
+
+    client._http.get_json.side_effect = response
+    client.assets.ensure = AsyncMock(side_effect=AssertionError("Unexpected metadata load"))
+    arguments = ["800000001"]
+    if method == "fetch_character":
+        arguments.append(load_fixture("owner_avatar_info")["data"]["avatar_list"][0]["id"])
+    result = await getattr(client, method)(*arguments, private_cookies=cookies)
+    client.assets.ensure.assert_not_called()
+    character = result.character if method == "fetch_character" else result.characters[0]
+    assert character.light_cone is None
+
+
+@pytest.mark.parametrize("policy", [AssetPolicy.STRICT, AssetPolicy.BEST_EFFORT])
+async def test_owner_cone_asset_failure_respects_policy(client, cookies, monkeypatch, policy):
+    store = AssetStore()
+    monkeypatch.setattr(store, "ensure", AsyncMock(side_effect=AssetError("Fixture unavailable")))
+    client.assets = store
+    if policy == AssetPolicy.STRICT:
+        with pytest.raises(AssetError, match="Fixture unavailable"):
+            await client.fetch_characters("800000001", private_cookies=cookies, asset_policy=policy)
+    else:
+        result = await client.fetch_characters(
+            "800000001", private_cookies=cookies, asset_policy=policy
+        )
+        assert result.characters[0].light_cone.stats == []
+        assert not result.characters[0].light_cone.stats_available
+        assert any(issue.code == "AssetError" for issue in result.meta.issues)
+
+
+@pytest.mark.parametrize("method", ["fetch_character", "fetch_characters"])
+async def test_malformed_owner_roster_is_not_a_missing_character(client, cookies, method):
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "avatar/info":
+            raw["data"].pop("avatar_list")
+        return raw
+
+    client._http.get_json.side_effect = response
+    client.assets.ensure = AsyncMock(side_effect=AssertionError("Unexpected metadata load"))
+    arguments = ["800000001", 1506] if method == "fetch_character" else ["800000001"]
+    with pytest.raises(ResponseValidationError) as error:
+        await getattr(client, method)(*arguments, private_cookies=cookies)
+    assert error.value.endpoint == "avatar/info"
+    client.assets.ensure.assert_not_called()

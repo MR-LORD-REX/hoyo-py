@@ -8,7 +8,9 @@ HSR provides two independent asynchronous clients:
   HoYoLAB credentials.
 
 Both providers use the same [character-build types](models/characters.md).
-Native HoYoLAB owner builds do not depend on Enka metadata being available.
+Native HoYoLAB character totals and labels come from HoYoLAB. Detailed
+light-cone HP/ATK/DEF and path enrichment use the shared game metadata;
+`BEST_EFFORT` preserves native builds when that metadata is unavailable.
 
 ## Setup
 

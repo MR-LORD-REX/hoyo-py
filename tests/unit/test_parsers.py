@@ -9,15 +9,19 @@ from hoyo.games.hsr.parsers.characters import numeric, parse_enka_characters, pa
 
 
 @pytest.mark.parametrize("language", list(Language))
-def test_native_localized_showcase_fixtures(load_fixture, language):
+def test_native_localized_showcase_fixtures(load_fixture, asset_store, language):
     raw = load_fixture("localized_" + language.value)["data"]
     original = copy.deepcopy(raw)
-    result = parse_owner_characters(raw, "800000001", language)
+    result = parse_owner_characters(raw, "800000001", language, assets=asset_store)
     assert result.meta.language == language
     assert result.characters[0].name == raw["avatar_list"][0]["name"]
     assert result.characters[0].ascension == 6
     assert result.characters[0].max_level == 80
     assert result.characters[0].ascension_inferred
+    cone = result.characters[0].light_cone
+    assert cone.stats_available
+    for stat, identifier in zip(cone.stats, (26, 28, 30), strict=True):
+        assert stat.name == raw["property_info"][str(identifier)]["name"]
     assert raw == original
     restored = type(result).model_validate_json(result.model_dump_json())
     assert restored.characters[0].stats == result.characters[0].stats
@@ -53,6 +57,128 @@ def test_native_character_icon_helpers_use_roster_ids(load_fixture):
         assert character.icon.round.endswith(f"/{character.id}.png")
         assert character.icon.gacha.endswith(f"/{character.id}.png")
         assert character.icon.card.endswith(f"/{character.id}.png")
+
+
+@pytest.mark.parametrize(
+    "level,expected",
+    [
+        (1, (52.8, 21.6, 24.0)),
+        (21, (274.56, 112.32, 124.8)),
+        (80, (1164.24, 476.28, 529.2)),
+    ],
+)
+def test_native_cone_promotion_stats_preserve_precision_and_labels(
+    load_fixture, asset_store, level, expected
+):
+    raw = load_fixture("owner_avatar_info")["data"]
+    raw["avatar_list"] = raw["avatar_list"][:1]
+    raw["avatar_list"][0]["equip"]["level"] = level
+    original = copy.deepcopy(raw)
+    character = parse_owner_characters(
+        raw, "800000001", Language.ENGLISH, assets=asset_store
+    ).characters[0]
+    cone = character.light_cone
+    assert cone.stats_available
+    assert [stat.type for stat in cone.stats] == [
+        StatType.BASE_HP,
+        StatType.BASE_ATK,
+        StatType.BASE_DEF,
+    ]
+    assert [stat.value for stat in cone.stats] == pytest.approx(expected)
+    assert "light_cone.stats" not in character.missing_fields
+    for stat, identifier in zip(cone.stats, (26, 28, 30), strict=True):
+        assert stat.name == raw["property_info"][str(identifier)]["name"]
+        assert stat.icon_sources.hoyolab == raw["property_info"][str(identifier)]["icon"]
+        assert stat.raw_value is None and not stat.is_percentage
+    assert (
+        character.stats[StatType.MAX_HP].raw_value
+        == raw["avatar_list"][0]["properties"][0]["final"]
+    )
+    assert raw == original
+    restored = type(character).model_validate_json(character.model_dump_json())
+    assert restored.light_cone.stats == cone.stats
+
+
+def test_native_cone_stats_match_all_equipped_enka_fixture_cones(load_fixture, asset_store):
+    raw = load_fixture("owner_avatar_info")["data"]
+    raw["avatar_list"] = raw["avatar_list"][:1]
+    expected = parse_enka_characters(load_fixture("enka_showcase"), Language.ENGLISH, asset_store)
+    compared = 0
+    for character in expected.characters:
+        cone = character.light_cone
+        if cone is None:
+            continue
+        raw["avatar_list"][0]["equip"].update(
+            id=cone.id, level=cone.level, rank=cone.superimpose, name=cone.name, rarity=cone.rarity
+        )
+        result = parse_owner_characters(raw, "800000001", Language.ENGLISH, assets=asset_store)
+        calculated = result.characters[0].light_cone
+        assert calculated.stats_available
+        assert {str(stat.type): stat.value for stat in calculated.stats} == pytest.approx(
+            {str(stat.type): stat.value for stat in cone.stats}
+        )
+        compared += 1
+    assert compared == 8
+
+
+def test_native_cone_base_stats_ignore_superimposition_and_path_mismatch(load_fixture, asset_store):
+    raw = load_fixture("owner_avatar_info")["data"]
+    raw["avatar_list"] = raw["avatar_list"][:1]
+    entry = raw["avatar_list"][0]
+    entry["base_type"] = 7
+    entry["equip"]["rank"] = 1
+    first = parse_owner_characters(raw, "800000001", Language.ENGLISH, assets=asset_store)
+    entry["equip"]["rank"] = 5
+    second = parse_owner_characters(raw, "800000001", Language.ENGLISH, assets=asset_store)
+    assert first.characters[0].light_cone.path != first.characters[0].path
+    assert first.characters[0].light_cone.stats == second.characters[0].light_cone.stats
+
+
+@pytest.mark.parametrize("level", [20, 30, 40, 50, 60, 70])
+def test_native_boundary_cone_stats_remain_explicitly_unavailable(load_fixture, asset_store, level):
+    raw = load_fixture("owner_avatar_info")["data"]
+    raw["avatar_list"] = raw["avatar_list"][:1]
+    raw["avatar_list"][0]["equip"]["level"] = level
+    character = parse_owner_characters(
+        raw, "800000001", Language.ENGLISH, assets=asset_store
+    ).characters[0]
+    assert character.light_cone.stats == []
+    assert not character.light_cone.stats_available
+    assert {"light_cone.stats", "light_cone.ascension"} <= set(character.missing_fields)
+
+
+def test_native_cone_missing_promotion_is_strict_or_explicitly_partial(load_fixture, asset_store):
+    raw = load_fixture("owner_avatar_info")["data"]
+    raw["avatar_list"] = raw["avatar_list"][:1]
+    del asset_store.lookup("promotions", "equipment")["23057"]["6"]
+    with pytest.raises(MissingAssetError) as error:
+        parse_owner_characters(raw, "800000001", Language.ENGLISH, assets=asset_store)
+    assert error.value.table == "promotions.equipment"
+    assert error.value.identifier == "23057:6"
+    result = parse_owner_characters(
+        raw, "800000001", Language.ENGLISH, AssetPolicy.BEST_EFFORT, assets=asset_store
+    )
+    character = result.characters[0]
+    assert not character.light_cone.stats_available and character.light_cone.stats == []
+    assert "light_cone.stats" in character.missing_fields
+    assert character.issues[0].code == "missing_assets"
+    assert result.meta.issues == character.issues
+
+
+@pytest.mark.parametrize("invalid_value", [None, True, "invalid", -1, float("inf"), float("nan")])
+def test_native_cone_invalid_promotion_never_returns_partial_stat_blocks(
+    load_fixture, asset_store, invalid_value
+):
+    raw = load_fixture("owner_avatar_info")["data"]
+    raw["avatar_list"] = raw["avatar_list"][:1]
+    asset_store.lookup("promotions", "equipment")["23057"]["6"]["BaseDefence"] = invalid_value
+    with pytest.raises(MissingAssetError):
+        parse_owner_characters(raw, "800000001", Language.ENGLISH, assets=asset_store)
+    result = parse_owner_characters(
+        raw, "800000001", Language.ENGLISH, AssetPolicy.BEST_EFFORT, assets=asset_store
+    )
+    assert result.characters[0].light_cone.stats == []
+    assert not result.characters[0].light_cone.stats_available
 
 
 @pytest.mark.parametrize(
@@ -169,12 +295,13 @@ def test_matching_icon_variants_share_only_observed_native_urls(load_fixture, as
 def test_absent_optional_icon_metadata_does_not_break_native_parsing(load_fixture):
     from hoyo import AssetStore
 
-    store = AssetStore()
+    store = AssetStore.from_tables({"promotions": load_fixture("assets")["tables"]["promotions"]})
     result = parse_owner_characters(
         load_fixture("owner_avatar_info")["data"], "800000001", Language.ENGLISH, assets=store
     )
     assert result.characters[0].relics[0].icon_sources.hoyolab
     assert result.characters[0].relics[0].icon_sources.enka is None
+    assert result.characters[0].light_cone.stats_available
 
 
 def test_enka_stats_match_pinned_upstream_baseline(load_fixture, asset_store):

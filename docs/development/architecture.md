@@ -9,7 +9,9 @@ regions/enums, clients, response models, parsers and metadata snapshots.
 The clients share transport behavior but not authentication. HoYoLAB creates an
 immutable per-call target identity; private data cannot inherit default cookies.
 Enka owns no HoYoLAB credentials. Parsers are deterministic functions over raw
-JSON plus explicit metadata. Owner builds remain independent of Enka availability.
+JSON plus explicit metadata. Owner character totals come from HoYoLAB; their
+standalone light-cone stats use the shared game metadata. Strict asset failures
+raise, while best-effort parsing preserves the native build with explicit gaps.
 
 The public facade is small and model imports stay game-specific. New games
 add their own clients, parsers and provider routing while reusing the core;

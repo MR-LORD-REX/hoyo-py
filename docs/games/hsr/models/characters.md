@@ -38,15 +38,35 @@ supported by the visible level, not a confirmed current promotion. These
 entries retain `ascension` or `light_cone.ascension` in `missing_fields` to
 identify that ambiguity.
 
-The native cone's isolated stat block remains unavailable:
-`light_cone.stats=[]` and `stats_available=False`. Relic
-`reported_roll_counts` preserves native counts, without inventing exact
-sub-affix IDs or step sizes.
+Detailed HoYoLAB methods lazily load the shared metadata for equipped cones.
+`light_cone.stats` contains `BASE_HP`, `BASE_ATK` and `BASE_DEF` calculated from
+the `promotions.equipment` row for the cone ID and ascension phase:
 
-Native light-cone paths are filled when an already loaded `AssetStore` contains
-the cone's metadata. Otherwise, `Path.NONE` and `missing_fields` mark the missing
-path; the equipped `light_cone` object still exists. Native relic `set_id` and
+```text
+HP  = BaseHP      + HPAdd      * (level - 1)
+ATK = BaseAttack  + AttackAdd  * (level - 1)
+DEF = BaseDefence + DefenceAdd * (level - 1)
+```
+
+These retain fractional precision and native localized base-stat labels.
+`raw_value` stays `None` because the values are calculated rather than displayed
+by the native endpoint. `stats_available=True` means all three were calculated.
+Superimposition and conditional passive effects are excluded from this base
+stat block. The character's native final stats already include equipment and
+are preserved without adding the cone values again.
+
+At an ambiguous cone promotion boundary, `light_cone.stats=[]` and
+`stats_available=False` remain explicit until the phase can be resolved.
+Missing or invalid promotion metadata raises `MissingAssetError` in strict
+mode; `BEST_EFFORT` returns the native build with empty cone stats, issues and
+`light_cone.stats` in `missing_fields`. Unequipped cones remain `None` and do
+not trigger metadata loading.
+
+Native light-cone paths use the same metadata store. An unavailable mapping
+retains `Path.NONE` and a `missing_fields` marker. Native relic `set_id` and
 `set_name` currently remain unpopulated even when their metadata is available.
+Relic `reported_roll_counts` preserves native counts, without inventing exact
+sub-affix IDs or step sizes.
 
 HoYoLAB's final property list can omit damage bonuses for other elements.
 An absent `character.stats` key does not establish a zero bonus; relic sets

@@ -15,6 +15,7 @@ from ...core.cache import Cache
 from ...core.config import resolve_defaults
 from ...core.errors import (
     APIError,
+    AssetError,
     AuthenticationError,
     ConfigurationError,
     RecordUnavailableError,
@@ -36,7 +37,12 @@ from .models.endgame import AnomalyRecords, CurrencyWars, EndgameRecord
 from .models.notes import Notes
 from .models.profile import EndgameSummary, Info, Profile, Section
 from .models.progress import AchievementProgress, ExplorationProgress, Overview
-from .parsers.characters import parse_owner_characters, parse_owner_summaries, validate_character_id
+from .parsers.characters import (
+    parse_owner_characters,
+    parse_owner_summaries,
+    select_characters,
+    validate_character_id,
+)
 
 Record = TypeVar("Record", bound=Model)
 
@@ -55,8 +61,8 @@ class HSRClient:
         cache: Optional response cache; defaults to the shared process-wide memory cache.
         debug: Emit detailed safe events to the application's hoyo logger.
         max_retries: Maximum idempotent retries after the first HTTP attempt.
-        asset_store: Optional metadata store. Compact profiles load light-cone path metadata;
-            native detailed build parsing does not download metadata.
+        asset_store: Optional metadata store, loaded lazily for equipped light-cone paths
+            and detailed HP/ATK/DEF. Native character totals retain their displayed values.
 
     Raises:
         ConfigurationError: Missing/invalid credentials, UID, locale, or settings.
@@ -190,11 +196,12 @@ class HSRClient:
             uid: Owner game UID.
             private_cookies: Required per-call matching owner credentials.
             server: Optional explicit region.
-            asset_policy: Strict required mappings or explicit best-effort unknown stats.
+            asset_policy: Strict required mappings/metadata or explicit best-effort builds.
         Returns:
             OwnedCharacters with player identity and shared detailed Character models.
         Raises:
             MissingAssetError: A required semantic mapping is unavailable.
+            AssetError: Light-cone metadata could not be loaded in strict mode.
             RecordUnavailableError: Character details are not accessible to these cookies.
             APIError: Provider/network/schema failure; no public/Enka fallback occurs.
         """
@@ -203,9 +210,36 @@ class HSRClient:
             self._owner_data(identity),
             self._api.fetch(routes.CHARACTERS, identity, {"need_wiki": "true"}),
         )
-        return parse_owner_characters(
+        asset_issue = await self._prepare_character_assets(data, asset_policy)
+        result = parse_owner_characters(
             data, identity.uid, self.lang, asset_policy, assets=self.assets, player=player
         )
+        if asset_issue is not None:
+            result.meta.issues.append(asset_issue)
+        return result
+
+    async def _prepare_character_assets(
+        self,
+        data: dict[str, Any],
+        policy: AssetPolicy,
+        character_id: int | None = None,
+    ) -> Issue | None:
+        entries = data.get("avatar_list")
+        if not isinstance(entries, list):
+            raise ResponseValidationError(
+                "Unsupported owner character list.", endpoint=routes.CHARACTERS.path
+            )
+        entries = select_characters(entries, "id", character_id, "hoyolab")
+        if any(
+            isinstance(entry.get("equip"), dict) and entry["equip"].get("id") for entry in entries
+        ):
+            try:
+                await self.assets.ensure(self._http)
+            except AssetError as error:
+                if policy == AssetPolicy.STRICT:
+                    raise
+                return Issue(code=type(error).__name__, message=str(error))
+        return None
 
     async def _owner_data(self, identity: RequestIdentity) -> tuple[PlayerInfo, dict[str, Any]]:
         card, index = await asyncio.gather(
@@ -280,6 +314,7 @@ class HSRClient:
             OwnedCharacter containing player and one detailed character.
         Raises:
             CharacterNotFoundError: The character is absent from the owned roster.
+            AssetError: Light-cone metadata could not be loaded in strict mode.
             APIError: Authentication, access, transport or schema failure.
         """
         identifier = validate_character_id(character_id)
@@ -288,6 +323,7 @@ class HSRClient:
             self._owner_data(identity),
             self._api.fetch(routes.CHARACTERS, identity, {"need_wiki": "true"}),
         )
+        asset_issue = await self._prepare_character_assets(data, asset_policy, identifier)
         result = parse_owner_characters(
             data,
             identity.uid,
@@ -297,6 +333,8 @@ class HSRClient:
             player=player,
             character_id=identifier,
         )
+        if asset_issue is not None:
+            result.meta.issues.append(asset_issue)
         return OwnedCharacter(
             meta=result.meta, uid=result.uid, player=player, character=result.characters[0]
         )

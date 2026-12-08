@@ -265,6 +265,14 @@
       }
     },
     "light_cone": {
+      "21054": {
+        "AvatarBaseType": "Memory",
+        "EquipmentName": {
+          "Hash": "925285841184946344"
+        },
+        "ImagePath": "SpriteOutput/LightConeFigures/21054.png",
+        "Rarity": 4
+      },
       "21064": {
         "AvatarBaseType": "Elation",
         "EquipmentName": {
@@ -3655,6 +3663,64 @@
         }
       },
       "equipment": {
+        "21054": {
+          "0": {
+            "AttackAdd": 2.52,
+            "BaseAttack": 16.8,
+            "BaseDefence": 18,
+            "BaseHP": 48,
+            "DefenceAdd": 2.7,
+            "HPAdd": 7.2
+          },
+          "1": {
+            "AttackAdd": 2.52,
+            "BaseAttack": 36.96,
+            "BaseDefence": 39.6,
+            "BaseHP": 105.6,
+            "DefenceAdd": 2.7,
+            "HPAdd": 7.2
+          },
+          "2": {
+            "AttackAdd": 2.52,
+            "BaseAttack": 63.84,
+            "BaseDefence": 68.4,
+            "BaseHP": 182.4,
+            "DefenceAdd": 2.7,
+            "HPAdd": 7.2
+          },
+          "3": {
+            "AttackAdd": 2.52,
+            "BaseAttack": 90.72,
+            "BaseDefence": 97.2,
+            "BaseHP": 259.2,
+            "DefenceAdd": 2.7,
+            "HPAdd": 7.2
+          },
+          "4": {
+            "AttackAdd": 2.52,
+            "BaseAttack": 117.6,
+            "BaseDefence": 126,
+            "BaseHP": 336,
+            "DefenceAdd": 2.7,
+            "HPAdd": 7.2
+          },
+          "5": {
+            "AttackAdd": 2.52,
+            "BaseAttack": 144.48,
+            "BaseDefence": 154.8,
+            "BaseHP": 412.8,
+            "DefenceAdd": 2.7,
+            "HPAdd": 7.2
+          },
+          "6": {
+            "AttackAdd": 2.52,
+            "BaseAttack": 171.36,
+            "BaseDefence": 183.6,
+            "BaseHP": 489.6,
+            "DefenceAdd": 2.7,
+            "HPAdd": 7.2
+          }
+        },
         "21064": {
           "0": {
             "AttackAdd": 3.24,
@@ -7881,5 +7947,5 @@
       }
     }
   },
-  "provenance": "Subset of supplied Enka metadata; see UPSTREAM.md"
+  "provenance": "Subset of supplied Enka metadata, including native cone 21054 path and promotion rows from EnkaDBGenerator revision 066e05415c622558eab6c2d094ecad21ea9c2c6d; see UPSTREAM.md"
 }

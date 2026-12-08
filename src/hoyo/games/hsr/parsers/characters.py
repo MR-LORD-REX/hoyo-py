@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import math
 from decimal import Decimal, InvalidOperation
 from typing import Any
 
@@ -121,6 +122,50 @@ def _ascension_for_level(level: int) -> int:
     if isinstance(level, bool) or not isinstance(level, int) or not 1 <= level <= 80:
         raise ValueError("Unsupported character or light-cone level")
     return sum(level > breakpoint for breakpoint in _ASCENSION_BREAKPOINTS)
+
+
+def _light_cone_stats(
+    cone: LightCone, descriptions: dict[str, Any], assets: AssetStore
+) -> list[Stat]:
+    if cone.level in _ASCENSION_BREAKPOINTS or cone.ascension is None:
+        return []
+    identifier = f"{cone.id}:{cone.ascension}"
+    try:
+        promotion = assets.lookup("promotions", "equipment")[str(cone.id)][str(cone.ascension)]
+        stats = []
+        for property_id, kind, base_key, growth_key in (
+            (26, StatType.BASE_HP, "BaseHP", "HPAdd"),
+            (28, StatType.BASE_ATK, "BaseAttack", "AttackAdd"),
+            (30, StatType.BASE_DEF, "BaseDefence", "DefenceAdd"),
+        ):
+            base, growth = promotion[base_key], promotion[growth_key]
+            if not all(
+                isinstance(value, (int, float))
+                and not isinstance(value, bool)
+                and math.isfinite(value)
+                and value >= 0
+                for value in (base, growth)
+            ):
+                raise ValueError("Invalid light-cone growth metadata")
+            value = base + growth * (cone.level - 1)
+            if not math.isfinite(value):
+                raise ValueError("Invalid calculated light-cone stat")
+            descriptor = descriptions.get(str(property_id), {})
+            url = descriptor.get("icon") or None
+            stats.append(
+                Stat(
+                    type=kind,
+                    value=value,
+                    percentage=False,
+                    property_id=property_id,
+                    name=descriptor.get("name", ""),
+                    icon=url or "",
+                    icon_sources=IconSources(hoyolab=url),
+                )
+            )
+        return stats
+    except (MissingAssetError, KeyError, TypeError, ValueError, OverflowError):
+        raise MissingAssetError("promotions.equipment", identifier, assets.version) from None
 
 
 class _TextMap:
@@ -242,6 +287,7 @@ def parse_owner_characters(
                 )
             equipment = raw.get("equip")
             cone = None
+            cone_issues = []
             if equipment and int(equipment.get("id", 0)):
                 cone_path = Path.NONE
                 if assets is not None:
@@ -265,6 +311,16 @@ def parse_owner_characters(
                     icon_sources=IconSources(hoyolab=equipment["icon"]),
                     stats_available=False,
                 )
+                if assets is not None:
+                    try:
+                        cone.stats = _light_cone_stats(cone, descriptions, assets)
+                        cone.stats_available = bool(cone.stats)
+                    except MissingAssetError as error:
+                        if policy == AssetPolicy.STRICT:
+                            raise
+                        cone_issues.append(
+                            Issue(code="missing_assets", message=str(error), endpoint="avatar/info")
+                        )
             element = _ELEMENTS.get(str(raw["element"]).lower())
             path = _PATHS.get(int(raw["base_type"]))
             if element is None or path is None:
@@ -297,6 +353,7 @@ def parse_owner_characters(
                 ],
                 affinitive_eidolons=[],
                 provider="hoyolab",
+                issues=cone_issues,
                 enhanced=int(raw.get("cur_enhanced_id") or 0) > 0,
                 icons={
                     "avatar": IconSources(hoyolab=raw.get("icon") or None),
@@ -311,7 +368,8 @@ def parse_owner_characters(
                 figure_path=raw.get("figure_path"),
             )
             if cone is not None:
-                character.missing_fields.append("light_cone.stats")
+                if not cone.stats_available:
+                    character.missing_fields.append("light_cone.stats")
                 if cone.level in _ASCENSION_BREAKPOINTS:
                     character.missing_fields.append("light_cone.ascension")
             if cone is not None and cone.path == Path.NONE:
