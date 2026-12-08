@@ -74,7 +74,9 @@ class HSRClient:
         max_retries: int = 2,
         asset_store: AssetStore | None = None,
     ) -> None:
-        self._credentials, self.game_uid = resolve_defaults(cookies, game_uid, env_file)
+        self._credentials, self.game_uid = resolve_defaults(
+            cookies, game_uid, env_file, uid_env_key="HSR_GAME_UID"
+        )
         self.lang = Language.parse(lang)
         self.server = Server(server) if server is not None else Server.for_uid(self.game_uid)
         self.assets = asset_store if asset_store is not None else AssetStore()

@@ -15,14 +15,17 @@ from .errors import ConfigurationError, MissingCredentialsError, UIDMismatchErro
 _ALIASES = {
     "HOYO_LTOKEN_V2": ("ltoken_v2", "lttoken"),
     "HOYO_LTUID_V2": ("ltuid_v2", "ltuid"),
-    "HOYO_GAME_UID": ("default_uid", "game_uid"),
 }
+_UID_ALIASES = ("default_uid", "game_uid")
 
 
-def _value(source: Mapping[str, str | None], canonical: str) -> str | None:
+def _value(
+    source: Mapping[str, str | None], canonical: str, *, aliases: tuple[str, ...] | None = None
+) -> str | None:
     if primary := source.get(canonical):
         return primary
-    present = [(alias, source[alias]) for alias in _ALIASES[canonical] if source.get(alias)]
+    legacy = _ALIASES.get(canonical, ()) if aliases is None else aliases
+    present = [(alias, source[alias]) for alias in legacy if source.get(alias)]
     if len({value for _, value in present}) > 1:
         raise ConfigurationError(f"Conflicting deprecated aliases for {canonical}.")
     if present:
@@ -34,7 +37,11 @@ def _value(source: Mapping[str, str | None], canonical: str) -> str | None:
 
 
 def resolve_defaults(
-    cookies: CookieInput | None, game_uid: int | str | None, env_file: str | Path | None
+    cookies: CookieInput | None,
+    game_uid: int | str | None,
+    env_file: str | Path | None,
+    *,
+    uid_env_key: str,
 ) -> tuple[Credentials, str]:
     """Resolve one whole cookie pair and a default UID, with explicit precedence."""
     explicit = coerce_credentials(cookies) if cookies is not None else None
@@ -61,9 +68,11 @@ def resolve_defaults(
         raise MissingCredentialsError("Pass cookies or configure HOYO_LTOKEN_V2 and HOYO_LTUID_V2.")
     selected_uid = game_uid if game_uid is not None else credentials.game_uid
     if selected_uid is None:
-        selected_uid = _value(environment, "HOYO_GAME_UID") or _value(file_values, "HOYO_GAME_UID")
+        selected_uid = _value(environment, uid_env_key, aliases=_UID_ALIASES) or _value(
+            file_values, uid_env_key, aliases=_UID_ALIASES
+        )
     if selected_uid is None:
         raise ConfigurationError(
-            "Pass game_uid or configure HOYO_GAME_UID for the default account."
+            f"Pass game_uid or configure {uid_env_key} for the default account."
         )
     return credentials, validate_uid(selected_uid)

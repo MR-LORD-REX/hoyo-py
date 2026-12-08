@@ -66,7 +66,9 @@ def test_complete_explicit_config_does_not_read_env_file(cookies, tmp_path, monk
         raise AssertionError("Unexpected env-file read")
 
     monkeypatch.setattr("hoyo.core.config.dotenv_values", fail)
-    resolved, uid = resolve_defaults(cookies, None, tmp_path / "missing.env")
+    resolved, uid = resolve_defaults(
+        cookies, None, tmp_path / "missing.env", uid_env_key="HSR_GAME_UID"
+    )
     assert resolved is cookies and uid == "800000001"
 
 
@@ -75,9 +77,9 @@ def test_env_pair_is_not_mixed_with_file(tmp_path, monkeypatch):
     for key in ("HOYO_LTUID_V2", "ltuid_v2", "ltuid"):
         monkeypatch.delenv(key, raising=False)
     path = tmp_path / ".env"
-    path.write_text("HOYO_LTUID_V2=file-account\nHOYO_GAME_UID=800000001\n")
+    path.write_text("HOYO_LTUID_V2=file-account\nHSR_GAME_UID=800000001\n")
     with pytest.raises(MissingCredentialsError):
-        resolve_defaults(None, None, path)
+        resolve_defaults(None, None, path, uid_env_key="HSR_GAME_UID")
 
 
 def test_constructor_uid_mismatch(cookies):
@@ -89,7 +91,7 @@ def test_env_values_not_mutated(tmp_path, monkeypatch):
     for key in (
         "HOYO_LTOKEN_V2",
         "HOYO_LTUID_V2",
-        "HOYO_GAME_UID",
+        "HSR_GAME_UID",
         "ltoken_v2",
         "ltuid_v2",
         "lttoken",
@@ -99,8 +101,41 @@ def test_env_values_not_mutated(tmp_path, monkeypatch):
     ):
         monkeypatch.delenv(key, raising=False)
     path = tmp_path / ".env"
-    path.write_text("HOYO_LTOKEN_V2=file-token\nHOYO_LTUID_V2=file-id\nHOYO_GAME_UID=800000001\n")
+    path.write_text("HOYO_LTOKEN_V2=file-token\nHOYO_LTUID_V2=file-id\nHSR_GAME_UID=800000001\n")
     before = json.dumps(dict(__import__("os").environ), sort_keys=True)
-    credentials, uid = resolve_defaults(None, None, path)
+    credentials, uid = resolve_defaults(None, None, path, uid_env_key="HSR_GAME_UID")
     assert uid == "800000001" and credentials.as_cookies()["ltoken_v2"] == "file-token"
     assert json.dumps(dict(__import__("os").environ), sort_keys=True) == before
+
+
+@pytest.mark.parametrize("uid_env_key", ["HSR_GAME_UID", "GENSHIN_GAME_UID", "ZZZ_GAME_UID"])
+def test_uid_environment_setting_is_selected_by_game(monkeypatch, uid_env_key):
+    settings = {
+        "HSR_GAME_UID": "800000001",
+        "GENSHIN_GAME_UID": "800000002",
+        "ZZZ_GAME_UID": "800000003",
+    }
+    for key, value in settings.items():
+        monkeypatch.setenv(key, value)
+    cookies = Credentials(ltoken_v2="fixture-token", ltuid_v2="fixture-account")
+    _, uid = resolve_defaults(cookies, None, None, uid_env_key=uid_env_key)
+    assert uid == settings[uid_env_key]
+
+
+def test_hsr_uid_environment_setting_overrides_file(tmp_path, monkeypatch):
+    monkeypatch.setenv("HSR_GAME_UID", "800000002")
+    path = tmp_path / ".env"
+    path.write_text("HSR_GAME_UID=800000001\n")
+    cookies = Credentials(ltoken_v2="fixture-token", ltuid_v2="fixture-account")
+    client = Hoyo.HSR(cookies, env_file=path)
+    assert client.game_uid == "800000002"
+
+
+@pytest.mark.parametrize("other_key", ["HOYO_GAME_UID", "GENSHIN_GAME_UID", "ZZZ_GAME_UID"])
+def test_hsr_does_not_resolve_another_uid_setting(monkeypatch, other_key):
+    for key in ("HSR_GAME_UID", "default_uid", "game_uid"):
+        monkeypatch.delenv(key, raising=False)
+    monkeypatch.setenv(other_key, "800000001")
+    cookies = Credentials(ltoken_v2="fixture-token", ltuid_v2="fixture-account")
+    with pytest.raises(ConfigurationError, match="HSR_GAME_UID"):
+        Hoyo.HSR(cookies, env_file=None)
