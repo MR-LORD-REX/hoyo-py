@@ -53,6 +53,7 @@ nav:
   - Shared reference:
       - Configuration: reference/core.md
       - Response metadata: reference/models.md
+      - Response caching: reference/caching.md
   - Games:
       - Supported games: games/index.md
       - "Honkai: Star Rail":
@@ -68,7 +69,7 @@ nav:
               - Notes and progress: games/hsr/models/progress.md
               - Calendar and schedules: games/hsr/models/calendar.md
               - Endgame records: games/hsr/models/endgame.md
-              - Profile and partial data: games/hsr/models/profile.md
+              - Info, profiles and verification: games/hsr/models/profile.md
   - Maintainers:
       - Architecture: development/architecture.md
       - Fixtures and tests: development/fixtures.md

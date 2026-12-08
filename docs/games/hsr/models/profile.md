@@ -1,32 +1,101 @@
-# HSR profile and partial data
+# HSR info, profiles and verification
 
-`fetch_profile` fetches a public overview and concurrently fetches five endgame
-record summaries. Detailed floors/lineups are excluded from ordinary mode
-summaries. Use the direct methods when you need the full records.
+## Public HoYoLAB info
 
-Each `Section[T]` carries one state:
+`HSRClient.fetch_info(uid)` returns `Info`: game UID/region, public overview,
+nullable `profile_icon` and `background_image`, and five concise endgame
+sections. It does not expose a player nickname or level. The record index
+supplies the counts, roster and icons; it does not deterministically supply
+those player identity fields.
+
+Endgame sections retain explicit availability:
 
 - `available`: typed data was returned.
-- `not_played`: the upstream response explicitly indicates no play/record.
+- `not_played`: the response explicitly indicates no play/record.
 - `unavailable`: the endpoint denies access or the record is inaccessible.
 - `failed`: another typed API failure occurred for this section.
 
-Unavailable data is never represented as a fabricated zero-star clear. Core
-overview failures, authentication failures and verification challenges always
-raise. `strict=True` raises for any mode failure. Unexpected programming errors
-are not swallowed. Role labels can be absent if the public endpoints do not
-provide them.
+Unavailable data is never replaced with a zero-star clear. Core overview,
+authentication and verification-challenge failures raise. `strict=True` raises
+for any mode failure. `schedule` selects current/previous periods only for the
+modes that support them. Use direct record methods for full floors and lineups.
+
+For a public player's identity and record summary, combine Enka and HoYoLAB:
 
 ```python
-from hoyo.games.hsr.models.profile import Profile
+from hoyo import EnkaHSRClient, HSRClient
 
 
-def summarize(profile: Profile) -> str:
-    if profile.moc.data is None:
-        return profile.moc.status
-    return f"{profile.moc.data.stars} stars this period"
+async def public_player(hoyolab: HSRClient, enka: EnkaHSRClient, uid: str) -> None:
+    profile = await enka.fetch_profile(uid)
+    info = await hoyolab.fetch_info(uid)
+    print(profile.player.nickname, profile.player.level, info.overview.achievements)
 ```
+
+## Owner profiles
+
+`HSRClient.fetch_profile(uid, private_cookies=owner)` returns `Profile`: all
+`Info` fields plus `player: PlayerInfo` and `characters: list[CharacterSummary]`.
+The roster includes all owned characters returned by the authenticated index,
+including characters outside the public display. Profile parsing does not
+require relics, traces or final character stats.
+
+The SDK obtains the HoYoLAB account ID from the explicit cookies internally.
+It selects the record-card entry matching HSR game ID `6`, the requested game
+UID and the region. Nickname, level and the region label come from that entry;
+personal icons come from the index. The game's card banner is not used as the
+player's phone background. Empty or missing personal URLs become `None`.
+
+Light-cone paths require the shared asset metadata, loaded lazily for profiles
+with equipped cones. `AssetPolicy.STRICT` raises for missing required mappings;
+`BEST_EFFORT` keeps known fields, makes unavailable metadata fields nullable and
+records issues. The cone's path is independent of the character's path.
+
+## Enka profiles
+
+`EnkaHSRClient.fetch_profile(uid)` returns `EnkaProfile` with the same `player`,
+UID, TTL, region, scope and metadata as `fetch_characters`. Its `characters`
+contain compact entries instead of calculated builds. Enka's roster contains
+public featured characters rather than the entire owned roster.
+
+Both providers use `CharacterSummary` fields `id`, `icon`, `rarity`, `path`,
+`element`, `level`, `name` and `light_cone`. A cone summary has `name`, `rarity`,
+`path`, `icon` and `level`. `light_cone` is `None` when unequipped. Field names
+match the detailed models; IDs identify exact character forms.
+
+```python
+from hoyo import Hoyo
+
+
+async def select_character(uid: str) -> None:
+    async with Hoyo.EnkaHSR() as client:
+        profile = await client.fetch_profile(uid)
+        for entry in profile.characters:
+            print(entry.id, entry.name)
+        if profile.characters:
+            result = await client.fetch_character(uid, profile.characters[0].id)
+            print(result.character.stats)
+```
+
+## Verification
+
+`EnkaHSRClient.verify_uid(uid)` returns `VerificationResult[Player]`.
+`HSRClient.verify_cookies(uid, private_cookies=owner)` returns
+`VerificationResult[PlayerInfo]`. The latter checks both the record-card role
+and the authenticated index. A public record card alone cannot validate a cookie.
+Neither verification method parses detailed character builds or endgame records.
+
+- Success: `success=True`, `player` is populated.
+- Invalid/missing UID, rejected cookies or mismatched ownership: `success=False`,
+  `player=None`, and `issue` explains the failure.
+- Network failures, rate limits, maintenance, verification challenges and
+  unexpected response schemas raise the corresponding typed error. They are
+  not reported as invalid credentials or an invalid UID.
+
+Verification uses the normal response cache and its TTL. Use a
+[fresh-response cache configuration](../../../reference/caching.md) when a
+new upstream check is needed.
 
 ::: hoyo.games.hsr.models.profile
     options:
-      members: [Profile, Section, EndgameSummary]
+      members: [Info, Profile, EnkaProfile, Section, EndgameSummary]

@@ -7,6 +7,8 @@ Catch `HoyoError` for the SDK boundary or a narrower type from `hoyo.errors`:
 - `AuthenticationError`, `VerificationRequiredError`: the caller must resolve
   the session or verification challenge. The SDK does not automate either.
 - `RecordUnavailableError`: privacy, inaccessible data, or an absent record.
+- `CharacterNotFoundError`: the requested character/form ID is absent from the
+  accessible owner roster or public featured showcase.
 - `RateLimitError`: inspect `retry_after`; `MaintenanceError`: provider maintenance.
 - `TransportError`, `RequestTimeoutError`: network/timeout failure.
 - `ResponseValidationError`: an unexpected envelope, JSON body or data schema.
@@ -16,6 +18,10 @@ HoYoLAB JSON `retcode` is checked even for HTTP 200. In particular, `-10001`
 is kept as an API/signing failure rather than automatically labeled an expired
 cookie. Errors preserve safe provider/endpoint/status/retcode fields, without
 including response bodies, cookie values or target UIDs.
+
+Identity verification methods return `success=False` for an invalid/missing
+UID or rejected/mismatched owner credentials. Operational and schema errors
+still raise; see [HSR verification](../games/hsr/models/profile.md#verification).
 
 Only idempotent GET requests are used. HTTP 429/500/502/503/504 and transient
 transport failures receive bounded retries (two by default). A `Retry-After`

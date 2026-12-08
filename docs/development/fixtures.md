@@ -31,6 +31,8 @@ owner/public responses, current/previous clear periods, all thirteen response
 languages, observed localized name maps and raw Enka builds. The fixture
 manifest records capture provenance. Identifiers, player labels and cosmetic
 owner information are sanitized before writing. Fixture UIDs are synthetic.
+The record-card fixture uses the observed endpoint schema with synthetic roles
+in deliberately misleading game/UID/region order to exercise exact selection.
 
 The HSR asset fixture is a reduced offline metadata subset for the recorded
 roster. Its expected-stat fixture records the independently run enka-py 2.8.0

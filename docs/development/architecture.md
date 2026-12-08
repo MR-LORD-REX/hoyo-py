@@ -2,7 +2,7 @@
 
 `src/hoyo/core` owns credentials/configuration, language handling, transport,
 cache, safe errors and common models. `providers/hoyolab` owns request signing,
-the international record base URL and retcode handling. `games/hsr` owns game
+provider hosts, typed endpoint specifications and retcode handling. `games/hsr` owns game
 regions/enums, clients, response models, parsers and metadata snapshots.
 `_vendor/enka_hsr` holds only the reviewed local model/calculation subset.
 
@@ -18,6 +18,25 @@ unsupported games do not receive placeholder clients or API documentation.
 HSR asset snapshots contain eleven tables, content checksums and source SHAs.
 Provider data is fetched at runtime; the wheel does not ship private fixtures
 or the large metadata cache. HoYoLAB observed icon alternatives stay in memory.
+
+## Endpoint registry and projections
+
+`games/hsr/endpoints.py` records each route's purpose, access category, default
+TTL and implementation status. Account-level routes such as the record card
+belong to `providers/hoyolab/endpoints.py`. The provider transport accepts typed
+endpoint specifications rather than resolving game-specific string paths.
+Observed routes without SDK methods are explicitly marked unimplemented.
+
+Profile, one-character and all-character methods project cached raw responses
+into distinct models. Compact parsers avoid final-stat calculations, and a
+single-character parser selects the exact raw ID before enriching a build.
+`core.models.PlayerInfo` is the common owner identity model; no account ID or
+cookie is included in it. Public HoYoLAB `Info` does not infer player identity
+from an endgame endpoint.
+
+Response caching uses a bounded process-wide default, with a constructor
+override for application-owned caches. Sessions and in-flight request tasks
+retain client ownership. See [response caching](../reference/caching.md).
 
 ## Adding a game
 

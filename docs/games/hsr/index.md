@@ -23,7 +23,10 @@ HSR supports all thirteen languages listed in the
   [detailed character builds](models/characters.md).
 - Calendar methods return separate [events, banners and endgame schedules](models/calendar.md).
 - Public clear methods return [MoC, PF, Shadow, Anomaly and Currency Wars records](models/endgame.md).
-- Profile aggregation returns a [concise profile with explicit section states](models/profile.md).
+- `fetch_info` returns [public counts and endgame section states](models/profile.md).
+- Profiles provide [compact character selection and player identity](models/profile.md),
+  followed by a single detailed character or all detailed characters.
+- Verification methods check an Enka UID or explicit HoYoLAB owner cookies.
 - [Game enums](api/enums.md) describe regions, periods, modes and character properties.
 
 Endgame schedules mean available/upcoming challenge windows, excluding events.

@@ -7,9 +7,13 @@ process-environment pair, then the exact configured `.env` file. Partial pairs
 are rejected rather than mixed between sources. File loading does not mutate
 `os.environ`. Pass `env_file=None` to disable file loading.
 
-Preferred keys are `HOYO_LTOKEN_V2`, `HOYO_LTUID_V2`, `HOYO_GAME_UID`. Legacy
+Preferred keys are `HOYO_LTOKEN_V2`, `HOYO_LTUID_V2`, `HSR_GAME_UID`. Legacy
 `lttoken`/`ltuid` names remain accepted with a deprecation warning. `.env` alone
 still needs a game UID, either from configuration or the constructor.
+
+`HSR_GAME_UID` selects the HSR client's default game account. Cookie keys are
+shared across HoYoLAB games; each game client selects its own UID setting, so
+future clients can use `GENSHIN_GAME_UID` or `ZZZ_GAME_UID` independently.
 
 ```python
 from hoyo import Credentials
@@ -26,9 +30,11 @@ general = Credentials(
 
 Owner methods require a `private_cookies=` argument on every call. A supplied
 `game_uid` in that credential object must match the requested UID. If omitted,
-the upstream service determines whether the pair owns the target. The library
-cannot infer game ownership from `ltuid_v2`. Each game's client reference lists
-which methods require owner access.
+the upstream service determines access. HSR profile, single-character,
+all-character and cookie-verification calls also fetch the record card using
+the cookie account ID internally, then match game ID, game UID and region.
+Callers do not need to provide a separate HoYoLAB account ID. Each game's
+client reference lists which methods require owner access.
 
 ## General and public methods
 

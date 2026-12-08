@@ -7,7 +7,13 @@ response. Public record methods require a target UID.
 Return families:
 
 - `fetch_notes` returns [Notes](../models/progress.md).
-- `fetch_showcase` returns [OwnedShowcase](../models/characters.md).
+- `fetch_characters` returns all detailed [OwnedCharacters](../models/characters.md).
+- `fetch_character` returns one detailed [OwnedCharacter](../models/characters.md).
+- `fetch_profile` returns [Profile](../models/profile.md), including all owned
+  compact characters. These three methods require explicit owner cookies and
+  match the record-card role by HSR game ID, game UID and region.
+- `verify_cookies` returns a [verification result](../models/profile.md#verification)
+  with player identity and personal icons.
 - `fetch_achievements` and `fetch_exploration` return
   [owner progress](../models/progress.md).
 - `fetch_calendar`, `fetch_events`, `fetch_banners`, `fetch_endgames` return
@@ -15,10 +21,12 @@ Return families:
 - `fetch_moc`, `fetch_pf`, `fetch_shadow` return
   [EndgameRecord](../models/endgame.md).
 - `fetch_anomaly` returns `AnomalyRecords`; `fetch_cw` returns `CurrencyWars`.
-- `fetch_profile` returns [Profile](../models/profile.md).
+- `fetch_info` returns public [Info](../models/profile.md): overview, icons and
+  endgame summaries, without a player nickname or level.
 
-Compatibility spellings `fetch_MOC`, `fetch_PF`, `fetch_CW` alias the lowercase
-methods. Prefer lowercase in new code. `Schedule.CURRENT` is `"1"` and
+Descriptive names `fetch_memory_of_chaos`, `fetch_pure_fiction` and
+`fetch_currency_war` share the contracts of `fetch_moc`, `fetch_pf` and `fetch_cw`.
+`Schedule.CURRENT` is `"1"` and
 `PREVIOUS` is `"2"`; only modes advertising a previous-period selector accept it.
 
 ::: hoyo.games.hsr.client.HSRClient
@@ -27,7 +35,9 @@ methods. Prefer lowercase in new code. `Schedule.CURRENT` is `"1"` and
         - __init__
         - close
         - fetch_notes
-        - fetch_showcase
+        - fetch_characters
+        - fetch_character
+        - verify_cookies
         - fetch_achievements
         - fetch_exploration
         - fetch_calendar
@@ -35,8 +45,12 @@ methods. Prefer lowercase in new code. `Schedule.CURRENT` is `"1"` and
         - fetch_banners
         - fetch_endgames
         - fetch_moc
+        - fetch_memory_of_chaos
         - fetch_pf
+        - fetch_pure_fiction
         - fetch_shadow
         - fetch_anomaly
         - fetch_cw
+        - fetch_currency_war
+        - fetch_info
         - fetch_profile

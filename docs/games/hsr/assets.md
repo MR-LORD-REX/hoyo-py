@@ -59,10 +59,10 @@ from hoyo import AssetStore, Credentials, Hoyo
 async def compare(general: Credentials, owner: Credentials) -> None:
     assets = AssetStore.from_directory("path/to/existing/hsr/assets")
     async with Hoyo.HSR(general, asset_store=assets) as hoyolab:
-        owned = await hoyolab.fetch_showcase("800000001", private_cookies=owner)
+        owned = await hoyolab.fetch_characters("800000001", private_cookies=owner)
         print(owned.characters[0].relics[0].icon_sources.preferred_url)
     async with Hoyo.EnkaHSR(asset_store=assets) as enka:
-        public = await enka.fetch_showcase("800000002")
+        public = await enka.fetch_characters("800000002")
         print(public.characters[0].relics[0].icon_sources)
 ```
 

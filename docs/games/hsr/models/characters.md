@@ -4,8 +4,15 @@ Import shared build types from `hoyo.games.hsr.models.character`. The models and
 Enka calculations were copied from enka-py 2.8.0 and adapted locally under GPL;
 they do not import the installed upstream package at runtime.
 
-`OwnedShowcase.characters` contains all detailed characters returned for the
-authenticated owner. `EnkaShowcase.characters` contains public featured builds.
+`OwnedCharacters.characters` contains all detailed characters returned for the
+authenticated owner. `EnkaCharacters.characters` contains public featured builds.
+Both responses include player information. `OwnedCharacter` and `EnkaCharacter`
+replace the list with one `character` field. Request an exact `id` from a
+[compact profile](profile.md); an absent ID raises `CharacterNotFoundError`.
+Only the selected build is parsed, so an unrelated character's missing metadata
+does not prevent fetching a known selected character.
+
+`light_cone` may be `None` in both detailed and compact models when unequipped.
 `provider`, `issues`, and `missing_fields` explain differences. Unknown upstream
 additions remain available in `model_extra`. Models support `model_dump_json()`
 and `model_validate_json()` round trips; computed values are recalculated.
@@ -24,18 +31,38 @@ isolated stat block: these use `None`/`stats_available=False`, and `max_level`
 is `None` when ascension is unknown. Relic `reported_roll_counts` preserves
 native counts, without inventing exact sub-affix IDs or step sizes.
 
-Relic slots 1?6 are head, hands, body, feet, planar sphere and link rope.
+Native light-cone paths are filled when an already loaded `AssetStore` contains
+the cone's metadata. Otherwise, `Path.NONE` and `missing_fields` mark the missing
+path; the equipped `light_cone` object still exists. Native relic `set_id` and
+`set_name` currently remain unpopulated even when their metadata is available.
+
+HoYoLAB's final property list can omit damage bonuses for other elements.
+An absent `character.stats` key does not establish a zero bonus; relic sets
+can contribute bonuses outside the character's element. Native display values
+also cannot recover the exact fractional totals calculated from Enka inputs.
+
+Relic slots 1 to 6 are head, hands, body, feet, planar sphere and link rope.
 Prefer `RelicType.PLANAR_SPHERE` and `LINK_ROPE`; historical upstream aliases
 `ROPE`/`ORBIT` retain their numeric values for compatibility.
 
 Native traces preserve activation/stages and eidolon boosts. Memosprite details,
 special/series skills and enhancement IDs remain typed/preserved separately;
 they are not silently folded into conventional trace/stat calculations.
+Use `trace.skill_stages` for native localized names and descriptions; flat
+trace labels and `max_level` currently remain unpopulated. Extra native
+eidolons are preserved in `extra_eidolons` and are not also mapped into
+`affinitive_eidolons`. Native `is_assist=False` is a model default rather than
+an observed support-character flag. The `missing_fields` list tracks selected
+enrichment gaps and is not an exhaustive list of these provider differences.
 See [image variants](../assets.md) before selecting artwork.
 
-::: hoyo.games.hsr.models.showcase
+::: hoyo.games.hsr.models.characters
     options:
-      members: [OwnedShowcase, EnkaShowcase]
+      members: [OwnedCharacters, OwnedCharacter, EnkaCharacters, EnkaCharacter]
+
+::: hoyo.games.hsr.models.character.CharacterSummary
+
+::: hoyo.games.hsr.models.character.LightConeSummary
 
 ::: hoyo.games.hsr.models.character.Character
 

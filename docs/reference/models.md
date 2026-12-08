@@ -14,6 +14,10 @@ The frozen Credentials model instead forbids unexpected fields.
 
 ::: hoyo.core.models.ResponseMeta
 
+::: hoyo.core.models.PlayerInfo
+
+::: hoyo.core.models.VerificationResult
+
 ::: hoyo.core.models.Issue
 
 ::: hoyo.core.models.IconSources

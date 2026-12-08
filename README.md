@@ -21,7 +21,7 @@ from hoyo import Hoyo
 
 async def main() -> None:
     async with Hoyo.EnkaHSR() as client:
-        showcase = await client.fetch_showcase("800000002")
+        showcase = await client.fetch_characters("800000002")
         print([character.name for character in showcase.characters])
 
 
