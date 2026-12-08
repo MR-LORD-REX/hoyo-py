@@ -25,3 +25,6 @@ test.py
 .package-build.log
 test.py
 plan.md
+
+*_showcase.json
+showcase.json
