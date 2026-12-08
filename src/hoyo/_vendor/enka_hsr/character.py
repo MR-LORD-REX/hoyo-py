@@ -12,16 +12,25 @@ __all__ = ("Character", "LightCone", "Relic", "RelicSubAffix", "Stat", "Trace")
 
 
 class Trace(Model):
-    """Represents a character's trace (skill).
+    """Character trace, skill, or stat node enriched with localized asset data.
 
     Attributes:
-        id: The trace's ID.
-        level: The trace's level.
-        boosted: Whether the trace's level is boosted by an activated eidolon's effect.
-        icon: The trace's icon.
-        max_level: The trace's maximum level.
-        anchor: The trace's anchor.
-        type: The trace's type.
+        id: Upstream skill-tree point identifier.
+        level: Current trace level, including any eidolon level boost.
+        boosted: Whether an unlocked eidolon raises the displayed trace level.
+        icon_sources: Matching trace icon URLs from HoYoLAB or Enka, when known.
+        icon: Preferred or enriched trace icon URL.
+        max_level: Maximum level from the local game metadata, if resolved.
+        is_activated: Whether the node is active when the provider reports it.
+        skill_stages: Raw per-level skill values from metadata; values are not normalized.
+        anchor: Layout anchor used to position the trace in the skill tree.
+        type: Trace category, or UNKNOWN when the provider value is unrecognized.
+        name: Localized trace name, if metadata is available.
+        description: Localized full trace description, if available.
+        short_description: Localized short trace description, if available.
+        type_description: Localized label for the trace category, if available.
+        effect: Effect text supplied by trace metadata.
+        tag: Trace tag supplied by metadata, if present.
     """
 
     model_config = ConfigDict(populate_by_name=True, extra="allow", hide_input_in_errors=True)
@@ -48,13 +57,21 @@ class Trace(Model):
 
 
 class Stat(Model):
-    """Represents a HSR stat.
+    """Character, light-cone, relic, or trace stat with normalized numeric value.
 
     Attributes:
-        type: The type of the stat.
-        value: The value of the stat.
-        name: The name of the stat.
-        icon: The icon of the stat.
+        type: Known StatType or the original provider key for an unknown property.
+        percentage: Explicit percentage marker, or None when inferred from the stat type.
+        raw_value: Original localized display text when supplied by HoYoLAB.
+        property_id: Numeric HoYoLAB property identifier, when supplied.
+        base_value: Parsed native base value when the provider exposes it.
+        added_value: Parsed native added value when the provider exposes it.
+        value: Numeric stat value; percentage stats are stored as ratios such as 0.1 for 10 percent.
+        name: Localized stat label, if metadata is available.
+        icon_sources: Matching stat icon URLs from HoYoLAB or Enka, when known.
+        icon: Preferred or enriched stat icon URL.
+        is_percentage: Whether the value represents a percentage, from the explicit marker or type.
+        formatted_value: Display-ready text using the model's percentage and precision rules.
     """
 
     model_config = ConfigDict(populate_by_name=True, extra="allow", hide_input_in_errors=True)
@@ -101,7 +118,14 @@ class Stat(Model):
 
 
 class NativeProperty(Model):
-    """A native servant property preserving displayed precision and ID."""
+    """Native HoYoLAB servant property with values preserved as displayed text.
+
+    Attributes:
+        property_type: Numeric upstream property identifier.
+        base: Provider-formatted base value, if supplied.
+        add: Provider-formatted added value, if supplied.
+        final: Provider-formatted final value, if supplied.
+    """
 
     model_config = ConfigDict(extra="allow", hide_input_in_errors=True)
     property_type: int
@@ -111,7 +135,15 @@ class NativeProperty(Model):
 
 
 class NativeSkill(Model):
-    """A native special/servant skill; unreported fields remain None."""
+    """Native HoYoLAB special skill or servant skill entry.
+
+    Attributes:
+        point_id: Upstream skill or trace identifier, if supplied.
+        point_type: Raw upstream point type code; it is not mapped to TraceType here.
+        level: Skill level, if returned.
+        item_url: Skill icon URL, if supplied.
+        is_activated: Activation state, if supplied.
+    """
 
     model_config = ConfigDict(extra="allow", hide_input_in_errors=True)
     point_id: str | None = None
@@ -122,7 +154,16 @@ class NativeSkill(Model):
 
 
 class ServantDetail(Model):
-    """Typed HoYoLAB memosprite information, without inventing hidden values."""
+    """Native HoYoLAB memosprite or servant details.
+
+    Attributes:
+        id: Upstream servant identifier.
+        name: Localized servant name.
+        icon: Servant image URL.
+        properties: Native displayed properties, retaining their source text.
+        skills: Native servant skills included in the response.
+        is_health_secret: Health-visibility flag as returned by HoYoLAB.
+    """
 
     model_config = ConfigDict(populate_by_name=True, extra="allow", hide_input_in_errors=True)
     id: int = Field(alias="servant_id")
@@ -134,18 +175,22 @@ class ServantDetail(Model):
 
 
 class LightCone(Model):
-    """Represents a light cone (weapon.)
+    """Equipped light cone and its provider or metadata-derived stats.
 
     Attributes:
-        id: The light cone's ID.
-        level: The light cone's level.
-        ascension: The light cone's ascension level.
-        superimpose: The light cone's superimpose level.
-        name: The name of the light cone.
-        stats: The stats of the light cone.
-        rarity: The rarity of the light cone.
-        icon: The icon of the light cone.
-        path: The light cone's path.
+        id: Upstream light-cone identifier.
+        level: Current light-cone level.
+        ascension: Promotion phase from zero through six, or None if unresolved.
+        ascension_inferred: Whether the phase was inferred rather than reported by Enka.
+        superimpose: Superimposition rank from one through five.
+        name: Localized light-cone name after enrichment.
+        stats: Light-cone stat entries; native detailed responses may contain calculated base stats.
+        icon: LightConeIcon URL builder for this light cone identifier.
+        rarity: Light-cone rarity when known.
+        path: Light-cone Path; Path.NONE or a raw string can signal unresolved metadata.
+        icon_sources: Matching image URLs from HoYoLAB or Enka, when known.
+        stats_available: Whether the parser resolved the light-cone stat block.
+        max_level: Maximum level implied by the known ascension phase, or None if unresolved.
     """
 
     model_config = ConfigDict(
@@ -193,12 +238,12 @@ class LightCone(Model):
 
 
 class RelicSubAffix(Model):
-    """Represents a relic's sub-stat information.
+    """Raw roll metadata for one relic sub-affix.
 
     Attributes:
-        id: The ID of the sub-stat.
-        cnt: The count of the sub-stat.
-        step: The step of the sub-stat.
+        id: Upstream affix identifier.
+        cnt: Number of rolls reported for this affix.
+        step: Upstream affix step value, if supplied.
     """
 
     model_config = ConfigDict(populate_by_name=True, extra="allow", hide_input_in_errors=True)
@@ -209,19 +254,24 @@ class RelicSubAffix(Model):
 
 
 class Relic(Model):
-    """Represents a relic in HSR.
+    """Equipped HSR relic with provider properties and optional asset enrichment.
 
     Attributes:
-        id: The relic's ID.
-        level: The relic's level.
-        type: The relic's type.
-        main_affix_id: The ID of the main affix.
-        set_name: The name of the relic set.
-        set_id: The ID of the relic set.
-        stats: The stats of the relic.
-        sub_affix_list: List of sub-stat information for the relic.
-        icon: The icon of the relic.
-        rarity: The rarity of the relic.
+        id: Upstream relic item identifier.
+        level: Current relic level.
+        type: Relic slot, represented by RelicType.
+        main_affix_id: Main affix identifier when supplied.
+        stats: Stat entries, with the main stat first when present.
+        sub_affix_list: Raw sub-affix roll metadata from Enka, when available.
+        icon_sources: Matching relic icon URLs from HoYoLAB or Enka, when known.
+        icon: Preferred or enriched relic icon URL.
+        rarity: Relic rarity when known.
+        set_id: Relic set identifier when resolved; zero is the default placeholder.
+        set_name: Localized set name when resolved; an empty string is the default placeholder.
+        name: Provider-supplied localized relic item name, when available.
+        reported_roll_counts: HoYoLAB sub-stat roll counts in provider order; these do not infer roll sizes.
+        main_stat: First stat entry, or None when no stat entries exist.
+        sub_stats: Stat entries after the first item.
     """
 
     model_config = ConfigDict(populate_by_name=True, extra="allow", hide_input_in_errors=True)
@@ -270,12 +320,15 @@ class Relic(Model):
 
 
 class Eidolon(Model):
-    """Represents a character's eidolon.
+    """One standard or additional eidolon entry for a character.
 
     Attributes:
-        id: The eidolon's ID.
-        icon: The eidolon's icon.
-        unlocked: Whether the eidolon is unlocked.
+        id: Upstream eidolon identifier.
+        icon: Eidolon image URL.
+        unlocked: Whether this eidolon is marked as unlocked.
+        icon_sources: Matching image URLs from HoYoLAB or Enka, when known.
+        name: Localized eidolon name, if metadata provides one.
+        description: Localized eidolon description, if metadata provides one.
     """
 
     model_config = ConfigDict(populate_by_name=True, extra="allow", hide_input_in_errors=True)
@@ -289,27 +342,41 @@ class Eidolon(Model):
 
 
 class Character(Model):
-    """Represents a character in HSR.
+    """Detailed HSR character build normalized from HoYoLAB or Enka.
+
+    In best-effort parsing, inspect missing_fields and issues before relying on fields
+    that require metadata enrichment.
 
     Attributes:
-        level: The character's level.
-        ascension: The character's ascension level.
-        id: The character's ID.
-        traces: List of the character's traces (skills).
-        light_cone: The character's light cone (weapon).
-        relics: List of the character's relics.
-        eidolons: List of the character's eidolons.
-        eidolons_unlocked: The number of unlocked eidolons.
-        affinitive_eidolons: List of the character's unlocked affinitive eidolons,
-            added in game version 4.7
-        is_assist: Whether the character is an assist character.
-        icon: The character's icon.
-        name: The character's name.
-        rarity: The character's rarity.
-        element: The character's element (type.)
-        path: The character's path.
-        stats: The character's stats.
-        enhanced: Whether the character's traces are enhanced.
+        level: Current character level.
+        ascension: Promotion phase from zero through six, or None if unresolved.
+        ascension_inferred: Whether the phase was inferred from level or native base stats.
+        id: Exact character or character-form identifier.
+        traces: Character trace and skill-tree entries.
+        light_cone: Equipped light cone, or None when the character has no cone.
+        relics: Equipped relics and their reported stats.
+        eidolons: Standard eidolon entries with unlock state.
+        eidolons_unlocked: Number of standard eidolon ranks unlocked.
+        affinitive_eidolons: Additional eidolon entries supplied by the provider.
+        is_assist: Whether the provider marks this entry as an assist character.
+        icon: CharacterIcon URL builder for the exact character form.
+        name: Localized character name after enrichment.
+        rarity: Character rarity when known.
+        element: Character Element when known.
+        path: Character Path when known.
+        stats: Final stat mapping keyed by StatType or an unknown provider key.
+        enhanced: Whether HoYoLAB reports an active enhanced form for this entry.
+        enhancement_id: Current enhanced-form identifier, when reported by HoYoLAB.
+        servant_detail: Memosprite or servant details, when returned by HoYoLAB.
+        special_skills: Native special skill entries, when returned.
+        series_skill: Native series skill entries, when returned.
+        extra_eidolons: Native additional eidolon entries, when returned.
+        max_level: Level cap implied by ascension, or None if ascension is unknown.
+        highest_dmg_bonus_stat: Highest returned elemental damage bonus; ties favor the character element.
+        provider: Source used to normalize this build: hoyolab or enka.
+        icons: Image variants indexed by parser-defined labels.
+        missing_fields: Names of data fields or enrichments that could not be resolved.
+        issues: Safe explanations for partial data or enrichment gaps.
     """
 
     model_config = ConfigDict(

@@ -13,7 +13,15 @@ SectionData = TypeVar("SectionData")
 
 
 class Section(Model, Generic[SectionData]):
-    """A successful, empty, inaccessible, or failed profile section."""
+    """Availability wrapper for one optional profile section.
+
+    A section can report no play or provider failure without turning missing data into zeroes.
+
+    Attributes:
+        status: Whether data is available, not played, inaccessible, or failed.
+        data: Typed section data when available; otherwise None.
+        issue: Safe explanation for an unavailable or failed section, if present.
+    """
 
     status: Literal["available", "not_played", "unavailable", "failed"]
     data: SectionData | None = None
@@ -21,7 +29,17 @@ class Section(Model, Generic[SectionData]):
 
 
 class EndgameSummary(Model):
-    """Period-specific clear summary, not a claimed lifetime maximum."""
+    """Period-specific clear summary, not a claimed lifetime maximum.
+
+    Attributes:
+        stars: Stars earned in the selected period.
+        extra_stars: Additional mode-specific stars reported for the period.
+        best_floor: Provider label for the best cleared floor or stage.
+        best_floor_id: Identifier of that floor or stage, when supplied.
+        battles: Number of battles reported for the selected period.
+        schedule: Whether the summary is for the current or previous schedule.
+        schedule_id: Upstream schedule identifier, when supplied.
+    """
 
     stars: int
     extra_stars: int
@@ -33,7 +51,24 @@ class EndgameSummary(Model):
 
 
 class Info(Model):
-    """Public player identity, overview and mode summaries."""
+    """Public HoYoLAB player identity, overview, and endgame summaries.
+
+    The profile image fields repeat the corresponding URLs on player for convenience.
+
+    Attributes:
+        meta: Provider, language, normalization time, and known response issues.
+        uid: Target HSR game UID.
+        region: Server identifier selected for this target.
+        player: Player identity and personal artwork resolved by HoYoLAB.
+        profile_icon: Player profile icon URL, or None if unavailable.
+        background_image: Player profile background URL, or None if unavailable.
+        overview: Public account counts and progress labels.
+        moc: Memory of Chaos summary and availability state.
+        pure_fiction: Pure Fiction summary and availability state.
+        shadow: Apocalyptic Shadow summary and availability state.
+        anomaly: Anomaly Arbitration summary and availability state.
+        currency_wars: Currency Wars brief and availability state.
+    """
 
     meta: ResponseMeta
     uid: str
@@ -50,12 +85,20 @@ class Info(Model):
 
 
 class Profile(Info):
-    """Owner info plus a verified player identity and the entire compact owned roster."""
+    """Owner profile containing all Info fields and the compact owned roster.
+
+    Attributes:
+        characters: Compact entries for characters in the owner roster, not detailed builds.
+    """
 
     characters: list[CharacterSummary]
 
 
 class EnkaProfile(EnkaResponse):
-    """Public Enka player and compact featured characters, without calculated builds."""
+    """Public Enka profile with the shared showcase envelope and compact character entries.
+
+    Attributes:
+        characters: Compact entries for featured characters, not the full owned roster.
+    """
 
     characters: list[CharacterSummary]

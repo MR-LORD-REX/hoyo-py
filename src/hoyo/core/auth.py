@@ -30,6 +30,11 @@ class Credentials(BaseModel):
 
     ``game_uid`` is metadata, not a cookie. The account ID and game UID differ.
     Secrets remain masked in representations and Pydantic JSON serialization.
+
+    Attributes:
+        ltoken_v2: HoYoLAB authentication cookie, stored as a masked secret.
+        ltuid_v2: HoYoLAB account identifier cookie, stored as a masked secret.
+        game_uid: Optional asserted HSR game UID owned by this cookie account.
     """
 
     model_config = ConfigDict(frozen=True, extra="forbid", hide_input_in_errors=True)

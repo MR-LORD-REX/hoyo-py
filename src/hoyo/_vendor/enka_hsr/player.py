@@ -4,16 +4,17 @@ __all__ = ("Player", "PlayerStats")
 
 
 class PlayerStats(BaseModel):
-    """Represents the statistics of a HSR player.
+    """Collection and challenge values included in an Enka player profile.
 
     Attributes:
-        achievement_count: The number of achievements the player has.
-        light_cone_count: The number of light cones the player has.
-        character_count: The number of characters the player has.
-        max_simulated_universe_world: The maximum world completed in the simulated universe.
-        book_count: The number of books the player has, added in game version 2.2
-        relic_count: The number of relics the player has, added in game version 2.2
-        music_count: The number of music tracks the player has, added in game version 2.2
+        achievement_count: Number of achievements reported for the profile.
+        light_cone_count: Number of light cones reported for the profile.
+        character_count: Number of characters reported for the profile.
+        max_simulated_universe_world: Highest Simulated Universe world the player has unlocked
+            (the maximum unlocked challenge; this value is a world, not a score).
+        book_count: Number of readable books, when the profile includes this field.
+        relic_count: Number of relics, when the profile includes this field.
+        music_count: Number of music tracks, when the profile includes this field.
     """
 
     model_config = ConfigDict(populate_by_name=True, hide_input_in_errors=True)
@@ -30,18 +31,19 @@ class PlayerStats(BaseModel):
 
 
 class Player(BaseModel):
-    """Represents a HSR player.
+    """Public Enka player profile and profile-card data.
 
     Attributes:
-        nickname: The player's nickname.
-        signature: The player's signature.
-        uid: The player's UID.
-        level: The player's level.
-        equilibrium_level: The player's equilibrium level.
-        friend_count: The number of friends the player has.
-        stats: The player's statistics.
-        personal_card_id: The ID of the player's personal card.
-        birthday: The player's birthday in MMDD format (e.g. 229 is Feb 29), None if not set.
+        nickname: In-game player nickname.
+        signature: Player profile signature; defaults to an empty string when absent.
+        uid: HSR game UID returned by Enka.
+        level: Trailblaze level.
+        equilibrium_level: Equilibrium level, defaulting to zero when omitted.
+        friend_count: Friend count reported by Enka, defaulting to zero when omitted.
+        stats: Public collection counts and challenge values.
+        personal_card_id: Personal profile card identifier, if set.
+        birthday: Month-and-day value encoded by the provider, or None if unset.
+        icon: Resolved player icon URL; empty when icon metadata is unavailable in best-effort mode.
     """
 
     model_config = ConfigDict(populate_by_name=True, hide_input_in_errors=True)

@@ -5,10 +5,13 @@ from pydantic import BaseModel, computed_field
 
 
 class CharacterIcon(BaseModel):
-    """Represents a HSR character icon.
+    """URL builder for common artwork variants of an HSR character.
 
     Attributes:
-        character_id: The character's ID.
+        character_id: Exact character or character-form identifier used in the image URLs.
+        round: Enka round portrait URL.
+        gacha: Enka gacha splash-art URL.
+        card: Project Yatta card portrait URL.
     """
 
     character_id: int
@@ -43,10 +46,12 @@ class CharacterIcon(BaseModel):
 
 
 class LightConeIcon(BaseModel):
-    """Represents a HSR light cone icon.
+    """URL builder for common artwork variants of an HSR light cone.
 
     Attributes:
-        light_cone_id: The light cone's ID.
+        light_cone_id: Upstream light-cone identifier used in the image URLs.
+        image: Enka light-cone artwork URL.
+        item: Project Yatta light-cone item icon URL.
     """
 
     light_cone_id: int

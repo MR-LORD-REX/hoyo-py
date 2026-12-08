@@ -8,7 +8,14 @@ from ....core.models import Model, ResponseMeta
 
 
 class Expedition(Model):
-    """An assignment and its remaining duration in seconds."""
+    """One active or completed assignment in the owner's notes.
+
+    Attributes:
+        name: Localized name of the expedition or assignment.
+        status: Provider status label for this assignment.
+        remaining: Time until the assignment completes, as a timedelta.
+        avatars: Character names or identifiers assigned to the expedition.
+    """
 
     name: str = ""
     status: str = ""
@@ -17,7 +24,38 @@ class Expedition(Model):
 
 
 class Notes(Model):
-    """Private real-time stamina, assignments, training, and weekly counters."""
+    """Owner-only real-time stamina, assignments, training, and activity counters.
+
+    Durations use timedelta; observed_at is the provider timestamp for this snapshot.
+
+    Attributes:
+        meta: Provider, language, normalization time, and known response issues.
+        stamina: Current spendable Trailblaze Power.
+        max_stamina: Current stamina cap reported by the provider.
+        stamina_recovery: Time until stamina is expected to reach its current cap.
+        stamina_full_at: Provider timestamp when stamina is expected to reach its cap.
+        reserved_stamina: Current reserve Trailblaze Power.
+        reserve_full: Whether the reserve stamina store is full.
+        active_expeditions: Number of accepted expeditions currently running.
+        max_expeditions: Maximum simultaneous expeditions reported by the provider.
+        expeditions: Per-expedition status, remaining time, and assigned characters.
+        training_score: Current daily training score.
+        max_training_score: Daily training score cap.
+        universe_score: Current Simulated Universe weekly score.
+        max_universe_score: Simulated Universe weekly score cap.
+        echo_of_war_remaining: Echo of War weekly count reported as available.
+        echo_of_war_limit: Echo of War weekly count limit.
+        divergent_universe_unlocked: Whether the Divergent Universe weekly activity is unlocked.
+        divergent_universe_score: Current Divergent Universe weekly score.
+        max_divergent_universe_score: Divergent Universe weekly score cap.
+        divergent_universe_exp_full: Whether the Divergent Universe weekly experience is full.
+        currency_wars_score: Current Currency Wars weekly score.
+        max_currency_wars_score: Currency Wars weekly score cap.
+        period_score: Current weekly score for Currency Wars or Divergent Universe, depending on
+            the activity represented by the provider payload.
+        period_max_score: Highest score unlocked for the corresponding weekly activity.
+        observed_at: UTC time when HoYoLAB observed this notes snapshot.
+    """
 
     meta: ResponseMeta
     stamina: int = Field(alias="current_stamina")

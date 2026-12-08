@@ -41,7 +41,15 @@ SOURCES: dict[str, tuple[str, str, str]] = {
 
 
 class AssetUpdateResult(Model):
-    """Successful asset update provenance, not private player data."""
+    """Provenance for a successfully downloaded HSR metadata snapshot.
+
+    Attributes:
+        version: Short content version derived from the source repository revisions.
+        files: Number of metadata tables included in the snapshot.
+        path: Filesystem path of the committed snapshot file.
+        updated_at: UTC time the snapshot was downloaded and committed.
+        revisions: Source repository names mapped to the pinned commit SHA values.
+    """
 
     version: str
     files: int
