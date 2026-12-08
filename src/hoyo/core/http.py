@@ -14,6 +14,7 @@ from typing import Any
 
 import aiohttp
 
+from ..version import __version__
 from .cache import Cache, default_cache
 from .errors import (
     APIError,
@@ -25,7 +26,6 @@ from .errors import (
     ResponseValidationError,
     TransportError,
 )
-from ..version import __version__
 
 logger = logging.getLogger("hoyo.http")
 
