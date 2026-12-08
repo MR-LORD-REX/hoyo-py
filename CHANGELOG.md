@@ -4,7 +4,7 @@ Release changes are listed here and linked from each GitHub release.
 
 ## Unreleased
 
-## 0.1.0a1 - 2026-12-08
+## 0.1.0a2 - 2026-12-08
 
 First alpha release of `hoyo-py`.
 
