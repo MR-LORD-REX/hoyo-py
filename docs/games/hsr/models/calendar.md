@@ -11,6 +11,11 @@ inferred from an empty list.
 `EndgameSchedules.available` and `.upcoming` evaluate windows against the
 provider's `server_time`. Unix times are aware UTC `datetime` values.
 
+Use `server_time` as the provider clock for classifying a schedule. Do not
+replace it with the local machine clock when deciding whether a window is
+available or upcoming. `ResponseMeta.fetched_at` only identifies when the local
+model was constructed and may reflect a cached payload.
+
 ::: hoyo.games.hsr.models.calendar
     options:
       members:

@@ -19,7 +19,8 @@ and `model_validate_json()` round trips; computed values are recalculated.
 
 ## Precision and equipment
 
-`character.stats` maps `StatType` to `Stat`; percentage values are ratios.
+`character.stats` maps `StatType` to `Stat`; percentage values are ratios (for
+example, `0.1` represents 10%).
 Native `raw_value`, `base_value` and `added_value` preserve displayed precision.
 Enka calculations use the pinned metadata/calculation subset. A native build
 does not pretend rounded display values have Enka calculation precision.

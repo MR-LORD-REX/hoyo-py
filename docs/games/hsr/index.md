@@ -19,6 +19,7 @@ Read the shared [authentication guide](../../guides/authentication.md), then
 check [HSR region rules](regions.md) and [assets/image variants](assets.md).
 HSR supports all thirteen languages listed in the
 [language guide](../../guides/localization.md).
+For an operational coverage summary, see the [HSR support matrix](support.md).
 
 ## Public methods and return models
 

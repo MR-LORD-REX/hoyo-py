@@ -18,7 +18,24 @@ perform a deliberate live smoke run with valid credentials when needed. Keep
 private output out of CI. HTTP 200 does not establish API success, and a missing
 record must not be interpreted as a zero clear.
 
+For production consumers, review the [HSR support matrix](../games/hsr/support.md)
+and [production deployment guide](../guides/production.md) before upgrading.
+Confirm endpoint coverage, region restrictions, cache/freshness assumptions,
+asset revisions and the documented retry/error behavior. Keep a rollback target
+for the last known-good package and asset snapshot.
+
 The PyPI distribution name is `hoyo-py`; the Python import remains `hoyo`.
 The first alpha release is `0.1.0a2`; PyPI publication is planned and backward
 compatibility is not yet promised. Broader roster/region coverage and ongoing
 upstream monitoring remain part of production qualification.
+
+Until a stable release policy is published, treat model fields, aliases,
+provider routing and undocumented upstream values as changeable. Pin versions
+in applications and use the changelog to review breaking changes rather than
+assuming semantic-versioning guarantees.
+
+The package declares Python 3.11 or newer; CI currently validates Python 3.11,
+3.12 and 3.13. Runtime dependency ranges are `aiohttp` 3.x, `pydantic` 2.x,
+`python-dotenv` 1.x and `platformdirs` 4.x, within the lower bounds in
+`pyproject.toml`. These ranges describe installation compatibility, not a
+promise that every version combination has been independently exercised.

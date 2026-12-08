@@ -50,6 +50,7 @@ nav:
       - Authentication: guides/authentication.md
       - Languages and names: guides/localization.md
       - Errors, logging and lifecycle: guides/errors.md
+      - Production deployment: guides/production.md
   - Shared reference:
       - Configuration: reference/core.md
       - Response metadata: reference/models.md
@@ -58,6 +59,7 @@ nav:
       - Supported games: games/index.md
       - "Honkai: Star Rail":
           - Overview: games/hsr/index.md
+          - Support matrix: games/hsr/support.md
           - Regions: games/hsr/regions.md
           - Assets and image variants: games/hsr/assets.md
           - Public methods:
