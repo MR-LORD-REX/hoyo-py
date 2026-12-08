@@ -7,6 +7,9 @@ BASE_URL = RECORD_BASE_URL + "hkrpg/api/"
 ENKA_UID_URL = "https://enka.network/api/hsr/uid/{uid}"
 
 INDEX = HoYoLABEndpoint("index", "Overview, personal icons and compact roster", "public", BASE_URL)
+BASIC_INFO = HoYoLABEndpoint(
+    "role/basicInfo", "Public player nickname, level, region and avatar", "public", BASE_URL
+)
 NOTES = HoYoLABEndpoint("note", "Real-time owner stamina and assignments", "owner", BASE_URL)
 CHARACTERS = HoYoLABEndpoint(
     "avatar/info", "All detailed owner character builds", "owner", BASE_URL, ttl=60
@@ -35,6 +38,7 @@ PERIODIC_ACT = HoYoLABEndpoint(
 
 ENDPOINTS = (
     INDEX,
+    BASIC_INFO,
     NOTES,
     CHARACTERS,
     ACHIEVEMENTS,

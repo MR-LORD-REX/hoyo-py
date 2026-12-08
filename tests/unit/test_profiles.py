@@ -32,7 +32,7 @@ async def test_owner_roster_methods_require_explicit_cookies(client, method):
     client._http.get_json.assert_not_called()
 
 
-async def test_info_contains_icons_but_no_assumed_identity(client):
+async def test_info_uses_public_basic_identity_and_personal_icons(client):
     original = client._http.get_json.side_effect
 
     async def response(*args, **kwargs):
@@ -42,6 +42,8 @@ async def test_info_contains_icons_but_no_assumed_identity(client):
                 cur_head_icon_url="https://example.invalid/avatar.png",
                 phone_background_image_url="https://example.invalid/phone.png",
             )
+        elif kwargs["endpoint"] == "role/basicInfo":
+            raw["data"]["avatar"] = "https://example.invalid/avatar.png"
         return raw
 
     client._http.get_json.side_effect = response
@@ -49,11 +51,85 @@ async def test_info_contains_icons_but_no_assumed_identity(client):
     assert isinstance(info, Info)
     assert info.profile_icon.endswith("avatar.png")
     assert info.background_image.endswith("phone.png")
-    assert not {"nickname", "level", "role", "player"} & info.model_dump().keys()
+    assert info.player.uid == "800000002"
+    assert info.player.nickname == "Public Fixture Player"
+    assert info.player.level == 70
+    assert info.player.region == info.region == "prod_official_asia"
+    assert info.player.profile_icon == info.profile_icon
+    assert info.player.background_image == info.background_image
     assert all(
         call.kwargs["endpoint"] != "getGameRecordCard"
         for call in client._http.get_json.call_args_list
     )
+    basic_call = next(
+        call
+        for call in client._http.get_json.call_args_list
+        if call.kwargs["endpoint"] == "role/basicInfo"
+    )
+    assert basic_call.kwargs["params"] == {
+        "role_id": "800000002",
+        "server": "prod_official_asia",
+    }
+    assert basic_call.kwargs["cookies"] == client._credentials.as_cookies()
+
+
+@pytest.mark.parametrize("avatar", [None, ""])
+async def test_public_basic_info_avatar_falls_back_to_index(client, avatar):
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "role/basicInfo":
+            raw["data"]["avatar"] = avatar
+        elif kwargs["endpoint"] == "index":
+            raw["data"]["cur_head_icon_url"] = "https://example.invalid/index-avatar.png"
+        return raw
+
+    client._http.get_json.side_effect = response
+    info = await client.fetch_info("800000002")
+    assert (
+        info.profile_icon == info.player.profile_icon == "https://example.invalid/index-avatar.png"
+    )
+
+
+@pytest.mark.parametrize(
+    "data",
+    [
+        {},
+        {"nickname": "Player", "region": "prod_official_asia", "level": "invalid"},
+        {"nickname": "Player", "region": "prod_official_usa", "level": 70},
+    ],
+)
+async def test_malformed_public_basic_info_raises_typed_error(client, data):
+    from hoyo.errors import ResponseValidationError
+
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "role/basicInfo":
+            raw["data"] = data
+        return raw
+
+    client._http.get_json.side_effect = response
+    with pytest.raises(ResponseValidationError) as error:
+        await client.fetch_info("800000002")
+    assert error.value.endpoint == "role/basicInfo"
+
+
+async def test_public_basic_info_access_failure_is_not_an_empty_player(client):
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "role/basicInfo":
+            raw = {"retcode": 10104, "message": "Unavailable", "data": None}
+        return raw
+
+    client._http.get_json.side_effect = response
+    with pytest.raises(RecordUnavailableError) as error:
+        await client.fetch_info("800000002")
+    assert error.value.endpoint == "role/basicInfo"
 
 
 async def test_owner_profile_includes_all_owned_compact_entries(client, cookies, load_fixture):
@@ -281,6 +357,7 @@ async def test_owner_cached_flow_and_cookie_isolation(
         assert single.character == all_characters.characters[0]
         assert (await client.verify_cookies("800000001", private_cookies=cookies)).success
         assert counts["getGameRecordCard"] == counts["index"] == counts["avatar/info"] == 1
+        assert counts["role/basicInfo"] == 1
         other = Credentials(
             ltoken_v2="other-owner-token", ltuid_v2="fixture-account", game_uid="800000001"
         )

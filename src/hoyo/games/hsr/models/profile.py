@@ -33,11 +33,12 @@ class EndgameSummary(Model):
 
 
 class Info(Model):
-    """Public overview and mode summaries without an assumed player nickname or level."""
+    """Public player identity, overview and mode summaries."""
 
     meta: ResponseMeta
     uid: str
     region: str
+    player: PlayerInfo
     profile_icon: str | None = None
     background_image: str | None = None
     overview: Overview
@@ -51,7 +52,6 @@ class Info(Model):
 class Profile(Info):
     """Owner info plus a verified player identity and the entire compact owned roster."""
 
-    player: PlayerInfo
     characters: list[CharacterSummary]
 
 

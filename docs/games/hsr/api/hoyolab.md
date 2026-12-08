@@ -21,8 +21,9 @@ Return families:
 - `fetch_moc`, `fetch_pf`, `fetch_shadow` return
   [EndgameRecord](../models/endgame.md).
 - `fetch_anomaly` returns `AnomalyRecords`; `fetch_cw` returns `CurrencyWars`.
-- `fetch_info` returns public [Info](../models/profile.md): overview, icons and
-  endgame summaries, without a player nickname or level.
+- `fetch_info` returns public [Info](../models/profile.md): player nickname,
+  level, personal icons, overview and endgame summaries. General account
+  cookies can query another player's publicly accessible record.
 
 Descriptive names `fetch_memory_of_chaos`, `fetch_pure_fiction` and
 `fetch_currency_war` share the contracts of `fetch_moc`, `fetch_pf` and `fetch_cw`.

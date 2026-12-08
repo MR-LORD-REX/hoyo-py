@@ -2,11 +2,20 @@
 
 ## Public HoYoLAB info
 
-`HSRClient.fetch_info(uid)` returns `Info`: game UID/region, public overview,
-nullable `profile_icon` and `background_image`, and five concise endgame
-sections. It does not expose a player nickname or level. The record index
-supplies the counts, roster and icons; it does not deterministically supply
-those player identity fields.
+`HSRClient.fetch_info(uid)` returns `Info`: game UID/region, `player: PlayerInfo`,
+public overview, nullable `profile_icon` and `background_image`, and five
+concise endgame sections.
+
+The `role/basicInfo` endpoint supplies `player.nickname`, `player.level`,
+`player.region` and the avatar URL. The index supplies counts and the phone
+background, plus an avatar fallback when the basic response has no avatar.
+`player.profile_icon` and `player.background_image` match the corresponding
+top-level fields. Empty personal URLs become `None`; the region display label
+is unavailable in this public response.
+
+Public access uses the configured general account cookies; it does not require
+the target player's private cookies or a HoYoLAB account ID. The upstream
+endpoint still requires login, and unauthenticated requests are rejected.
 
 Endgame sections retain explicit availability:
 
@@ -15,21 +24,20 @@ Endgame sections retain explicit availability:
 - `unavailable`: the endpoint denies access or the record is inaccessible.
 - `failed`: another typed API failure occurred for this section.
 
-Unavailable data is never replaced with a zero-star clear. Core overview,
+Unavailable data is never replaced with a zero-star clear. Core identity/overview,
 authentication and verification-challenge failures raise. `strict=True` raises
 for any mode failure. `schedule` selects current/previous periods only for the
 modes that support them. Use direct record methods for full floors and lineups.
 
-For a public player's identity and record summary, combine Enka and HoYoLAB:
+Fetch public player identity and record summaries together:
 
 ```python
-from hoyo import EnkaHSRClient, HSRClient
+from hoyo import HSRClient
 
 
-async def public_player(hoyolab: HSRClient, enka: EnkaHSRClient, uid: str) -> None:
-    profile = await enka.fetch_profile(uid)
+async def public_player(hoyolab: HSRClient, uid: str) -> None:
     info = await hoyolab.fetch_info(uid)
-    print(profile.player.nickname, profile.player.level, info.overview.achievements)
+    print(info.player.nickname, info.player.level, info.overview.achievements)
 ```
 
 ## Owner profiles

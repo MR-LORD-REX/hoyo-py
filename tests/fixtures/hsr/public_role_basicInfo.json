@@ -1,0 +1,10 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "avatar": "https://example.invalid/public-avatar.png",
+    "nickname": "Public Fixture Player",
+    "region": "prod_official_asia",
+    "level": 70
+  }
+}

@@ -22,6 +22,7 @@ from hoyo import Hoyo, Language
 async def main() -> None:
     async with Hoyo.HSR(lang=Language.ENGLISH) as client:
         info = await client.fetch_info("800000002")
+        print(info.player.nickname, info.player.level)
         if info.moc.data is not None:
             print(info.moc.data.best_floor, info.moc.data.stars)
         for entry in (await client.fetch_endgames()).upcoming:

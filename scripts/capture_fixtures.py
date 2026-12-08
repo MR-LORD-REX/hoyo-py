@@ -94,6 +94,7 @@ async def capture(cookie_file: Path, owner_uid: str, public_uid: str, output: Pa
         for target, uid in (("owner", owner_uid), ("public", public_uid)):
             for endpoint in (
                 "index",
+                "role/basicInfo",
                 "note",
                 "achievement_info",
                 "chest_info",
@@ -103,7 +104,7 @@ async def capture(cookie_file: Path, owner_uid: str, public_uid: str, output: Pa
                 "periodic_act",
             ):
                 extra = {"schedule_type": "1"} if endpoint == "challenge_peak" else {}
-                jobs.append(fetch(f"{target}_{endpoint}", endpoint, uid, **extra))
+                jobs.append(fetch(f"{target}_{endpoint.replace('/', '_')}", endpoint, uid, **extra))
             jobs.append(fetch(f"{target}_avatar_info", "avatar/info", uid, need_wiki="true"))
             for endpoint in ("challenge", "challenge_story", "challenge_boss"):
                 for period in ("1", "2"):

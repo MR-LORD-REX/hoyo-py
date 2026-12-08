@@ -1,0 +1,10 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "avatar": "",
+    "nickname": "Fixture Player",
+    "region": "prod_official_asia",
+    "level": 70
+  }
+}

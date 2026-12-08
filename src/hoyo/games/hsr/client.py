@@ -622,7 +622,7 @@ class HSRClient:
         private_cookies: CookieInput | None = None,
         server: Server | str | None = None,
     ) -> Info:
-        """Compose public counts and concise mode summaries with explicit partial states.
+        """Compose public identity, counts and concise mode summaries with partial states.
 
         Args:
             uid: Required target UID.
@@ -631,17 +631,37 @@ class HSRClient:
             private_cookies: Optional authentication override.
             server: Optional target region.
         Returns:
-            Info with icons and independent typed sections; excludes nickname/player level.
+            Info with PlayerInfo, personal icons and independent typed endgame sections.
         Raises:
-            APIError: Core overview/authentication failure, or a section failure in strict mode.
+            APIError: Core identity/overview failure, or a section failure in strict mode.
         """
         identity = self._identity(uid, private_cookies, server)
-        overview_data = await self._api.fetch(routes.INDEX, identity)
+        overview_data, basic_data = await asyncio.gather(
+            self._api.fetch(routes.INDEX, identity),
+            self._api.fetch(routes.BASIC_INFO, identity),
+        )
         try:
             overview = Overview.model_validate(overview_data["stats"])
         except (ValidationError, KeyError, TypeError):
             raise ResponseValidationError(
                 "Unsupported public overview response.", endpoint=routes.INDEX.path
+            ) from None
+        try:
+            player = PlayerInfo(
+                uid=identity.uid,
+                nickname=basic_data["nickname"] or None,
+                level=basic_data["level"],
+                region=basic_data["region"],
+                profile_icon=basic_data.get("avatar")
+                or overview_data.get("cur_head_icon_url")
+                or None,
+                background_image=overview_data.get("phone_background_image_url") or None,
+            )
+            if player.region != identity.server:
+                raise ValueError("Unexpected player region")
+        except (ValidationError, KeyError, TypeError, ValueError):
+            raise ResponseValidationError(
+                "Unsupported public player response.", endpoint=routes.BASIC_INFO.path
             ) from None
         mode_results = await asyncio.gather(
             self.fetch_moc(uid, schedule=schedule, private_cookies=private_cookies, server=server),
@@ -703,8 +723,9 @@ class HSRClient:
             meta=ResponseMeta(provider="hoyolab", language=self.lang),
             uid=identity.uid,
             region=identity.server,
-            profile_icon=overview_data.get("cur_head_icon_url") or None,
-            background_image=overview_data.get("phone_background_image_url") or None,
+            player=player,
+            profile_icon=player.profile_icon,
+            background_image=player.background_image,
             overview=overview,
             moc=sections[0],
             pure_fiction=sections[1],
@@ -762,7 +783,10 @@ class HSRClient:
         characters, issues = parse_owner_summaries(index, self.assets, asset_policy)
         meta = info.meta.model_copy(update={"issues": [*info.meta.issues, *issues]})
         return Profile(
-            **info.model_dump(exclude={"meta"}), meta=meta, player=player, characters=characters
+            **info.model_dump(exclude={"meta", "player"}),
+            meta=meta,
+            player=player,
+            characters=characters,
         )
 
     fetch_memory_of_chaos = fetch_moc
