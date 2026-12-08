@@ -476,6 +476,54 @@ async def test_unequipped_owner_builds_do_not_load_assets(client, cookies, load_
 
 
 @pytest.mark.parametrize("policy", [AssetPolicy.STRICT, AssetPolicy.BEST_EFFORT])
+@pytest.mark.parametrize("method", ["fetch_character", "fetch_characters"])
+async def test_unequipped_boundary_loads_metadata_and_resolves_phase(
+    client, cookies, method, policy
+):
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "avatar/info":
+            entries = raw["data"]["avatar_list"]
+            for entry in entries:
+                entry["equip"] = None
+            entries[0]["level"] = 60
+            properties = {item["property_type"]: item for item in entries[0]["properties"]}
+            for identifier, value in ((1, "848"), (2, "314"), (3, "530")):
+                properties[identifier]["base"] = value
+        return raw
+
+    client._http.get_json.side_effect = response
+    client.assets.ensure = AsyncMock(wraps=client.assets.ensure)
+    arguments = ["800000001", 1506] if method == "fetch_character" else ["800000001"]
+    result = await getattr(client, method)(*arguments, private_cookies=cookies, asset_policy=policy)
+    client.assets.ensure.assert_awaited_once_with(client._http)
+    character = result.character if method == "fetch_character" else result.characters[0]
+    assert character.light_cone is None
+    assert character.ascension == 5 and character.max_level == 70
+    assert "ascension" not in character.missing_fields
+
+
+async def test_single_character_ignores_other_boundary_metadata(client, cookies):
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "avatar/info":
+            entries = raw["data"]["avatar_list"]
+            entries[0]["equip"] = None
+            entries[1]["level"] = 60
+        return raw
+
+    client._http.get_json.side_effect = response
+    client.assets.ensure = AsyncMock(side_effect=AssertionError("Unexpected metadata load"))
+    result = await client.fetch_character("800000001", 1506, private_cookies=cookies)
+    client.assets.ensure.assert_not_called()
+    assert result.character.ascension == 6 and result.character.light_cone is None
+
+
+@pytest.mark.parametrize("policy", [AssetPolicy.STRICT, AssetPolicy.BEST_EFFORT])
 async def test_owner_cone_asset_failure_respects_policy(client, cookies, monkeypatch, policy):
     store = AssetStore()
     monkeypatch.setattr(store, "ensure", AsyncMock(side_effect=AssetError("Fixture unavailable")))

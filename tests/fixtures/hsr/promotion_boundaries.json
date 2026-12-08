@@ -1,0 +1,81 @@
+{
+  "provenance": "Observed HoYoLAB integer base HP/ATK/DEF samples; account identifiers omitted. Expected promotion phases independently checked against pinned game metadata.",
+  "cases": [
+    {
+      "id": 1209,
+      "name": "Yanqing",
+      "level": 70,
+      "base": [
+        783,
+        595,
+        361
+      ],
+      "ascension": 5,
+      "equipment": null
+    },
+    {
+      "id": 1312,
+      "name": "Misha",
+      "level": 70,
+      "base": [
+        1183,
+        558,
+        369
+      ],
+      "ascension": 6,
+      "equipment": null
+    },
+    {
+      "id": 1105,
+      "name": "Natasha",
+      "level": 70,
+      "base": [
+        1021,
+        417,
+        445
+      ],
+      "ascension": 5,
+      "equipment": null
+    },
+    {
+      "id": 1109,
+      "name": "Hook",
+      "level": 60,
+      "base": [
+        1085,
+        499,
+        285
+      ],
+      "ascension": 5,
+      "equipment": null
+    },
+    {
+      "id": 1008,
+      "name": "Arlan",
+      "level": 60,
+      "base": [
+        1014,
+        507,
+        282
+      ],
+      "ascension": 5,
+      "equipment": {
+        "id": 21026,
+        "level": 1,
+        "ascension": 0
+      }
+    },
+    {
+      "id": 1002,
+      "name": "Dan Heng",
+      "level": 60,
+      "base": [
+        714,
+        442,
+        321
+      ],
+      "ascension": 5,
+      "equipment": null
+    }
+  ]
+}

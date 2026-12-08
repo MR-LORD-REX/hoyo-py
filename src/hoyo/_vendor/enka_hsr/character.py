@@ -159,7 +159,7 @@ class LightCone(Model):
     level: int
     ascension: Literal[0, 1, 2, 3, 4, 5, 6] | None = Field(0, alias="promotion")
     ascension_inferred: bool = Field(
-        False, description="Whether ascension comes from level inference rather than the provider."
+        False, description="Whether ascension is inferred from levels or base stats."
     )
     superimpose: Literal[1, 2, 3, 4, 5] = Field(alias="rank")
     name: str  # Returned as text map hash in the API response
@@ -322,7 +322,7 @@ class Character(Model):
     level: int
     ascension: Literal[0, 1, 2, 3, 4, 5, 6] | None = Field(0, alias="promotion")
     ascension_inferred: bool = Field(
-        False, description="Whether ascension comes from level inference rather than the provider."
+        False, description="Whether ascension is inferred from levels or base stats."
     )
     id: int = Field(alias="avatarId")
     traces: list[Trace] = Field(alias="skillTreeList")

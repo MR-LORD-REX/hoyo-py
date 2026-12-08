@@ -36,6 +36,7 @@ from ..models.character import (
 )
 from ..models.characters import EnkaCharacters, OwnedCharacters
 from ..models.profile import EnkaProfile
+from .promotions import ASCENSION_BREAKPOINTS, ascension_for_level, match_ascensions
 
 _PROPERTIES: dict[int, StatType] = {
     1: StatType.MAX_HP,
@@ -115,19 +116,12 @@ _ELEMENTS = {
     "quantum": Element.QUANTUM,
     "imaginary": Element.IMAGINARY,
 }
-_ASCENSION_BREAKPOINTS = (20, 30, 40, 50, 60, 70)
-
-
-def _ascension_for_level(level: int) -> int:
-    if isinstance(level, bool) or not isinstance(level, int) or not 1 <= level <= 80:
-        raise ValueError("Unsupported character or light-cone level")
-    return sum(level > breakpoint for breakpoint in _ASCENSION_BREAKPOINTS)
 
 
 def _light_cone_stats(
     cone: LightCone, descriptions: dict[str, Any], assets: AssetStore
 ) -> list[Stat]:
-    if cone.level in _ASCENSION_BREAKPOINTS or cone.ascension is None:
+    if cone.ascension is None:
         return []
     identifier = f"{cone.id}:{cone.ascension}"
     try:
@@ -287,7 +281,9 @@ def parse_owner_characters(
                 )
             equipment = raw.get("equip")
             cone = None
-            cone_issues = []
+            character_phase = ascension_for_level(raw["level"])
+            character_resolved = raw["level"] not in ASCENSION_BREAKPOINTS
+            character_issues = []
             if equipment and int(equipment.get("id", 0)):
                 cone_path = Path.NONE
                 if assets is not None:
@@ -300,7 +296,7 @@ def parse_owner_characters(
                 cone = LightCone(
                     id=equipment["id"],
                     level=equipment["level"],
-                    ascension=_ascension_for_level(equipment["level"]),
+                    ascension=ascension_for_level(equipment["level"]),
                     ascension_inferred=True,
                     superimpose=equipment["rank"],
                     name=equipment["name"],
@@ -311,16 +307,31 @@ def parse_owner_characters(
                     icon_sources=IconSources(hoyolab=equipment["icon"]),
                     stats_available=False,
                 )
-                if assets is not None:
-                    try:
-                        cone.stats = _light_cone_stats(cone, descriptions, assets)
-                        cone.stats_available = bool(cone.stats)
-                    except MissingAssetError as error:
-                        if policy == AssetPolicy.STRICT:
-                            raise
-                        cone_issues.append(
-                            Issue(code="missing_assets", message=str(error), endpoint="avatar/info")
-                        )
+            cone_resolved = cone is None or cone.level not in ASCENSION_BREAKPOINTS
+            if assets is not None and not (character_resolved and cone_resolved):
+                try:
+                    matched = match_ascensions(raw["id"], raw["level"], cone, stats, assets)
+                    if matched is not None:
+                        character_phase, cone_phase = matched
+                        character_resolved = cone_resolved = True
+                        if cone is not None:
+                            cone.ascension = cone_phase
+                except MissingAssetError as error:
+                    if policy == AssetPolicy.STRICT:
+                        raise
+                    character_issues.append(
+                        Issue(code="missing_assets", message=str(error), endpoint="avatar/info")
+                    )
+            if cone is not None and cone_resolved and assets is not None:
+                try:
+                    cone.stats = _light_cone_stats(cone, descriptions, assets)
+                    cone.stats_available = bool(cone.stats)
+                except MissingAssetError as error:
+                    if policy == AssetPolicy.STRICT:
+                        raise
+                    issue = Issue(code="missing_assets", message=str(error), endpoint="avatar/info")
+                    if issue not in character_issues:
+                        character_issues.append(issue)
             element = _ELEMENTS.get(str(raw["element"]).lower())
             path = _PATHS.get(int(raw["base_type"]))
             if element is None or path is None:
@@ -328,7 +339,7 @@ def parse_owner_characters(
             character = Character(
                 id=raw["id"],
                 level=raw["level"],
-                ascension=_ascension_for_level(raw["level"]),
+                ascension=character_phase,
                 ascension_inferred=True,
                 icon=CharacterIcon(character_id=raw["id"]),
                 name=raw["name"],
@@ -353,13 +364,13 @@ def parse_owner_characters(
                 ],
                 affinitive_eidolons=[],
                 provider="hoyolab",
-                issues=cone_issues,
+                issues=character_issues,
                 enhanced=int(raw.get("cur_enhanced_id") or 0) > 0,
                 icons={
                     "avatar": IconSources(hoyolab=raw.get("icon") or None),
                     "portrait": IconSources(hoyolab=raw.get("image") or None),
                 },
-                missing_fields=["ascension"] if raw["level"] in _ASCENSION_BREAKPOINTS else [],
+                missing_fields=[] if character_resolved else ["ascension"],
                 servant_detail=raw.get("servant_detail"),
                 special_skills=raw.get("special_skills", []),
                 series_skill=raw.get("series_skill", []),
@@ -370,7 +381,7 @@ def parse_owner_characters(
             if cone is not None:
                 if not cone.stats_available:
                     character.missing_fields.append("light_cone.stats")
-                if cone.level in _ASCENSION_BREAKPOINTS:
+                if not cone_resolved:
                     character.missing_fields.append("light_cone.ascension")
             if cone is not None and cone.path == Path.NONE:
                 character.missing_fields.append("light_cone.path")

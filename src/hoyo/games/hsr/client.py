@@ -43,6 +43,7 @@ from .parsers.characters import (
     select_characters,
     validate_character_id,
 )
+from .parsers.promotions import ASCENSION_BREAKPOINTS
 
 Record = TypeVar("Record", bound=Model)
 
@@ -201,7 +202,7 @@ class HSRClient:
             OwnedCharacters with player identity and shared detailed Character models.
         Raises:
             MissingAssetError: A required semantic mapping is unavailable.
-            AssetError: Light-cone metadata could not be loaded in strict mode.
+            AssetError: Promotion or light-cone metadata could not be loaded in strict mode.
             RecordUnavailableError: Character details are not accessible to these cookies.
             APIError: Provider/network/schema failure; no public/Enka fallback occurs.
         """
@@ -231,7 +232,10 @@ class HSRClient:
             )
         entries = select_characters(entries, "id", character_id, "hoyolab")
         if any(
-            isinstance(entry.get("equip"), dict) and entry["equip"].get("id") for entry in entries
+            entry.get("level") in ASCENSION_BREAKPOINTS
+            or isinstance(entry.get("equip"), dict)
+            and entry["equip"].get("id")
+            for entry in entries
         ):
             try:
                 await self.assets.ensure(self._http)
