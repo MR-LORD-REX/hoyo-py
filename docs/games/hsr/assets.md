@@ -3,8 +3,8 @@
 ## Metadata lifecycle
 
 `AssetStore` loads lazily. Enka player fetches and detailed HoYoLAB builds with
-equipped light cones load a cached snapshot or download eleven metadata JSON
-tables. Updates resolve source repositories
+equipped light cones or characters at ascension breakpoints load a cached
+snapshot or download eleven metadata JSON tables. Updates resolve source repositories
 to commit SHAs, download those revisions, check structure/coverage and write
 checksums. One snapshot file is committed with an atomic replace. A failed
 update leaves the previous snapshot intact.
@@ -31,14 +31,15 @@ explicitly load an existing eleven-file directory with
 `hoyo.games.hsr.assets.store.SOURCES`. Snapshots retain source revisions.
 
 Owner HoYoLAB builds retain native character names, displayed stats and URLs.
-Their isolated light-cone HP/ATK/DEF and cone path use the shared game metadata.
+Their isolated light-cone HP/ATK/DEF, cone path and boundary ascension matching
+use the shared game metadata.
 Metadata loading failures raise `AssetError` in strict mode; `BEST_EFFORT`
 keeps the native build and reports missing enrichment. Already loaded metadata
 is reused between calls. A reviewed built-in property/path mapping supplies
 semantic enums. Unknown properties raise in strict mode; `BEST_EFFORT` preserves
 them as `hoyolab:<id>` and reports an issue. Unknown paths/elements still require
 a mapping update. See [equipment precision](models/characters.md#precision-and-equipment)
-for promotion-boundary limitations.
+for promotion matching and unresolved phases.
 
 ## Partial data
 

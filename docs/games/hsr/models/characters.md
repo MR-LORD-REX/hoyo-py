@@ -33,12 +33,22 @@ phase 1, and so on through levels 71 to 80 at phase 6. Both models set
 `max_level` follows the inferred phase.
 
 At exactly a breakpoint, the player may already have ascended without leveling
-again. The inferred phase and `max_level` therefore represent the minimum
-supported by the visible level, not a confirmed current promotion. These
-entries retain `ascension` or `light_cone.ascension` in `missing_fields` to
-identify that ambiguity.
+again. Detailed HoYoLAB methods compare the native base HP, ATK and DEF against
+the character and equipped cone promotion tables. Each candidate combines
+character and cone base values before truncating to HoYoLAB's integer display
+precision. With both levels at breakpoints, all four phase combinations are
+checked; an unequipped cone contributes zero.
 
-Detailed HoYoLAB methods lazily load the shared metadata for equipped cones.
+Only one matching combination confirms the phases and their `max_level` values.
+For example, Misha at level 70 with native bases 1183 HP, 558 ATK and 369 DEF and
+no cone resolves to phase 6 (`max_level=80`). Missing base values, unsupported
+display precision, no match or multiple matches retain the minimum phases and
+`ascension` or `light_cone.ascension` in `missing_fields`. All candidate metadata
+must be available before a phase can be confirmed. Derived phases retain
+`ascension_inferred=True`, and native character totals stay unchanged.
+
+Detailed HoYoLAB methods lazily load the shared metadata for equipped cones
+and characters at promotion breakpoints, including unequipped characters.
 `light_cone.stats` contains `BASE_HP`, `BASE_ATK` and `BASE_DEF` calculated from
 the `promotions.equipment` row for the cone ID and ascension phase:
 
@@ -59,8 +69,10 @@ At an ambiguous cone promotion boundary, `light_cone.stats=[]` and
 `stats_available=False` remain explicit until the phase can be resolved.
 Missing or invalid promotion metadata raises `MissingAssetError` in strict
 mode; `BEST_EFFORT` returns the native build with empty cone stats, issues and
-`light_cone.stats` in `missing_fields`. Unequipped cones remain `None` and do
-not trigger metadata loading.
+`light_cone.stats` in `missing_fields`. Unresolved character phases retain their
+own `ascension` marker and any asset issue. Known cone phases can still supply
+their stats when character promotion metadata is unavailable. Unequipped cones
+remain `None`; an unequipped character outside a breakpoint needs no metadata.
 
 Native light-cone paths use the same metadata store. An unavailable mapping
 retains `Path.NONE` and a `missing_fields` marker. Native relic `set_id` and
@@ -69,9 +81,9 @@ Relic `reported_roll_counts` preserves native counts, without inventing exact
 sub-affix IDs or step sizes.
 
 HoYoLAB's final property list can omit damage bonuses for other elements.
-An absent `character.stats` key does not establish a zero bonus; relic sets
-can contribute bonuses outside the character's element. Native display values
-also cannot recover the exact fractional totals calculated from Enka inputs.
+The returned stat list follows HoYoLAB, including those omissions. Native
+display values also cannot recover the exact fractional totals calculated
+from Enka inputs.
 
 Relic slots 1 to 6 are head, hands, body, feet, planar sphere and link rope.
 Prefer `RelicType.PLANAR_SPHERE` and `LINK_ROPE`; historical upstream aliases
