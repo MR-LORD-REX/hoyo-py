@@ -23,6 +23,15 @@ class UnsupportedRegionError(ConfigurationError):
     """A UID's server cannot be inferred or is unsupported."""
 
 
+class CharacterNotFoundError(HoyoError, LookupError):
+    """A valid character ID is absent from the accessible roster or showcase."""
+
+    def __init__(self, character_id: int, *, provider: str) -> None:
+        self.character_id = character_id
+        self.provider = provider
+        super().__init__(f"Character {character_id} is not present in the accessible characters.")
+
+
 class APIError(HoyoError):
     """Upstream failure with safe provider, endpoint, status, retcode and retry metadata."""
 

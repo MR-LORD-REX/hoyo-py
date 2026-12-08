@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 from enum import StrEnum
-from typing import Any, Literal
+from typing import Any, Generic, Literal, TypeVar
 
 from pydantic import BaseModel, ConfigDict, Field, computed_field, model_validator
 
@@ -70,3 +70,30 @@ class ResponseMeta(Model):
     fetched_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
     schema_version: int = 1
     issues: list[Issue] = Field(default_factory=list)
+
+
+class PlayerInfo(Model):
+    """Game identity and personal artwork, without account IDs or credentials.
+
+    region is the API server value; region_name is the provider's display label.
+    Missing or empty personal artwork is represented by None.
+    """
+
+    uid: str
+    nickname: str | None = None
+    level: int | None = None
+    region: str | None = None
+    region_name: str | None = None
+    profile_icon: str | None = None
+    background_image: str | None = None
+
+
+VerifiedPlayer = TypeVar("VerifiedPlayer")
+
+
+class VerificationResult(Model, Generic[VerifiedPlayer]):
+    """Identity verification outcome; operational failures still raise typed errors."""
+
+    success: bool
+    player: VerifiedPlayer | None = None
+    issue: Issue | None = None

@@ -14,7 +14,7 @@ from typing import Any
 
 import aiohttp
 
-from .cache import Cache, MemoryCache
+from .cache import Cache, default_cache
 from .errors import (
     APIError,
     ConfigurationError,
@@ -51,7 +51,7 @@ class HttpClient:
         self._closed = False
         self.timeout = timeout
         self.max_retries = max_retries
-        self.cache = cache if cache is not None else MemoryCache()
+        self.cache = cache if cache is not None else default_cache
         self.debug = debug
         self._semaphore = asyncio.Semaphore(concurrency)
         self._inflight: dict[str, asyncio.Task[dict[str, Any]]] = {}
@@ -118,7 +118,8 @@ class HttpClient:
             [url, params or {}, (headers or {}).get("x-rpc-language"), identity], sort_keys=True
         )
         key = hashlib.sha256(material.encode()).hexdigest()
-        if cached := self.cache.get(key):
+        cached = self.cache.get(key)
+        if cached is not None:
             self.event("cache.hit", provider, endpoint)
             return cached
         task = self._inflight.get(key)

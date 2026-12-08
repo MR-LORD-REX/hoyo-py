@@ -5,6 +5,7 @@ from __future__ import annotations
 import copy
 import time
 from collections import OrderedDict
+from threading import RLock
 from typing import Any, Protocol
 
 
@@ -23,24 +24,45 @@ class MemoryCache:
             raise ValueError("max_size must be positive")
         self.max_size = max_size
         self._entries: OrderedDict[str, tuple[float, dict[str, Any]]] = OrderedDict()
+        self._lock = RLock()
 
     def get(self, key: str) -> dict[str, Any] | None:
         """Return a copy of a live entry, removing an expired entry."""
-        entry = self._entries.get(key)
-        if entry is None:
-            return None
-        expires, value = entry
-        if expires <= time.monotonic():
-            del self._entries[key]
-            return None
-        self._entries.move_to_end(key)
-        return copy.deepcopy(value)
+        with self._lock:
+            entry = self._entries.get(key)
+            if entry is None:
+                return None
+            expires, value = entry
+            if expires <= time.monotonic():
+                del self._entries[key]
+                return None
+            self._entries.move_to_end(key)
+            return copy.deepcopy(value)
 
     def set(self, key: str, value: dict[str, Any], ttl: float) -> None:
         """Store a copy for a positive TTL and evict LRU entries when full."""
         if ttl <= 0:
             return
-        self._entries[key] = (time.monotonic() + ttl, copy.deepcopy(value))
-        self._entries.move_to_end(key)
-        while len(self._entries) > self.max_size:
-            self._entries.popitem(last=False)
+        with self._lock:
+            self._entries[key] = (time.monotonic() + ttl, copy.deepcopy(value))
+            self._entries.move_to_end(key)
+            while len(self._entries) > self.max_size:
+                self._entries.popitem(last=False)
+
+    def clear(self) -> None:
+        """Remove all responses from this cache without closing any clients."""
+        with self._lock:
+            self._entries.clear()
+
+
+class NullCache:
+    """Disable response storage while retaining per-client request deduplication."""
+
+    def get(self, key: str) -> dict[str, Any] | None:
+        return None
+
+    def set(self, key: str, value: dict[str, Any], ttl: float) -> None:
+        pass
+
+
+default_cache = MemoryCache()

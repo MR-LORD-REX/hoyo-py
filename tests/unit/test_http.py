@@ -5,7 +5,7 @@ import aiohttp
 import pytest
 from aiohttp import web
 
-from hoyo.core.cache import MemoryCache
+from hoyo.core.cache import MemoryCache, NullCache, default_cache
 from hoyo.core.http import HttpClient
 from hoyo.errors import (
     ConfigurationError,
@@ -208,3 +208,33 @@ def test_bounded_memory_cache_expiry_and_copy(monkeypatch):
     assert cache.get("first") is None
     clock[0] += 2
     assert cache.get("second") is None
+
+
+async def test_custom_cache_clear_and_disabled_storage(serve):
+    calls = 0
+
+    async def handler(request):
+        nonlocal calls
+        calls += 1
+        return web.json_response({"calls": calls})
+
+    url = await serve(handler)
+    cache = MemoryCache()
+    client = HttpClient(cache=cache)
+    try:
+        assert client.cache is cache and client.cache is not default_cache
+        for _ in range(2):
+            await client.get_json(url, provider="enka", endpoint="fixture", ttl=60)
+        assert calls == 1
+        cache.clear()
+        await client.get_json(url, provider="enka", endpoint="fixture", ttl=60)
+        assert calls == 2
+    finally:
+        await client.close()
+    uncached = HttpClient(cache=NullCache())
+    try:
+        for _ in range(2):
+            await uncached.get_json(url, provider="enka", endpoint="fixture", ttl=60)
+        assert calls == 4
+    finally:
+        await uncached.close()
