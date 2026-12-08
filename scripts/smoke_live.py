@@ -30,10 +30,19 @@ async def smoke(arguments: argparse.Namespace) -> None:
     async with Hoyo.HSR(owner, env_file=None, asset_store=assets) as client:
         notes = await client.fetch_notes(arguments.owner_uid, private_cookies=owner)
         report("notes", status="ok", expeditions=len(notes.expeditions))
-        owned = await client.fetch_showcase(arguments.owner_uid, private_cookies=owner)
+        verified = await client.verify_cookies(arguments.owner_uid, private_cookies=owner)
+        assert verified.success and verified.player is not None
+        report("verify_cookies", status="ok", player_available=True)
+        owned = await client.fetch_characters(arguments.owner_uid, private_cookies=owner)
         report("owner_builds", status="ok", characters=len(owned.characters))
         restored = type(owned).model_validate_json(owned.model_dump_json())
         assert restored == owned
+        if owned.characters:
+            single = await client.fetch_character(
+                arguments.owner_uid, owned.characters[0].id, private_cookies=owner
+            )
+            assert single.character == owned.characters[0]
+            report("owner_character", status="ok", character_available=True)
         progress = await client.fetch_exploration(arguments.owner_uid, private_cookies=owner)
         report("exploration", status="ok", worlds=len(progress.worlds))
         achievements = await client.fetch_achievements(arguments.owner_uid, private_cookies=owner)
@@ -42,20 +51,31 @@ async def smoke(arguments: argparse.Namespace) -> None:
         report(
             "calendar", status="ok", events=len(calendar.events), endgames=len(calendar.endgames)
         )
-        profile = await client.fetch_profile(arguments.public_uid)
+        info = await client.fetch_info(arguments.public_uid)
         report(
-            "profile",
+            "info",
             status="ok",
             sections={
-                name: getattr(profile, name).status
+                name: getattr(info, name).status
                 for name in ("moc", "pure_fiction", "shadow", "anomaly", "currency_wars")
             },
         )
     async with Hoyo.EnkaHSR(asset_store=assets) as client:
         update = await client.update_assets(force=True)
         report("asset_update", status="ok", files=update.files, version=update.version)
-        showcase = await client.fetch_showcase(arguments.public_uid)
+        showcase = await client.fetch_characters(arguments.public_uid)
         report("enka_builds", status="ok", characters=len(showcase.characters))
+        profile = await client.fetch_profile(arguments.public_uid)
+        assert len(profile.characters) == len(showcase.characters)
+        verified_uid = await client.verify_uid(arguments.public_uid)
+        assert verified_uid.success and verified_uid.player == showcase.player
+        report("enka_profile_and_verify", status="ok", characters=len(profile.characters))
+        if profile.characters:
+            single_public = await client.fetch_character(
+                arguments.public_uid, profile.characters[0].id
+            )
+            assert single_public.character == showcase.characters[0]
+            report("enka_character", status="ok", character_available=True)
 
 
 def main() -> None:

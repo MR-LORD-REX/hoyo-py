@@ -13,10 +13,14 @@ async def main() -> None:
         game_uid=os.environ["HOYO_OWNER_GAME_UID"],
     )
     async with Hoyo.HSR() as client:
-        showcase = await client.fetch_showcase(
-            os.environ["HOYO_OWNER_GAME_UID"], private_cookies=owner
-        )
-        print(showcase.model_dump_json(indent=2))
+        uid = os.environ["HOYO_OWNER_GAME_UID"]
+        profile = await client.fetch_profile(uid, private_cookies=owner)
+        print([(entry.id, entry.name) for entry in profile.characters])
+        if profile.characters:
+            result = await client.fetch_character(
+                uid, profile.characters[0].id, private_cookies=owner
+            )
+            print(result.model_dump_json(indent=2))
 
 
 if __name__ == "__main__":

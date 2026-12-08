@@ -8,9 +8,9 @@ from hoyo import Hoyo, Schedule
 
 async def main() -> None:
     async with Hoyo.HSR() as client:
-        profile = await client.fetch_profile(os.environ["HOYO_TARGET_UID"])
-        if profile.moc.data is not None:
-            print(profile.moc.data.stars)
+        info = await client.fetch_info(os.environ["HOYO_TARGET_UID"])
+        if info.moc.data is not None:
+            print(info.moc.data.stars)
         previous = await client.fetch_pf(os.environ["HOYO_TARGET_UID"], schedule=Schedule.PREVIOUS)
         print(previous.best_floor)
 

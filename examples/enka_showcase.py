@@ -8,9 +8,12 @@ from hoyo import Hoyo
 
 async def main() -> None:
     async with Hoyo.EnkaHSR(lang="ja") as client:
-        result = await client.fetch_showcase(os.environ["HOYO_TARGET_UID"])
-        for character in result.characters:
-            print(character.name, character.level, len(character.stats))
+        uid = os.environ["HOYO_TARGET_UID"]
+        profile = await client.fetch_profile(uid)
+        print(profile.player.nickname, [(entry.id, entry.name) for entry in profile.characters])
+        if profile.characters:
+            result = await client.fetch_character(uid, profile.characters[0].id)
+            print(result.model_dump_json(indent=2))
 
 
 if __name__ == "__main__":
