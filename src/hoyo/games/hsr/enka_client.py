@@ -3,17 +3,27 @@
 from __future__ import annotations
 
 from types import TracebackType
+from typing import Any
 
 import aiohttp
 
 from ...core.auth import validate_uid
 from ...core.cache import Cache
+from ...core.errors import ConfigurationError, RecordUnavailableError, ResponseValidationError
 from ...core.http import HttpClient
 from ...core.locale import Language
-from ...core.models import AssetPolicy
+from ...core.models import AssetPolicy, Issue, VerificationResult
 from .assets import AssetStore, AssetUpdateResult
-from .models.showcase import EnkaShowcase
-from .parsers.characters import parse_enka_showcase
+from .endpoints import ENKA_UID_URL
+from .models.character import Player
+from .models.characters import EnkaCharacter, EnkaCharacters
+from .models.profile import EnkaProfile
+from .parsers.characters import (
+    parse_enka_characters,
+    parse_enka_player,
+    parse_enka_profile,
+    validate_character_id,
+)
 
 
 class EnkaHSRClient:
@@ -23,7 +33,7 @@ class EnkaHSRClient:
         lang: Supported Enka/HoYoLAB language code.
         session: Borrowed stateless aiohttp session, never closed by this client.
         timeout: Per-attempt request deadline in seconds.
-        cache: Optional response cache; upstream TTL is honored.
+        cache: Optional cache; the shared process-wide default honors upstream TTL.
         asset_store: Optional preloaded or custom-directory snapshot store.
         debug: Emit safe detailed events to the hoyo logger.
         max_retries: Maximum retries for transient idempotent failures.
@@ -74,28 +84,116 @@ class EnkaHSRClient:
         """
         return await self.assets.update(self._http, force=force)
 
-    async def fetch_showcase(
+    async def _fetch_raw(self, uid: int | str) -> dict[str, Any]:
+        target = validate_uid(uid)
+        raw = await self._http.get_json(
+            ENKA_UID_URL.format(uid=target),
+            provider="enka",
+            endpoint="showcase",
+            ttl=60,
+            respect_ttl=True,
+        )
+        if str(raw.get("uid")) != target:
+            raise ResponseValidationError(
+                "Enka response does not match the requested game UID.",
+                provider="enka",
+                endpoint="showcase",
+            )
+        return raw
+
+    async def fetch_characters(
         self, uid: int | str, *, asset_policy: AssetPolicy = AssetPolicy.STRICT
-    ) -> EnkaShowcase:
+    ) -> EnkaCharacters:
         """Fetch public featured builds without any HoYoLAB cookies.
 
         Args:
             uid: Public target game UID.
             asset_policy: Fail on required missing metadata, or explicitly return partial data.
         Returns:
-            EnkaShowcase with shared Character objects, player information and cache TTL.
+            EnkaCharacters with shared Character objects, player information and cache TTL.
         Raises:
             MissingAssetError: Metadata cannot enrich a character; update assets before retrying.
             AssetUpdateError: Initial asset acquisition failed.
             APIError: Public API maintenance, rate limit, transport, or schema failure.
         """
-        target = validate_uid(uid)
-        raw = await self._http.get_json(
-            f"https://enka.network/api/hsr/uid/{target}",
-            provider="enka",
-            endpoint="showcase",
-            ttl=60,
-            respect_ttl=True,
-        )
+        raw = await self._fetch_raw(uid)
         await self.assets.ensure(self._http)
-        return parse_enka_showcase(raw, self.lang, self.assets, asset_policy)
+        return parse_enka_characters(raw, self.lang, self.assets, asset_policy)
+
+    async def fetch_profile(
+        self, uid: int | str, *, asset_policy: AssetPolicy = AssetPolicy.STRICT
+    ) -> EnkaProfile:
+        """Fetch public player information and compact featured characters.
+
+        Args:
+            uid: Public target game UID.
+            asset_policy: Strict required metadata or explicit nullable partial summaries.
+        Returns:
+            EnkaProfile with the same player/envelope as fetch_characters and compact entries.
+        Raises:
+            MissingAssetError: Required name/path/icon metadata is unavailable.
+            APIError: Upstream access, transport or schema failure.
+        """
+        raw = await self._fetch_raw(uid)
+        await self.assets.ensure(self._http)
+        return parse_enka_profile(raw, self.lang, self.assets, asset_policy)
+
+    async def fetch_character(
+        self,
+        uid: int | str,
+        character_id: int | str,
+        *,
+        asset_policy: AssetPolicy = AssetPolicy.STRICT,
+    ) -> EnkaCharacter:
+        """Fetch one exact public character/form ID with the full player envelope.
+
+        Args:
+            uid: Public target game UID.
+            character_id: Exact ID returned by fetch_profile.
+            asset_policy: Strict required metadata or explicit best-effort parsing.
+        Returns:
+            EnkaCharacter with character rather than a characters list.
+        Raises:
+            CharacterNotFoundError: The ID is absent from the featured showcase.
+            APIError: Upstream access, transport or schema failure.
+        """
+        identifier = validate_character_id(character_id)
+        raw = await self._fetch_raw(uid)
+        await self.assets.ensure(self._http)
+        result = parse_enka_characters(
+            raw, self.lang, self.assets, asset_policy, character_id=identifier
+        )
+        return EnkaCharacter(
+            meta=result.meta,
+            uid=result.uid,
+            player=result.player,
+            ttl=result.ttl,
+            region=result.region,
+            scope=result.scope,
+            character=result.characters[0],
+        )
+
+    async def verify_uid(
+        self, uid: int | str, *, asset_policy: AssetPolicy = AssetPolicy.STRICT
+    ) -> VerificationResult[Player]:
+        """Check a public UID and return only its player information and success status.
+
+        Args:
+            uid: Target game UID to check.
+            asset_policy: Strict avatar metadata or an explicit partial player icon.
+        Returns:
+            VerificationResult with player on success; no character builds are parsed.
+        Raises:
+            APIError: Network, rate limit, maintenance or response-schema failure.
+        """
+        try:
+            raw = await self._fetch_raw(uid)
+            await self.assets.ensure(self._http)
+            player, issues = parse_enka_player(raw, self.assets, asset_policy)
+            return VerificationResult[Player](
+                success=True, player=player, issue=issues[0] if issues else None
+            )
+        except (ConfigurationError, RecordUnavailableError) as error:
+            return VerificationResult[Player](
+                success=False, issue=Issue(code=type(error).__name__, message=str(error))
+            )

@@ -19,21 +19,24 @@ from ...core.errors import (
     ConfigurationError,
     RecordUnavailableError,
     ResponseValidationError,
+    UIDMismatchError,
     VerificationRequiredError,
 )
 from ...core.http import HttpClient
 from ...core.locale import Language
-from ...core.models import AssetPolicy, Issue, Model, ResponseMeta
+from ...core.models import AssetPolicy, Issue, Model, PlayerInfo, ResponseMeta, VerificationResult
 from ...providers.hoyolab.api import HoYoLABAPI
+from ...providers.hoyolab.endpoints import RECORD_CARD, HoYoLABEndpoint
+from . import endpoints as routes
 from .assets import AssetStore
 from .enums import Mode, Schedule, Server
 from .models.calendar import Banners, Calendar, EndgameSchedules, Events
+from .models.characters import OwnedCharacter, OwnedCharacters
 from .models.endgame import AnomalyRecords, CurrencyWars, EndgameRecord
 from .models.notes import Notes
-from .models.profile import EndgameSummary, Profile, Section
-from .models.progress import AchievementProgress, ExplorationProgress, Overview, Role
-from .models.showcase import OwnedShowcase
-from .parsers.characters import parse_owner_showcase
+from .models.profile import EndgameSummary, Info, Profile, Section
+from .models.progress import AchievementProgress, ExplorationProgress, Overview
+from .parsers.characters import parse_owner_characters, parse_owner_summaries, validate_character_id
 
 Record = TypeVar("Record", bound=Model)
 
@@ -49,11 +52,11 @@ class HSRClient:
         env_file: Exact optional .env path; None disables file loading.
         session: Borrowed aiohttp session using DummyCookieJar; never closed by the SDK.
         timeout: Per-attempt total deadline in seconds.
-        cache: Optional scoped copied-value cache; default bounded in-memory cache.
+        cache: Optional response cache; defaults to the shared process-wide memory cache.
         debug: Emit detailed safe events to the application's hoyo logger.
         max_retries: Maximum idempotent retries after the first HTTP attempt.
-        asset_store: Optional preloaded metadata for matching image alternatives;
-            native build parsing never downloads Enka metadata.
+        asset_store: Optional metadata store. Compact profiles load light-cone path metadata;
+            native detailed build parsing does not download metadata.
 
     Raises:
         ConfigurationError: Missing/invalid credentials, UID, locale, or settings.
@@ -140,16 +143,16 @@ class HSRClient:
         return RequestIdentity(target, selected.value, credentials)
 
     def _parse(
-        self, model: type[Record], payload: dict[str, Any], endpoint: str, **extra: Any
+        self, model: type[Record], payload: dict[str, Any], endpoint: HoYoLABEndpoint, **extra: Any
     ) -> Record:
-        self._http.event("parse.start", "hoyolab", endpoint)
+        self._http.event("parse.start", "hoyolab", endpoint.path)
         try:
             return model.model_validate(
                 {**payload, **extra, "meta": ResponseMeta(provider="hoyolab", language=self.lang)}
             )
         except ValidationError:
             raise ResponseValidationError(
-                "Unsupported HoYoLAB response schema.", endpoint=endpoint
+                "Unsupported HoYoLAB response schema.", endpoint=endpoint.path
             ) from None
 
     async def fetch_notes(
@@ -168,17 +171,19 @@ class HSRClient:
             UIDMismatchError: Declared cookie owner and requested UID disagree.
             APIError: Upstream authentication, privacy, network or schema failure.
         """
-        data = await self._api.fetch("note", self._identity(uid, private_cookies, server, "owner"))
-        return self._parse(Notes, data, "note")
+        data = await self._api.fetch(
+            routes.NOTES, self._identity(uid, private_cookies, server, "owner")
+        )
+        return self._parse(Notes, data, routes.NOTES)
 
-    async def fetch_showcase(
+    async def fetch_characters(
         self,
         uid: int | str,
         *,
         private_cookies: CookieInput,
         server: Server | str | None = None,
         asset_policy: AssetPolicy = AssetPolicy.STRICT,
-    ) -> OwnedShowcase:
+    ) -> OwnedCharacters:
         """Fetch all detailed owner builds, including characters outside the public showcase.
 
         Args:
@@ -187,15 +192,141 @@ class HSRClient:
             server: Optional explicit region.
             asset_policy: Strict required mappings or explicit best-effort unknown stats.
         Returns:
-            OwnedShowcase containing shared Character models and native localized stats.
+            OwnedCharacters with player identity and shared detailed Character models.
         Raises:
             MissingAssetError: A required semantic mapping is unavailable.
             RecordUnavailableError: Character details are not accessible to these cookies.
             APIError: Provider/network/schema failure; no public/Enka fallback occurs.
         """
         identity = self._identity(uid, private_cookies, server, "owner")
-        data = await self._api.fetch("avatar/info", identity, {"need_wiki": "true"}, ttl=60)
-        return parse_owner_showcase(data, identity.uid, self.lang, asset_policy, assets=self.assets)
+        (player, _), data = await asyncio.gather(
+            self._owner_data(identity),
+            self._api.fetch(routes.CHARACTERS, identity, {"need_wiki": "true"}),
+        )
+        return parse_owner_characters(
+            data, identity.uid, self.lang, asset_policy, assets=self.assets, player=player
+        )
+
+    async def _owner_data(self, identity: RequestIdentity) -> tuple[PlayerInfo, dict[str, Any]]:
+        card, index = await asyncio.gather(
+            self._api.fetch(
+                RECORD_CARD, identity, {"uid": identity.credentials.as_cookies()["ltuid_v2"]}
+            ),
+            self._api.fetch(routes.INDEX, identity),
+        )
+        try:
+            Overview.model_validate(index["stats"])
+            artwork = PlayerInfo(
+                uid=identity.uid,
+                profile_icon=index.get("cur_head_icon_url") or None,
+                background_image=index.get("phone_background_image_url") or None,
+            )
+        except (ValidationError, KeyError, TypeError, ValueError):
+            raise ResponseValidationError(
+                "Unsupported owner index response.", endpoint=routes.INDEX.path
+            ) from None
+        try:
+            roles = card["list"]
+            if not isinstance(roles, list) or any(not isinstance(role, dict) for role in roles):
+                raise TypeError("Unsupported role list")
+            matching = [
+                role
+                for role in roles
+                if str(role.get("game_id")) == str(routes.GAME_ID)
+                and str(role.get("game_role_id")) == identity.uid
+                and role.get("region") == identity.server
+                and role.get("has_role", True)
+            ]
+            if not matching:
+                raise UIDMismatchError(
+                    "The cookie account has no matching HSR game UID and region."
+                )
+            role = matching[0]
+            player = PlayerInfo(
+                uid=identity.uid,
+                nickname=role.get("nickname") or None,
+                level=role.get("level"),
+                region=identity.server,
+                region_name=role.get("region_name") or None,
+                profile_icon=artwork.profile_icon,
+                background_image=artwork.background_image,
+            )
+            return player, index
+        except (ValidationError, KeyError, TypeError, ValueError) as error:
+            if isinstance(error, UIDMismatchError):
+                raise
+            raise ResponseValidationError(
+                "Unsupported owner identity response.", endpoint=RECORD_CARD.path
+            ) from None
+
+    async def fetch_character(
+        self,
+        uid: int | str,
+        character_id: int | str,
+        *,
+        private_cookies: CookieInput,
+        server: Server | str | None = None,
+        asset_policy: AssetPolicy = AssetPolicy.STRICT,
+    ) -> OwnedCharacter:
+        """Return the owner's identity and one exact detailed character/form ID.
+
+        Args:
+            uid: Owner game UID.
+            character_id: Exact character ID returned by fetch_profile.
+            private_cookies: Required per-call matching owner cookies.
+            server: Optional explicit target region.
+            asset_policy: Strict required mappings or explicit best-effort parsing.
+        Returns:
+            OwnedCharacter containing player and one detailed character.
+        Raises:
+            CharacterNotFoundError: The character is absent from the owned roster.
+            APIError: Authentication, access, transport or schema failure.
+        """
+        identifier = validate_character_id(character_id)
+        identity = self._identity(uid, private_cookies, server, "owner")
+        (player, _), data = await asyncio.gather(
+            self._owner_data(identity),
+            self._api.fetch(routes.CHARACTERS, identity, {"need_wiki": "true"}),
+        )
+        result = parse_owner_characters(
+            data,
+            identity.uid,
+            self.lang,
+            asset_policy,
+            assets=self.assets,
+            player=player,
+            character_id=identifier,
+        )
+        return OwnedCharacter(
+            meta=result.meta, uid=result.uid, player=player, character=result.characters[0]
+        )
+
+    async def verify_cookies(
+        self,
+        uid: int | str,
+        *,
+        private_cookies: CookieInput,
+        server: Server | str | None = None,
+    ) -> VerificationResult[PlayerInfo]:
+        """Verify explicit owner cookies using the record card and authenticated index.
+
+        Args:
+            uid: Expected owner game UID; the account ID is read from the cookies.
+            private_cookies: Required per-call cookie pair to check.
+            server: Optional explicit expected region.
+        Returns:
+            VerificationResult with player/icons on success, or a safe failure issue.
+        Raises:
+            APIError: Network, rate limit, verification challenge or response-schema failure.
+        """
+        try:
+            identity = self._identity(uid, private_cookies, server, "owner")
+            player, _ = await self._owner_data(identity)
+            return VerificationResult[PlayerInfo](success=True, player=player)
+        except (ConfigurationError, AuthenticationError, RecordUnavailableError) as error:
+            return VerificationResult[PlayerInfo](
+                success=False, issue=Issue(code=type(error).__name__, message=str(error))
+            )
 
     async def fetch_achievements(
         self, uid: int | str, *, private_cookies: CookieInput, server: Server | str | None = None
@@ -212,9 +343,9 @@ class HSRClient:
             APIError: Provider, access, transport, or schema failure.
         """
         data = await self._api.fetch(
-            "achievement_info", self._identity(uid, private_cookies, server, "owner")
+            routes.ACHIEVEMENTS, self._identity(uid, private_cookies, server, "owner")
         )
-        return self._parse(AchievementProgress, data, "achievement_info")
+        return self._parse(AchievementProgress, data, routes.ACHIEVEMENTS)
 
     async def fetch_exploration(
         self, uid: int | str, *, private_cookies: CookieInput, server: Server | str | None = None
@@ -231,9 +362,9 @@ class HSRClient:
             APIError: Provider, access, transport, or schema failure.
         """
         data = await self._api.fetch(
-            "chest_info", self._identity(uid, private_cookies, server, "owner")
+            routes.EXPLORATION, self._identity(uid, private_cookies, server, "owner")
         )
-        return self._parse(ExplorationProgress, data, "chest_info")
+        return self._parse(ExplorationProgress, data, routes.EXPLORATION)
 
     async def fetch_calendar(
         self,
@@ -257,8 +388,8 @@ class HSRClient:
         identity = self._identity(uid, private_cookies, server, "general")
         return self._parse(
             Calendar,
-            await self._api.fetch("get_act_calender", identity, ttl=60),
-            "get_act_calender",
+            await self._api.fetch(routes.CALENDAR, identity),
+            routes.CALENDAR,
         )
 
     async def fetch_events(
@@ -343,7 +474,7 @@ class HSRClient:
     async def _endgame(
         self,
         mode: Mode,
-        endpoint: str,
+        endpoint: HoYoLABEndpoint,
         uid: int | str,
         schedule: Schedule,
         need_all: bool,
@@ -381,7 +512,7 @@ class HSRClient:
             APIError: Authentication, access, transport or schema failure.
         """
         return await self._endgame(
-            Mode.MOC, "challenge", uid, schedule, need_all, private_cookies, server
+            Mode.MOC, routes.MEMORY_OF_CHAOS, uid, schedule, need_all, private_cookies, server
         )
 
     async def fetch_pf(
@@ -407,7 +538,7 @@ class HSRClient:
             APIError: Authentication, privacy, transport or schema failure.
         """
         return await self._endgame(
-            Mode.PURE_FICTION, "challenge_story", uid, schedule, need_all, private_cookies, server
+            Mode.PURE_FICTION, routes.PURE_FICTION, uid, schedule, need_all, private_cookies, server
         )
 
     async def fetch_shadow(
@@ -433,7 +564,7 @@ class HSRClient:
             APIError: Authentication, privacy, transport or schema failure.
         """
         return await self._endgame(
-            Mode.SHADOW, "challenge_boss", uid, schedule, need_all, private_cookies, server
+            Mode.SHADOW, routes.APOCALYPTIC_SHADOW, uid, schedule, need_all, private_cookies, server
         )
 
     async def fetch_anomaly(
@@ -455,9 +586,9 @@ class HSRClient:
             APIError: Authentication, access, transport or schema failure.
         """
         data = await self._api.fetch(
-            "challenge_peak", self._identity(uid, private_cookies, server), {"schedule_type": "1"}
+            routes.ANOMALY, self._identity(uid, private_cookies, server), {"schedule_type": "1"}
         )
-        return self._parse(AnomalyRecords, data, "challenge_peak")
+        return self._parse(AnomalyRecords, data, routes.ANOMALY)
 
     async def fetch_cw(
         self,
@@ -477,10 +608,12 @@ class HSRClient:
         Raises:
             APIError: Authentication, access, transport or schema failure.
         """
-        data = await self._api.fetch("grid_fight", self._identity(uid, private_cookies, server))
-        return self._parse(CurrencyWars, data, "grid_fight")
+        data = await self._api.fetch(
+            routes.CURRENCY_WAR, self._identity(uid, private_cookies, server)
+        )
+        return self._parse(CurrencyWars, data, routes.CURRENCY_WAR)
 
-    async def fetch_profile(
+    async def fetch_info(
         self,
         uid: int | str,
         *,
@@ -488,7 +621,7 @@ class HSRClient:
         strict: bool = False,
         private_cookies: CookieInput | None = None,
         server: Server | str | None = None,
-    ) -> Profile:
+    ) -> Info:
         """Compose public counts and concise mode summaries with explicit partial states.
 
         Args:
@@ -498,17 +631,17 @@ class HSRClient:
             private_cookies: Optional authentication override.
             server: Optional target region.
         Returns:
-            Profile with independent typed sections; unavailable is never a zero clear.
+            Info with icons and independent typed sections; excludes nickname/player level.
         Raises:
             APIError: Core overview/authentication failure, or a section failure in strict mode.
         """
         identity = self._identity(uid, private_cookies, server)
-        overview_data = await self._api.fetch("index", identity)
+        overview_data = await self._api.fetch(routes.INDEX, identity)
         try:
             overview = Overview.model_validate(overview_data["stats"])
         except (ValidationError, KeyError, TypeError):
             raise ResponseValidationError(
-                "Unsupported public overview response.", endpoint="index"
+                "Unsupported public overview response.", endpoint=routes.INDEX.path
             ) from None
         mode_results = await asyncio.gather(
             self.fetch_moc(uid, schedule=schedule, private_cookies=private_cookies, server=server),
@@ -521,7 +654,6 @@ class HSRClient:
             return_exceptions=True,
         )
         sections: list[Any] = []
-        role = Role(uid=identity.uid, server=identity.server)
         for result in mode_results:
             if isinstance(result, BaseException):
                 if isinstance(result, (AuthenticationError, VerificationRequiredError)) or strict:
@@ -552,8 +684,6 @@ class HSRClient:
                     )
                 )
             elif isinstance(result, AnomalyRecords):
-                if result.role is not None:
-                    role = result.role
                 sections.append(
                     Section(
                         status="available"
@@ -569,9 +699,12 @@ class HSRClient:
                         data=result.brief,
                     )
                 )
-        return Profile(
+        return Info(
             meta=ResponseMeta(provider="hoyolab", language=self.lang),
-            role=role,
+            uid=identity.uid,
+            region=identity.server,
+            profile_icon=overview_data.get("cur_head_icon_url") or None,
+            background_image=overview_data.get("phone_background_image_url") or None,
             overview=overview,
             moc=sections[0],
             pure_fiction=sections[1],
@@ -580,6 +713,58 @@ class HSRClient:
             currency_wars=sections[4],
         )
 
-    fetch_MOC = fetch_moc
-    fetch_PF = fetch_pf
-    fetch_CW = fetch_cw
+    async def fetch_profile(
+        self,
+        uid: int | str,
+        *,
+        private_cookies: CookieInput,
+        schedule: Schedule = Schedule.CURRENT,
+        strict: bool = False,
+        server: Server | str | None = None,
+        asset_policy: AssetPolicy = AssetPolicy.STRICT,
+    ) -> Profile:
+        """Return owner info, verified player identity and all compact owned characters.
+
+        Args:
+            uid: Owner game UID.
+            private_cookies: Required per-call matching owner credentials.
+            schedule: Current/previous period for supported endgame summaries.
+            strict: Raise for unavailable/failed endgame sections.
+            server: Optional explicit target region.
+            asset_policy: Strict light-cone path metadata or explicit best-effort summaries.
+        Returns:
+            Profile with all Info fields, player and compact characters.
+        Raises:
+            UIDMismatchError: The cookie account does not own this UID and region.
+            MissingAssetError: A required compact equipment mapping is unavailable.
+            APIError: Authentication, access, transport or schema failure.
+        """
+        identity = self._identity(uid, private_cookies, server, "owner")
+        info, (player, index) = await asyncio.gather(
+            self.fetch_info(
+                uid,
+                schedule=schedule,
+                strict=strict,
+                private_cookies=private_cookies,
+                server=server,
+            ),
+            self._owner_data(identity),
+        )
+        entries = index.get("avatar_list")
+        if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
+            raise ResponseValidationError(
+                "Unsupported compact owner roster.", endpoint=routes.INDEX.path
+            )
+        if any(
+            isinstance(entry.get("equip"), dict) and entry["equip"].get("id") for entry in entries
+        ):
+            await self.assets.ensure(self._http)
+        characters, issues = parse_owner_summaries(index, self.assets, asset_policy)
+        meta = info.meta.model_copy(update={"issues": [*info.meta.issues, *issues]})
+        return Profile(
+            **info.model_dump(exclude={"meta"}), meta=meta, player=player, characters=characters
+        )
+
+    fetch_memory_of_chaos = fetch_moc
+    fetch_pure_fiction = fetch_pf
+    fetch_currency_war = fetch_cw

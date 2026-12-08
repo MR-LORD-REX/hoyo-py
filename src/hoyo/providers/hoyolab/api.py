@@ -14,9 +14,8 @@ from ...core.errors import (
 )
 from ...core.http import HttpClient
 from ...core.locale import Language
+from .endpoints import HoYoLABEndpoint
 from .signing import record_headers
-
-BASE_URL = "https://sg-act-public-api.hoyolab.com/event/game_record/hkrpg/api/"
 
 
 class HoYoLABAPI:
@@ -27,26 +26,29 @@ class HoYoLABAPI:
 
     async def fetch(
         self,
-        endpoint: str,
+        endpoint: HoYoLABEndpoint,
         identity: RequestIdentity,
         extra: dict[str, str] | None = None,
         *,
-        ttl: float = 30,
+        ttl: float | None = None,
     ) -> dict[str, Any]:
         """Return only successful data; never replace failures with empty dictionaries."""
+        params = (
+            {"role_id": identity.uid, "server": identity.server} if endpoint.include_role else {}
+        )
         response = await self.http.get_json(
-            BASE_URL + endpoint,
+            endpoint.url,
             provider="hoyolab",
-            endpoint=endpoint,
-            params={"role_id": identity.uid, "server": identity.server, **(extra or {})},
+            endpoint=endpoint.path,
+            params={**params, **(extra or {})},
             headers=record_headers(self.language),
             cookies=identity.credentials.as_cookies(),
             identity=identity.credentials.identity,
-            ttl=ttl,
+            ttl=endpoint.ttl if ttl is None else ttl,
         )
         code = response.get("retcode")
         if not isinstance(code, int):
-            raise ResponseValidationError("Missing HoYoLAB retcode.", endpoint=endpoint)
+            raise ResponseValidationError("Missing HoYoLAB retcode.", endpoint=endpoint.path)
         if code != 0:
             error: type[APIError] = APIError
             if code in {-100, 10001, -10002}:
@@ -56,11 +58,14 @@ class HoYoLABAPI:
             elif code in {10104, 10102, 1008}:
                 error = RecordUnavailableError
             raise error(
-                "HoYoLAB rejected the record request.", endpoint=endpoint, status=200, retcode=code
+                "HoYoLAB rejected the record request.",
+                endpoint=endpoint.path,
+                status=200,
+                retcode=code,
             )
         data = response.get("data")
         if not isinstance(data, dict):
             raise ResponseValidationError(
-                "HoYoLAB success response has no data object.", endpoint=endpoint
+                "HoYoLAB success response has no data object.", endpoint=endpoint.path
             )
         return data

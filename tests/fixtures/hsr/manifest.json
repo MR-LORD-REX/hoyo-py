@@ -3,6 +3,12 @@
   "source": "https://sg-act-public-api.hoyolab.com/event/game_record/hkrpg/api/",
   "synthetic_account_identifiers": true,
   "files": {
+    "owner_record_card.json": {
+      "endpoint": "card/wapi/getGameRecordCard",
+      "locale": "en",
+      "retcode": 0,
+      "provenance": "Synthetic identities and adversarial role ordering based on the observed live record-card schema"
+    },
     "owner_note.json": {
       "endpoint": "note",
       "locale": "en",

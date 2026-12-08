@@ -9,13 +9,14 @@ from urllib.parse import urlsplit
 import aiohttp
 import pytest
 
-from hoyo import AssetStore, Credentials, Hoyo
+from hoyo import AssetStore, Credentials, Hoyo, default_cache
 
 FIXTURES = Path(__file__).parent / "fixtures" / "hsr"
 
 
 @pytest.fixture(autouse=True)
 def no_external_network(monkeypatch):
+    default_cache.clear()
     original = aiohttp.ClientSession._request
 
     async def guarded(session, method, url, **kwargs):
@@ -48,10 +49,12 @@ def asset_store(load_fixture):
 
 
 @pytest.fixture
-async def client(cookies, load_fixture):
-    result = Hoyo.HSR(cookies, env_file=None)
+async def client(cookies, load_fixture, asset_store):
+    result = Hoyo.HSR(cookies, env_file=None, asset_store=asset_store)
 
     async def fixture_response(url, *, endpoint, params, **kwargs):
+        if endpoint == "getGameRecordCard":
+            return copy.deepcopy(load_fixture("owner_record_card"))
         owner = params["role_id"] == "800000001"
         name = ("owner_" if owner else "public_") + endpoint.replace("/", "_")
         if endpoint in {"challenge", "challenge_story", "challenge_boss"}:

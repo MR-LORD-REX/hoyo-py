@@ -13,7 +13,7 @@ from hoyo.errors import (
 
 
 @pytest.mark.parametrize(
-    "method", ["fetch_notes", "fetch_showcase", "fetch_achievements", "fetch_exploration"]
+    "method", ["fetch_notes", "fetch_characters", "fetch_achievements", "fetch_exploration"]
 )
 async def test_owner_method_requires_explicit_cookies(client, method):
     with pytest.raises(TypeError):
@@ -30,7 +30,7 @@ async def test_owner_uid_assertion(client, cookies):
 
 
 @pytest.mark.parametrize(
-    "method", ["fetch_notes", "fetch_showcase", "fetch_achievements", "fetch_exploration"]
+    "method", ["fetch_notes", "fetch_characters", "fetch_achievements", "fetch_exploration"]
 )
 async def test_owner_fixture_methods(client, cookies, method):
     result = await getattr(client, method)("800000001", private_cookies=cookies)
@@ -78,8 +78,8 @@ async def test_public_cookie_override_may_target_another_player(client, cookies)
 
 
 async def test_profile_is_concise_and_period_specific(client):
-    profile = await client.fetch_profile("800000002", schedule=Schedule.PREVIOUS)
-    assert profile.role.uid == "800000002"
+    profile = await client.fetch_info("800000002", schedule=Schedule.PREVIOUS)
+    assert profile.uid == "800000002"
     assert profile.moc.status == "available"
     assert profile.moc.data.schedule == Schedule.PREVIOUS
     assert "floors" not in profile.moc.data.model_dump()
@@ -92,11 +92,11 @@ async def test_profile_partial_and_strict(client, monkeypatch):
         raise RecordUnavailableError("Unavailable", endpoint="challenge", retcode=10104)
 
     monkeypatch.setattr(client, "fetch_moc", denied)
-    profile = await client.fetch_profile("800000002")
+    profile = await client.fetch_info("800000002")
     assert profile.moc.status == "unavailable" and profile.moc.data is None
     assert profile.pure_fiction.status == "available"
     with pytest.raises(RecordUnavailableError):
-        await client.fetch_profile("800000002", strict=True)
+        await client.fetch_info("800000002", strict=True)
 
 
 async def test_profile_auth_failure_is_never_partial(client, monkeypatch):
@@ -105,7 +105,7 @@ async def test_profile_auth_failure_is_never_partial(client, monkeypatch):
 
     monkeypatch.setattr(client, "fetch_moc", invalid)
     with pytest.raises(AuthenticationError):
-        await client.fetch_profile("800000002")
+        await client.fetch_info("800000002")
 
 
 async def test_malformed_profile_overview_raises_typed_schema_error(client):
@@ -114,7 +114,7 @@ async def test_malformed_profile_overview_raises_typed_schema_error(client):
     client._http.get_json.return_value = {"retcode": 0, "data": {"stats": {}}}
     client._http.get_json.side_effect = None
     with pytest.raises(ResponseValidationError) as error:
-        await client.fetch_profile("800000002")
+        await client.fetch_info("800000002")
     assert error.value.endpoint == "index"
 
 

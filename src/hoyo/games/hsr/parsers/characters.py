@@ -9,22 +9,32 @@ from typing import Any
 from pydantic import ValidationError
 
 from ...._vendor.enka_hsr.enrichment import EnkaEnrichment
-from ....core.errors import MissingAssetError, RecordUnavailableError, ResponseValidationError
+from ....core.errors import (
+    CharacterNotFoundError,
+    ConfigurationError,
+    MissingAssetError,
+    RecordUnavailableError,
+    ResponseValidationError,
+)
 from ....core.locale import Language
-from ....core.models import AssetPolicy, IconSources, Issue, ResponseMeta
+from ....core.models import AssetPolicy, IconSources, Issue, PlayerInfo, ResponseMeta
 from ..assets.store import AssetStore
 from ..enums import Element, Path, StatType, TraceType
 from ..models.character import (
     Character,
+    CharacterIcon,
+    CharacterSummary,
     Eidolon,
     LightCone,
     LightConeIcon,
+    LightConeSummary,
     Player,
     Relic,
     Stat,
     Trace,
 )
-from ..models.showcase import EnkaShowcase, OwnedShowcase
+from ..models.characters import EnkaCharacters, OwnedCharacters
+from ..models.profile import EnkaProfile
 
 _PROPERTIES: dict[int, StatType] = {
     1: StatType.MAX_HP,
@@ -182,19 +192,21 @@ def _trace(raw: dict[str, Any]) -> Trace:
     )
 
 
-def parse_owner_showcase(
+def parse_owner_characters(
     data: dict[str, Any],
     uid: str,
     language: Language,
     policy: AssetPolicy = AssetPolicy.STRICT,
     *,
     assets: AssetStore | None = None,
-) -> OwnedShowcase:
+    player: PlayerInfo | None = None,
+    character_id: int | None = None,
+) -> OwnedCharacters:
     """Parse owner character data without depending on Enka asset availability."""
     try:
         descriptions = data.get("property_info", {})
         characters = []
-        for raw in data["avatar_list"]:
+        for raw in select_characters(data["avatar_list"], "id", character_id, "hoyolab"):
             if not raw.get("properties") or not raw.get("skills"):
                 raise RecordUnavailableError(
                     "Detailed character builds require matching owner cookies.",
@@ -224,12 +236,21 @@ def parse_owner_showcase(
             equipment = raw.get("equip")
             cone = None
             if equipment and int(equipment.get("id", 0)):
+                cone_path = Path.NONE
+                if assets is not None:
+                    try:
+                        cone_path = Path(
+                            assets.lookup("light_cone", equipment["id"])["AvatarBaseType"]
+                        )
+                    except (MissingAssetError, KeyError, ValueError):
+                        pass
                 cone = LightCone(
                     id=equipment["id"],
                     level=equipment["level"],
                     ascension=None,
                     superimpose=equipment["rank"],
                     name=equipment["name"],
+                    path=cone_path,
                     stats=[],
                     rarity=equipment["rarity"],
                     icon=LightConeIcon(light_cone_id=equipment["id"]),
@@ -244,6 +265,7 @@ def parse_owner_showcase(
                 id=raw["id"],
                 level=raw["level"],
                 ascension=None,
+                icon=CharacterIcon(character_id=raw["id"]),
                 name=raw["name"],
                 rarity=raw["rarity"],
                 element=element,
@@ -279,6 +301,8 @@ def parse_owner_showcase(
                 enhancement_id=raw.get("cur_enhanced_id"),
                 figure_path=raw.get("figure_path"),
             )
+            if cone is not None and cone.path == Path.NONE:
+                character.missing_fields.append("light_cone.path")
             unknown = [str(kind) for kind in character.stats if str(kind).startswith("hoyolab:")]
             if unknown:
                 character.issues.append(
@@ -291,13 +315,14 @@ def parse_owner_showcase(
             if assets is not None:
                 _map_icons(character, assets, "hoyolab")
             characters.append(character)
-        return OwnedShowcase(
+        return OwnedCharacters(
             meta=ResponseMeta(
                 provider="hoyolab",
                 language=language,
                 issues=[issue for character in characters for issue in character.issues],
             ),
             uid=uid,
+            player=player if player is not None else PlayerInfo(uid=uid),
             characters=characters,
         )
     except (ValidationError, KeyError, TypeError, ValueError):
@@ -306,12 +331,14 @@ def parse_owner_showcase(
         ) from None
 
 
-def parse_enka_showcase(
+def parse_enka_characters(
     data: dict[str, Any],
     language: Language,
     assets: AssetStore,
     policy: AssetPolicy = AssetPolicy.STRICT,
-) -> EnkaShowcase:
+    *,
+    character_id: int | None = None,
+) -> EnkaCharacters:
     """Parse raw Enka builds using only injected, preloaded metadata."""
     try:
         detail = copy.deepcopy(data["detailInfo"])
@@ -320,7 +347,9 @@ def parse_enka_showcase(
         )
         characters = []
         issues = []
-        for payload in detail.get("avatarDetailList", []):
+        for payload in select_characters(
+            detail.get("avatarDetailList", []), "avatarId", character_id, "enka"
+        ):
             character = Character.model_validate(payload)
             enrichment._missing_assets = False
             try:
@@ -342,13 +371,9 @@ def parse_enka_showcase(
             }
             _map_icons(character, assets, "enka")
             characters.append(character)
-        player = Player.model_validate(detail)
-        enrichment._post_process_player(player)
-        if enrichment._missing_assets and not issues:
-            if policy == AssetPolicy.STRICT:
-                raise MissingAssetError("player_enrichment", "avatar", assets.version)
-            issues.append(Issue(code="missing_assets", message="Player metadata is incomplete."))
-        return EnkaShowcase(
+        player, player_issues = parse_enka_player(data, assets, policy)
+        issues.extend(player_issues)
+        return EnkaCharacters(
             meta=ResponseMeta(provider="enka", language=language, issues=issues),
             uid=str(data["uid"]),
             characters=characters,
@@ -359,6 +384,192 @@ def parse_enka_showcase(
     except (ValidationError, KeyError, TypeError, ValueError):
         raise ResponseValidationError(
             "Unsupported Enka showcase response.", provider="enka", endpoint="showcase"
+        ) from None
+
+
+def validate_character_id(value: int | str) -> int:
+    """Normalize an exact game character/form ID without accepting booleans or floats."""
+    normalized = str(value).strip()
+    if (
+        isinstance(value, bool)
+        or not normalized.isascii()
+        or not normalized.isdigit()
+        or int(normalized) < 1
+    ):
+        raise ConfigurationError("A character ID must be a positive integer.")
+    return int(normalized)
+
+
+def select_characters(
+    entries: list[dict[str, Any]], key: str, character_id: int | None, provider: str
+) -> list[dict[str, Any]]:
+    """Filter raw entries before parsing builds or resolving their metadata."""
+    if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
+        raise ResponseValidationError("Unsupported character list.", provider=provider)
+    if character_id is None:
+        return entries
+    matching = [entry for entry in entries if str(entry.get(key)) == str(character_id)]
+    if not matching:
+        raise CharacterNotFoundError(character_id, provider=provider)
+    return matching
+
+
+def parse_enka_player(
+    data: dict[str, Any], assets: AssetStore, policy: AssetPolicy = AssetPolicy.STRICT
+) -> tuple[Player, list[Issue]]:
+    """Parse player information without inspecting or calculating any character build."""
+    try:
+        player = Player.model_validate(data["detailInfo"])
+        if str(player.uid) != str(data["uid"]):
+            raise ValueError("Player UID mismatch")
+        issues = []
+        try:
+            icon = assets.lookup("avatars", player.icon)["Icon"]
+            player.icon = "https://enka.network/ui/hsr/" + icon.lstrip("/")
+        except (MissingAssetError, KeyError):
+            if policy == AssetPolicy.STRICT:
+                raise MissingAssetError("avatars", player.icon, assets.version) from None
+            player.icon = ""
+            issues.append(Issue(code="missing_assets", message="Player icon metadata is missing."))
+        return player, issues
+    except (ValidationError, KeyError, TypeError, ValueError):
+        raise ResponseValidationError(
+            "Unsupported Enka player response.", provider="enka", endpoint="showcase"
+        ) from None
+
+
+def parse_owner_summaries(
+    data: dict[str, Any], assets: AssetStore, policy: AssetPolicy = AssetPolicy.STRICT
+) -> tuple[list[CharacterSummary], list[Issue]]:
+    """Project the index's entire owned roster without requiring detailed build fields."""
+    try:
+        characters = []
+        issues = []
+        for raw in select_characters(data["avatar_list"], "id", None, "hoyolab"):
+            element = _ELEMENTS.get(str(raw["element"]).lower())
+            path = _PATHS.get(int(raw["base_type"]))
+            if element is None or path is None:
+                raise MissingAssetError("element_or_path_mapping", str(raw["id"]), "builtin-1")
+            cone = None
+            equipment = raw.get("equip")
+            if equipment and int(equipment.get("id", 0)):
+                cone_path = None
+                try:
+                    cone_path = Path(assets.lookup("light_cone", equipment["id"])["AvatarBaseType"])
+                except (MissingAssetError, KeyError, ValueError):
+                    if policy == AssetPolicy.STRICT:
+                        raise MissingAssetError(
+                            "light_cone", str(equipment["id"]), assets.version
+                        ) from None
+                    issues.append(
+                        Issue(code="missing_assets", message="Light-cone path is missing.")
+                    )
+                cone = LightConeSummary(
+                    name=equipment["name"],
+                    rarity=equipment["rarity"],
+                    path=cone_path,
+                    icon=equipment.get("icon") or None,
+                    level=equipment["level"],
+                )
+            characters.append(
+                CharacterSummary(
+                    id=raw["id"],
+                    name=raw["name"],
+                    level=raw["level"],
+                    rarity=raw["rarity"],
+                    path=path,
+                    element=element,
+                    icon=raw.get("icon") or None,
+                    light_cone=cone,
+                )
+            )
+        return characters, issues
+    except (ValidationError, KeyError, TypeError, ValueError):
+        raise ResponseValidationError(
+            "Unsupported compact owner roster.", endpoint="index"
+        ) from None
+
+
+def parse_enka_profile(
+    data: dict[str, Any],
+    language: Language,
+    assets: AssetStore,
+    policy: AssetPolicy = AssetPolicy.STRICT,
+) -> EnkaProfile:
+    """Read public roster metadata without parsing relics, traces or final statistics."""
+    try:
+        player, issues = parse_enka_player(data, assets, policy)
+        names = _TextMap(assets.lookup("text_map", language.value))
+        characters = []
+        for raw in select_characters(
+            data["detailInfo"].get("avatarDetailList", []), "avatarId", None, "enka"
+        ):
+            identifier = raw["avatarId"]
+            name = rarity = path = element = None
+            try:
+                entry = assets.lookup("characters", identifier)
+                name = names[entry["AvatarName"]["Hash"]]
+                rarity = entry["Rarity"]
+                path = Path(entry["AvatarBaseType"])
+                element = Element(entry["Element"])
+            except (MissingAssetError, KeyError, ValueError):
+                if policy == AssetPolicy.STRICT:
+                    raise MissingAssetError("characters", str(identifier), assets.version) from None
+                issues.append(
+                    Issue(
+                        code="missing_assets", message="Character summary metadata is incomplete."
+                    )
+                )
+            cone = None
+            equipment = raw.get("equipment")
+            if equipment and int(equipment.get("tid", 0)):
+                cone_name = cone_rarity = cone_path = None
+                try:
+                    entry = assets.lookup("light_cone", equipment["tid"])
+                    cone_name = names[entry["EquipmentName"]["Hash"]]
+                    cone_rarity = entry["Rarity"]
+                    cone_path = Path(entry["AvatarBaseType"])
+                except (MissingAssetError, KeyError, ValueError):
+                    if policy == AssetPolicy.STRICT:
+                        raise MissingAssetError(
+                            "light_cone", str(equipment["tid"]), assets.version
+                        ) from None
+                    issues.append(
+                        Issue(
+                            code="missing_assets",
+                            message="Light-cone summary metadata is incomplete.",
+                        )
+                    )
+                cone = LightConeSummary(
+                    name=cone_name,
+                    rarity=cone_rarity,
+                    path=cone_path,
+                    icon=LightConeIcon(light_cone_id=equipment["tid"]).image,
+                    level=equipment["level"],
+                )
+            characters.append(
+                CharacterSummary(
+                    id=identifier,
+                    icon=CharacterIcon(character_id=identifier).round,
+                    rarity=rarity,
+                    path=path,
+                    element=element,
+                    level=raw["level"],
+                    name=name,
+                    light_cone=cone,
+                )
+            )
+        return EnkaProfile(
+            meta=ResponseMeta(provider="enka", language=language, issues=issues),
+            uid=str(data["uid"]),
+            player=player,
+            characters=characters,
+            ttl=data.get("ttl", 0),
+            region=data.get("region"),
+        )
+    except (ValidationError, KeyError, TypeError, ValueError):
+        raise ResponseValidationError(
+            "Unsupported Enka profile response.", provider="enka", endpoint="showcase"
         ) from None
 
 

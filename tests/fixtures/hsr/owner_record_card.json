@@ -1,0 +1,12 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "list": [
+      {"has_role": true, "game_id": 2, "game_role_id": "800000001", "nickname": "Other Game", "region": "prod_official_asia", "level": 60},
+      {"has_role": true, "game_id": 6, "game_role_id": "800000002", "nickname": "Other Role", "region": "prod_official_asia", "level": 70},
+      {"has_role": true, "game_id": 6, "game_role_id": "800000001", "nickname": "Other Region", "region": "prod_official_usa", "level": 70},
+      {"has_role": true, "game_id": 6, "game_role_id": "800000001", "nickname": "Fixture Player", "region": "prod_official_asia", "region_name": "Asia Server", "level": 70, "background_image": "https://example.invalid/game-card-banner.png"}
+    ]
+  }
+}
