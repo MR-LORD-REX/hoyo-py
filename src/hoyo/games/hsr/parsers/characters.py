@@ -114,6 +114,13 @@ _ELEMENTS = {
     "quantum": Element.QUANTUM,
     "imaginary": Element.IMAGINARY,
 }
+_ASCENSION_BREAKPOINTS = (20, 30, 40, 50, 60, 70)
+
+
+def _ascension_for_level(level: int) -> int:
+    if isinstance(level, bool) or not isinstance(level, int) or not 1 <= level <= 80:
+        raise ValueError("Unsupported character or light-cone level")
+    return sum(level > breakpoint for breakpoint in _ASCENSION_BREAKPOINTS)
 
 
 class _TextMap:
@@ -247,7 +254,8 @@ def parse_owner_characters(
                 cone = LightCone(
                     id=equipment["id"],
                     level=equipment["level"],
-                    ascension=None,
+                    ascension=_ascension_for_level(equipment["level"]),
+                    ascension_inferred=True,
                     superimpose=equipment["rank"],
                     name=equipment["name"],
                     path=cone_path,
@@ -264,7 +272,8 @@ def parse_owner_characters(
             character = Character(
                 id=raw["id"],
                 level=raw["level"],
-                ascension=None,
+                ascension=_ascension_for_level(raw["level"]),
+                ascension_inferred=True,
                 icon=CharacterIcon(character_id=raw["id"]),
                 name=raw["name"],
                 rarity=raw["rarity"],
@@ -293,7 +302,7 @@ def parse_owner_characters(
                     "avatar": IconSources(hoyolab=raw.get("icon") or None),
                     "portrait": IconSources(hoyolab=raw.get("image") or None),
                 },
-                missing_fields=["ascension", "light_cone.stats"] if cone else ["ascension"],
+                missing_fields=["ascension"] if raw["level"] in _ASCENSION_BREAKPOINTS else [],
                 servant_detail=raw.get("servant_detail"),
                 special_skills=raw.get("special_skills", []),
                 series_skill=raw.get("series_skill", []),
@@ -301,6 +310,10 @@ def parse_owner_characters(
                 enhancement_id=raw.get("cur_enhanced_id"),
                 figure_path=raw.get("figure_path"),
             )
+            if cone is not None:
+                character.missing_fields.append("light_cone.stats")
+                if cone.level in _ASCENSION_BREAKPOINTS:
+                    character.missing_fields.append("light_cone.ascension")
             if cone is not None and cone.path == Path.NONE:
                 character.missing_fields.append("light_cone.path")
             unknown = [str(kind) for kind in character.stats if str(kind).startswith("hoyolab:")]

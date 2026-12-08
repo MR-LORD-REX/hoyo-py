@@ -15,8 +15,9 @@ def test_native_localized_showcase_fixtures(load_fixture, language):
     result = parse_owner_characters(raw, "800000001", language)
     assert result.meta.language == language
     assert result.characters[0].name == raw["avatar_list"][0]["name"]
-    assert result.characters[0].ascension is None
-    assert result.characters[0].max_level is None
+    assert result.characters[0].ascension == 6
+    assert result.characters[0].max_level == 80
+    assert result.characters[0].ascension_inferred
     assert raw == original
     restored = type(result).model_validate_json(result.model_dump_json())
     assert restored.characters[0].stats == result.characters[0].stats
@@ -33,7 +34,8 @@ def test_native_units_relic_slots_and_roll_precision(load_fixture):
     assert all(not relic.sub_affix_list for relic in character.relics)
     assert all(relic.main_affix_id is None for relic in character.relics)
     assert all(relic.icon_sources.hoyolab for relic in character.relics)
-    assert character.light_cone.ascension is None
+    assert character.light_cone.ascension == 6
+    assert character.light_cone.ascension_inferred
     assert not character.light_cone.stats_available
     assert any(
         stat.type == StatType.CRIT_RATE_BASE for relic in character.relics for stat in relic.stats
@@ -51,6 +53,58 @@ def test_native_character_icon_helpers_use_roster_ids(load_fixture):
         assert character.icon.round.endswith(f"/{character.id}.png")
         assert character.icon.gacha.endswith(f"/{character.id}.png")
         assert character.icon.card.endswith(f"/{character.id}.png")
+
+
+@pytest.mark.parametrize(
+    "level,ascension,max_level,ambiguous",
+    [
+        (1, 0, 20, False),
+        (20, 0, 20, True),
+        (21, 1, 30, False),
+        (30, 1, 30, True),
+        (31, 2, 40, False),
+        (40, 2, 40, True),
+        (41, 3, 50, False),
+        (50, 3, 50, True),
+        (51, 4, 60, False),
+        (60, 4, 60, True),
+        (61, 5, 70, False),
+        (70, 5, 70, True),
+        (71, 6, 80, False),
+        (80, 6, 80, False),
+    ],
+)
+def test_native_ascension_uses_crossed_level_caps(
+    load_fixture, level, ascension, max_level, ambiguous
+):
+    raw = load_fixture("owner_avatar_info")["data"]
+    raw["avatar_list"] = raw["avatar_list"][:1]
+    raw["avatar_list"][0]["level"] = level
+    raw["avatar_list"][0]["equip"]["level"] = level
+    original = copy.deepcopy(raw)
+    character = parse_owner_characters(raw, "800000001", Language.ENGLISH).characters[0]
+    for item in (character, character.light_cone):
+        assert item.ascension == ascension
+        assert item.ascension_inferred
+        assert item.max_level == max_level
+    assert ("ascension" in character.missing_fields) is ambiguous
+    assert ("light_cone.ascension" in character.missing_fields) is ambiguous
+    assert raw == original
+
+
+@pytest.mark.parametrize("level", [0, 81, True, 20.5])
+@pytest.mark.parametrize("target", ["character", "light_cone"])
+def test_native_ascension_rejects_unsupported_levels(load_fixture, level, target):
+    from hoyo.errors import ResponseValidationError
+
+    raw = load_fixture("owner_avatar_info")["data"]
+    entry = raw["avatar_list"][0]
+    if target == "light_cone":
+        entry = entry["equip"]
+    entry["level"] = level
+    with pytest.raises(ResponseValidationError) as error:
+        parse_owner_characters(raw, "800000001", Language.ENGLISH)
+    assert error.value.endpoint == "avatar/info"
 
 
 def test_public_characters_are_not_promoted_to_complete_private_builds(load_fixture):
@@ -129,6 +183,9 @@ def test_enka_stats_match_pinned_upstream_baseline(load_fixture, asset_store):
     result = parse_enka_characters(raw, Language.ENGLISH, asset_store)
     expected = load_fixture("expected_enka_stats")["stats"]
     for character in result.characters:
+        assert not character.ascension_inferred
+        if character.light_cone is not None:
+            assert not character.light_cone.ascension_inferred
         assert {str(key): stat.value for key, stat in character.stats.items()} == pytest.approx(
             expected[str(character.id)]
         )

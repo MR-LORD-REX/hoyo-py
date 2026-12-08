@@ -26,10 +26,22 @@ does not pretend rounded display values have Enka calculation precision.
 Relic/trace contribution properties use upstream base-stat enum keys (for
 example `CRIT_RATE_BASE`), while final character stats use `CRIT_RATE`.
 
-Native responses do not report character/light-cone ascension or the cone's
-isolated stat block: these use `None`/`stats_available=False`, and `max_level`
-is `None` when ascension is unknown. Relic `reported_roll_counts` preserves
-native counts, without inventing exact sub-affix IDs or step sizes.
+Native character and light-cone ascension is inferred from the level caps
+20, 30, 40, 50, 60 and 70. Levels 1 to 20 imply phase 0, levels 21 to 30 imply
+phase 1, and so on through levels 71 to 80 at phase 6. Both models set
+`ascension_inferred=True`; Enka's reported promotion values keep it `False`.
+`max_level` follows the inferred phase.
+
+At exactly a breakpoint, the player may already have ascended without leveling
+again. The inferred phase and `max_level` therefore represent the minimum
+supported by the visible level, not a confirmed current promotion. These
+entries retain `ascension` or `light_cone.ascension` in `missing_fields` to
+identify that ambiguity.
+
+The native cone's isolated stat block remains unavailable:
+`light_cone.stats=[]` and `stats_available=False`. Relic
+`reported_roll_counts` preserves native counts, without inventing exact
+sub-affix IDs or step sizes.
 
 Native light-cone paths are filled when an already loaded `AssetStore` contains
 the cone's metadata. Otherwise, `Path.NONE` and `missing_fields` mark the missing

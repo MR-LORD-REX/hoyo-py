@@ -25,3 +25,5 @@ revisions and checksums are recorded in downloaded snapshots; data is not bundle
 Known native relic contributions use the same base-stat keys as the copied
 Enka models. Elation's base contribution key was added from the observed
 metadata. Computed-field inputs are discarded before normalized round trips.
+Character and light-cone models distinguish level-inferred ascension from
+promotion values reported by Enka.
