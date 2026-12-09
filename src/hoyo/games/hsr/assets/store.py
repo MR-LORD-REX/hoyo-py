@@ -274,9 +274,7 @@ class AssetStore:
         self._snapshot_loaded = True
         return True
 
-    def _load_result(
-        self, source: Literal["memory", "snapshot", "stale"]
-    ) -> AssetLoadResult:
+    def _load_result(self, source: Literal["memory", "snapshot", "stale"]) -> AssetLoadResult:
         snapshot = self.path / "snapshot.json"
         return AssetLoadResult(
             version=self.version,

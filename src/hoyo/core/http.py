@@ -227,9 +227,7 @@ class HttpClient:
                         retry_after = _retry_after(response.headers.get("Retry-After"))
                         if status == 429 or status in {500, 502, 503, 504}:
                             delay = (
-                                retry_after
-                                if retry_after is not None
-                                else 0.25 * 2**attempt_index
+                                retry_after if retry_after is not None else 0.25 * 2**attempt_index
                             )
                             if attempt_index < self.max_retries and delay <= 10:
                                 if status >= 500:
