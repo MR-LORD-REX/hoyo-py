@@ -1,7 +1,7 @@
 # Production deployment
 
 This page describes the operational boundaries of `hoyo-py` when it is used by
-a service, bot or scheduled worker. The library is currently an alpha release;
+a service, bot or scheduled worker. The library is currently a beta release;
 provider behavior, response models and supported coverage can change before a
 stable compatibility policy is declared.
 
@@ -74,12 +74,28 @@ Enka and some detailed build parsing require the HSR metadata snapshot. A cold
 `AssetStore` can perform a network download during the first applicable fetch;
 that makes a user request depend on GitHub availability and asset validation.
 
-For production, use a deployment or maintenance step to call
-`update_assets()` once, persist the configured asset directory, and then start
-workers with that directory available. Avoid having every worker refresh the
-same snapshot at startup. Keep `AssetPolicy.STRICT` when complete enrichment is
-required; choose `BEST_EFFORT` only when the application can explain and handle
-partial character data.
+Preload the snapshot during deployment or application startup with
+`load_assets()`. Persist the configured asset directory so each worker can load
+the same snapshot without refreshing it:
+
+```python
+from hoyo import AssetStore, Hoyo
+
+
+async with Hoyo.EnkaHSR(asset_store=AssetStore(".cache/hsr")) as client:
+    assets = await client.load_assets()
+    print(assets.version, assets.source, assets.stale)
+```
+
+Use `refresh=True` for an intentional refresh. With the default
+`allow_stale=True`, a failed refresh keeps a previously validated snapshot
+available and returns `stale=True`; a corrupt snapshot is never used as
+fallback. When requesting a refresh, set `allow_stale=False` if startup must
+fail unless that refresh succeeds. Avoid having every worker refresh the same
+snapshot at startup. Keep
+`AssetPolicy.STRICT` when complete enrichment is required; choose
+`BEST_EFFORT` only when the application can explain and handle partial
+character data.
 
 ## Timeouts and retries
 
@@ -100,15 +116,43 @@ automatic wait cap, schedule a later attempt in the application instead.
 
 ## Observability
 
-`debug=True` emits safe provider/endpoint/action events through the `hoyo`
-logger, but it is not a metrics system. Instrument the application boundary
-around SDK calls and record at least:
+Pass `observer=` to either client to receive typed `HttpEvent` records for
+requests, retries, cache activity, provider availability, validation failures
+and asset loading. `debug=True` sends the same safe event details through the
+`hoyo` logger. The callback runs synchronously on the event loop, so keep it
+fast and non-blocking; callback exceptions are contained by the SDK.
 
-- provider and endpoint;
-- request duration and outcome;
-- retry count, HTTP status and provider `retcode` when available;
-- cache hit/miss and asset snapshot version;
-- partial-data issue codes and response-validation failures.
+Each event includes a stable name, provider and endpoint, with duration, status,
+attempt, retry delay, provider return code and exception class when available.
+No request URL, parameters, UID, credentials, body or exception message is
+included. Common names include `request.complete`, `request.retry`,
+`request.error`, `provider.available`, `provider.unavailable`, `provider.error`,
+`response.validation_error`, `cache.hit`, `cache.miss` and `assets.load.*`.
+Completed request duration covers the full retry sequence; retry events report
+the individual attempt duration. Forward the event fields to the application's
+metrics or tracing system:
+
+```python
+from hoyo import Hoyo, HttpEvent
+
+
+def observe(event: HttpEvent) -> None:
+    metrics.record(
+        name=event.name,
+        provider=event.provider,
+        endpoint=event.endpoint,
+        duration=event.duration,
+        status=event.status,
+        attempt=event.attempt,
+        retry_after=event.retry_after,
+        retcode=event.retcode,
+        error=event.error,
+    )
+
+
+async with Hoyo.EnkaHSR(observer=observe) as client:
+    await client.fetch_profile(uid)
+```
 
 Never record cookie values, private response bodies or unredacted owner data.
 Use request correlation IDs in the application rather than adding credentials
@@ -130,6 +174,6 @@ affected feature rather than treating missing records as zero progress.
 ## Upgrade policy
 
 Review the changelog, generated model documentation and support matrix before
-upgrading. Alpha releases do not promise backward compatibility. Pin a known
+upgrading. Beta releases do not promise full backward compatibility. Pin a known
 working version, rehearse rollback, and promote upgrades only after the normal
 offline validation suite and an appropriate live smoke check pass.

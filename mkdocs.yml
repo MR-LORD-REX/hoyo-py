@@ -55,6 +55,7 @@ nav:
       - Configuration: reference/core.md
       - Response metadata: reference/models.md
       - Response caching: reference/caching.md
+      - Compatibility: reference/compatibility.md
   - Games:
       - Supported games: games/index.md
       - "Honkai: Star Rail":

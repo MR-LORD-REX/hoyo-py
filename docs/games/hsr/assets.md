@@ -13,15 +13,20 @@ update leaves the previous snapshot intact.
 from hoyo import AssetStore, Hoyo
 
 
-async def refresh() -> None:
+async def preload() -> None:
     async with Hoyo.EnkaHSR(asset_store=AssetStore(".cache/hsr")) as client:
-        update = await client.update_assets(force=True)
-        print(update.version, update.files)
+        loaded = await client.load_assets()
+        print(loaded.version, loaded.source, loaded.stale)
 ```
 
-The platform cache is used by default. `force=True` communicates explicit
-refresh intent; every update revalidates sources. A corrupt snapshot raises
-`AssetError`; an explicit update repairs it. A new character absent from a
+The platform cache is used by default. Call `load_assets()` during startup to
+move a cold download out of the first user request. `refresh=True` requests a
+new revision-pinned snapshot. With `allow_stale=True` (the default), a failed
+refresh returns the previously validated snapshot with `stale=True`; an invalid
+snapshot is never used as fallback. `EnkaHSRClient.update_assets()` remains
+available for explicit updates. Use
+`load_assets(refresh=True, allow_stale=False)` to raise when the requested
+refresh fails. A new character absent from a
 snapshot raises `MissingAssetError` with the table/key/version and update
 guidance. There is no silent provider fallback.
 

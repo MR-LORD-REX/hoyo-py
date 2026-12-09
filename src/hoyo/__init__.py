@@ -7,7 +7,8 @@ from .core.auth import Credentials
 from .core.cache import Cache, MemoryCache, NullCache, default_cache
 from .core.locale import Language
 from .core.models import AssetPolicy, IconSources, PlayerInfo, VerificationResult
-from .games.hsr.assets import AssetStore
+from .core.observability import HttpEvent, HttpObserver
+from .games.hsr.assets import AssetLoadResult, AssetStore
 from .games.hsr.client import HSRClient
 from .games.hsr.enka_client import EnkaHSRClient
 from .games.hsr.enums import Element, Mode, Path, RelicType, Schedule, Server, StatType, TraceType
@@ -23,10 +24,13 @@ __all__ = [
     "default_cache",
     "PlayerInfo",
     "VerificationResult",
+    "HttpEvent",
+    "HttpObserver",
     "Language",
     "AssetPolicy",
     "IconSources",
     "AssetStore",
+    "AssetLoadResult",
     "HSRClient",
     "EnkaHSRClient",
     "Element",

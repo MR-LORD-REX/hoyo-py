@@ -25,9 +25,17 @@ asset revisions and the documented retry/error behavior. Keep a rollback target
 for the last known-good package and asset snapshot.
 
 The PyPI distribution name is `hoyo-py`; the Python import remains `hoyo`.
-The first alpha release is `0.1.0a2`; PyPI publication is planned and backward
-compatibility is not yet promised. Broader roster/region coverage and ongoing
-upstream monitoring remain part of production qualification.
+The release workflow uses PyPI Trusted Publishing. Its publisher configuration
+must match repository `MR-LORD-REX/hoyo-py`, workflow `release.yml` and GitHub
+environment `pypi`. The publish job requests only the OIDC token permission and
+does not use a long-lived PyPI API token. It publishes the built artifact with
+PyPI attestations enabled. GitHub environment reviewer rules are managed in the
+repository settings; the current `pypi` environment has no required reviewer.
+
+The current beta release is `0.1.0b1`; the tagged release workflow publishes it
+to PyPI and backward compatibility is not yet promised. Broader roster/region
+coverage and ongoing upstream monitoring remain part of production
+qualification.
 
 Until a stable release policy is published, treat model fields, aliases,
 provider routing and undocumented upstream values as changeable. Pin versions

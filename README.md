@@ -10,7 +10,7 @@ Requires Python 3.11+.
 pip install hoyo-py
 ```
 
-PyPI publication is planned. The Python import is `hoyo`.
+The current release is `0.1.0b1`; the Python import is `hoyo`.
 
 ## Basic usage
 

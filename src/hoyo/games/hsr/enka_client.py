@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from types import TracebackType
-from typing import Any
+from typing import Any, Callable, TypeVar
 
 import aiohttp
 
@@ -13,7 +13,8 @@ from ...core.errors import ConfigurationError, RecordUnavailableError, ResponseV
 from ...core.http import HttpClient
 from ...core.locale import Language
 from ...core.models import AssetPolicy, Issue, VerificationResult
-from .assets import AssetStore, AssetUpdateResult
+from ...core.observability import HttpObserver
+from .assets import AssetLoadResult, AssetStore, AssetUpdateResult
 from .endpoints import ENKA_UID_URL
 from .models.character import Player
 from .models.characters import EnkaCharacter, EnkaCharacters
@@ -24,6 +25,8 @@ from .parsers.characters import (
     parse_enka_profile,
     validate_character_id,
 )
+
+Parsed = TypeVar("Parsed")
 
 
 class EnkaHSRClient:
@@ -37,6 +40,7 @@ class EnkaHSRClient:
         asset_store: Optional preloaded or custom-directory snapshot store.
         debug: Emit safe detailed events to the hoyo logger.
         max_retries: Maximum retries for transient idempotent failures.
+        observer: Optional synchronous callback receiving redacted HttpEvent records.
     """
 
     def __init__(
@@ -49,11 +53,17 @@ class EnkaHSRClient:
         asset_store: AssetStore | None = None,
         debug: bool = False,
         max_retries: int = 2,
+        observer: HttpObserver | None = None,
     ) -> None:
         self.lang = Language.parse(lang)
         self.assets = asset_store if asset_store is not None else AssetStore()
         self._http = HttpClient(
-            session=session, timeout=timeout, cache=cache, debug=debug, max_retries=max_retries
+            session=session,
+            timeout=timeout,
+            cache=cache,
+            debug=debug,
+            max_retries=max_retries,
+            observer=observer,
         )
 
     async def __aenter__(self) -> EnkaHSRClient:
@@ -84,6 +94,41 @@ class EnkaHSRClient:
         """
         return await self.assets.update(self._http, force=force)
 
+    async def load_assets(
+        self, *, refresh: bool = False, allow_stale: bool = True
+    ) -> AssetLoadResult:
+        """Preload HSR metadata before serving requests.
+
+        Args:
+            refresh: Download a new revision-pinned snapshot even when one is loaded.
+            allow_stale: Keep a valid loaded snapshot if a requested refresh fails.
+        Returns:
+            AssetLoadResult identifying the loaded snapshot and whether it is stale.
+        Raises:
+            AssetUpdateError: Initial loading fails or a refresh fails with stale fallback disabled.
+        """
+        return await self.assets.load(self._http, refresh=refresh, allow_stale=allow_stale)
+
+    def _parse_response(
+        self,
+        parser: Callable[..., Parsed],
+        endpoint: str,
+        *args: Any,
+        **kwargs: Any,
+    ) -> Parsed:
+        try:
+            return parser(*args, **kwargs)
+        except ResponseValidationError as error:
+            self._http.event(
+                "response.validation_error",
+                "enka",
+                endpoint,
+                status=error.status,
+                retcode=error.retcode,
+                error=type(error).__name__,
+            )
+            raise
+
     async def _fetch_raw(self, uid: int | str) -> dict[str, Any]:
         target = validate_uid(uid)
         raw = await self._http.get_json(
@@ -94,6 +139,12 @@ class EnkaHSRClient:
             respect_ttl=True,
         )
         if str(raw.get("uid")) != target:
+            self._http.event(
+                "response.validation_error",
+                "enka",
+                "showcase",
+                error="ResponseValidationError",
+            )
             raise ResponseValidationError(
                 "Enka response does not match the requested game UID.",
                 provider="enka",
@@ -118,7 +169,9 @@ class EnkaHSRClient:
         """
         raw = await self._fetch_raw(uid)
         await self.assets.ensure(self._http)
-        return parse_enka_characters(raw, self.lang, self.assets, asset_policy)
+        return self._parse_response(
+            parse_enka_characters, "showcase", raw, self.lang, self.assets, asset_policy
+        )
 
     async def fetch_profile(
         self, uid: int | str, *, asset_policy: AssetPolicy = AssetPolicy.STRICT
@@ -136,7 +189,9 @@ class EnkaHSRClient:
         """
         raw = await self._fetch_raw(uid)
         await self.assets.ensure(self._http)
-        return parse_enka_profile(raw, self.lang, self.assets, asset_policy)
+        return self._parse_response(
+            parse_enka_profile, "showcase", raw, self.lang, self.assets, asset_policy
+        )
 
     async def fetch_character(
         self,
@@ -160,8 +215,14 @@ class EnkaHSRClient:
         identifier = validate_character_id(character_id)
         raw = await self._fetch_raw(uid)
         await self.assets.ensure(self._http)
-        result = parse_enka_characters(
-            raw, self.lang, self.assets, asset_policy, character_id=identifier
+        result = self._parse_response(
+            parse_enka_characters,
+            "showcase",
+            raw,
+            self.lang,
+            self.assets,
+            asset_policy,
+            character_id=identifier,
         )
         return EnkaCharacter(
             meta=result.meta,
@@ -189,7 +250,9 @@ class EnkaHSRClient:
         try:
             raw = await self._fetch_raw(uid)
             await self.assets.ensure(self._http)
-            player, issues = parse_enka_player(raw, self.assets, asset_policy)
+            player, issues = self._parse_response(
+                parse_enka_player, "showcase", raw, self.assets, asset_policy
+            )
             return VerificationResult[Player](
                 success=True, player=player, issue=issues[0] if issues else None
             )

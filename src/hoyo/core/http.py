@@ -10,6 +10,7 @@ import logging
 import random
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
+from time import perf_counter
 from typing import Any
 
 import aiohttp
@@ -26,6 +27,7 @@ from .errors import (
     ResponseValidationError,
     TransportError,
 )
+from .observability import HttpEvent, HttpObserver
 
 logger = logging.getLogger("hoyo.http")
 
@@ -42,6 +44,7 @@ class HttpClient:
         debug: bool = False,
         max_retries: int = 2,
         concurrency: int = 4,
+        observer: HttpObserver | None = None,
     ) -> None:
         if timeout <= 0 or max_retries < 0 or concurrency < 1:
             raise ConfigurationError(
@@ -54,12 +57,53 @@ class HttpClient:
         self.max_retries = max_retries
         self.cache = cache if cache is not None else default_cache
         self.debug = debug
+        self.observer = observer
         self._semaphore = asyncio.Semaphore(concurrency)
         self._inflight: dict[str, asyncio.Task[dict[str, Any]]] = {}
 
-    def event(self, name: str, provider: str = "", endpoint: str = "") -> None:
+    def event(
+        self,
+        name: str,
+        provider: str = "",
+        endpoint: str = "",
+        *,
+        duration: float | None = None,
+        status: int | None = None,
+        attempt: int | None = None,
+        retry_after: float | None = None,
+        retcode: int | None = None,
+        error: str | None = None,
+    ) -> None:
+        event = HttpEvent(
+            name=name,
+            provider=provider,
+            endpoint=endpoint,
+            duration=duration,
+            status=status,
+            attempt=attempt,
+            retry_after=retry_after,
+            retcode=retcode,
+            error=error,
+        )
         if self.debug:
-            logger.debug("%s provider=%s endpoint=%s", name, provider, endpoint)
+            logger.debug(
+                "%s provider=%s endpoint=%s status=%s attempt=%s duration=%s "
+                "retry_after=%s retcode=%s error=%s",
+                event.name,
+                event.provider,
+                event.endpoint,
+                event.status,
+                event.attempt,
+                event.duration,
+                event.retry_after,
+                event.retcode,
+                event.error,
+            )
+        if self.observer is not None:
+            try:
+                self.observer(event)
+            except Exception:
+                logger.warning("HTTP observer callback failed")
 
     def session(self) -> aiohttp.ClientSession:
         if self._closed:
@@ -125,6 +169,7 @@ class HttpClient:
             return cached
         task = self._inflight.get(key)
         if task is None:
+            self.event("cache.miss", provider, endpoint)
 
             async def request() -> dict[str, Any]:
                 result = await self._request(url, provider, endpoint, params, headers, cookies)
@@ -147,6 +192,8 @@ class HttpClient:
                     completed.exception()
 
             task.add_done_callback(finished)
+        else:
+            self.event("cache.coalesced", provider, endpoint)
         return copy.deepcopy(await asyncio.shield(task))
 
     async def _request(
@@ -159,8 +206,13 @@ class HttpClient:
         cookies: dict[str, str] | None,
     ) -> dict[str, Any]:
         session = self.session()
-        for attempt in range(self.max_retries + 1):
-            self.event("request.start", provider, endpoint)
+        request_started = perf_counter()
+        for attempt_index in range(self.max_retries + 1):
+            attempt = attempt_index + 1
+            attempt_started = perf_counter()
+            status: int | None = None
+            retry_after: float | None = None
+            self.event("request.start", provider, endpoint, attempt=attempt)
             try:
                 async with self._semaphore:
                     async with session.get(
@@ -174,9 +226,30 @@ class HttpClient:
                         status = response.status
                         retry_after = _retry_after(response.headers.get("Retry-After"))
                         if status == 429 or status in {500, 502, 503, 504}:
-                            delay = retry_after if retry_after is not None else 0.25 * 2**attempt
-                            if attempt < self.max_retries and delay <= 10:
-                                self.event("request.retry", provider, endpoint)
+                            delay = (
+                                retry_after
+                                if retry_after is not None
+                                else 0.25 * 2**attempt_index
+                            )
+                            if attempt_index < self.max_retries and delay <= 10:
+                                if status >= 500:
+                                    self.event(
+                                        "provider.unavailable",
+                                        provider,
+                                        endpoint,
+                                        duration=perf_counter() - attempt_started,
+                                        status=status,
+                                        attempt=attempt,
+                                    )
+                                self.event(
+                                    "request.retry",
+                                    provider,
+                                    endpoint,
+                                    duration=perf_counter() - attempt_started,
+                                    status=status,
+                                    attempt=attempt,
+                                    retry_after=retry_after,
+                                )
                             else:
                                 error: type[APIError] = (
                                     RateLimitError if status == 429 else TransportError
@@ -233,18 +306,93 @@ class HttpClient:
                                     endpoint=endpoint,
                                     status=status,
                                 )
-                            self.event("request.complete", provider, endpoint)
+                            self.event(
+                                "request.complete",
+                                provider,
+                                endpoint,
+                                duration=perf_counter() - request_started,
+                                status=status,
+                                attempt=attempt,
+                            )
+                            self.event(
+                                "provider.available",
+                                provider,
+                                endpoint,
+                                duration=perf_counter() - request_started,
+                                status=status,
+                                attempt=attempt,
+                            )
                             return result
                 await asyncio.sleep(delay + random.uniform(0, 0.05))
+            except APIError as error:
+                if isinstance(error, ResponseValidationError):
+                    self.event(
+                        "response.validation_error",
+                        provider,
+                        endpoint,
+                        duration=perf_counter() - request_started,
+                        status=error.status if error.status is not None else status,
+                        attempt=attempt,
+                        error=type(error).__name__,
+                    )
+                if error.status is None or error.status >= 500:
+                    self.event(
+                        "provider.unavailable",
+                        provider,
+                        endpoint,
+                        duration=perf_counter() - request_started,
+                        status=error.status if error.status is not None else status,
+                        attempt=attempt,
+                        error=type(error).__name__,
+                    )
+                self.event(
+                    "request.error",
+                    provider,
+                    endpoint,
+                    duration=perf_counter() - request_started,
+                    status=error.status if error.status is not None else status,
+                    attempt=attempt,
+                    retry_after=error.retry_after if error.retry_after is not None else retry_after,
+                    retcode=error.retcode,
+                    error=type(error).__name__,
+                )
+                raise
             except (aiohttp.ClientError, TimeoutError) as error:
-                if attempt == self.max_retries:
+                if attempt_index == self.max_retries:
                     failure = (
                         RequestTimeoutError if isinstance(error, TimeoutError) else TransportError
+                    )
+                    self.event(
+                        "provider.unavailable",
+                        provider,
+                        endpoint,
+                        duration=perf_counter() - request_started,
+                        status=status,
+                        attempt=attempt,
+                        error=failure.__name__,
+                    )
+                    self.event(
+                        "request.error",
+                        provider,
+                        endpoint,
+                        duration=perf_counter() - request_started,
+                        status=status,
+                        attempt=attempt,
+                        error=failure.__name__,
                     )
                     raise failure(
                         "Provider request failed.", provider=provider, endpoint=endpoint
                     ) from None
-                await asyncio.sleep(0.25 * 2**attempt)
+                self.event(
+                    "request.retry",
+                    provider,
+                    endpoint,
+                    duration=perf_counter() - attempt_started,
+                    status=status,
+                    attempt=attempt,
+                    error=type(error).__name__,
+                )
+                await asyncio.sleep(0.25 * 2**attempt_index)
         raise AssertionError("Unreachable retry state")
 
 

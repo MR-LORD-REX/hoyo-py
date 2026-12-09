@@ -11,7 +11,7 @@ requires-python = ">=3.11"
 license = "GPL-3.0-only"
 license-files = ["LICENSE", "licenses/*", "UPSTREAM.md"]
 dependencies = ["aiohttp>=3.10,<4", "pydantic>=2.9,<3", "python-dotenv>=1,<2", "platformdirs>=4,<5"]
-classifiers = ["Development Status :: 3 - Alpha", "Framework :: AsyncIO", "Typing :: Typed", "Programming Language :: Python :: 3"]
+classifiers = ["Development Status :: 4 - Beta", "Framework :: AsyncIO", "Typing :: Typed", "Programming Language :: Python :: 3"]
 
 [project.urls]
 Documentation = "https://mr-lord-rex.github.io/hoyo-py/"

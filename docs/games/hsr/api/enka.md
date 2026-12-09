@@ -15,10 +15,12 @@ the distinction between a missing UID and an operational API failure.
 
 ::: hoyo.games.hsr.enka_client.EnkaHSRClient
     options:
-      members: [__init__, close, fetch_profile, fetch_character, fetch_characters, verify_uid, update_assets]
+      members: [__init__, close, load_assets, fetch_profile, fetch_character, fetch_characters, verify_uid, update_assets]
 
 ::: hoyo.games.hsr.assets.store.AssetStore
     options:
       members: [__init__, from_tables, from_directory, lookup, table, image_sources]
 
 ::: hoyo.games.hsr.assets.store.AssetUpdateResult
+
+::: hoyo.games.hsr.assets.store.AssetLoadResult

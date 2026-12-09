@@ -1,6 +1,6 @@
 # Quickstart
 
-Install the distribution from PyPI after its first release:
+Install the distribution from PyPI:
 
 ```sh
 pip install hoyo-py

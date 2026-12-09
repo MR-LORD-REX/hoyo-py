@@ -35,6 +35,7 @@ Descriptive names `fetch_memory_of_chaos`, `fetch_pure_fiction` and
       members:
         - __init__
         - close
+        - load_assets
         - fetch_notes
         - fetch_characters
         - fetch_character

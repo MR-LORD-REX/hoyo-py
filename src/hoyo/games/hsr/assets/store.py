@@ -10,13 +10,14 @@ import os
 import uuid
 from datetime import UTC, datetime
 from pathlib import Path
+from time import perf_counter
 from types import SimpleNamespace
 from typing import Any, Literal
 
 from platformdirs import user_cache_path
 from pydantic import Field
 
-from ....core.errors import AssetError, AssetUpdateError, HoyoError, MissingAssetError
+from ....core.errors import AssetUpdateError, HoyoError, MissingAssetError
 from ....core.http import HttpClient
 from ....core.locale import Language
 from ....core.models import IconSources, Model
@@ -58,6 +59,22 @@ class AssetUpdateResult(Model):
     revisions: dict[str, str] = Field(default_factory=dict)
 
 
+class AssetLoadResult(Model):
+    """Outcome of loading or refreshing the HSR metadata snapshot.
+
+    Attributes:
+        version: Version of the metadata tables now available in memory.
+        source: Result of the load: memory, snapshot, download, or retained stale data.
+        stale: Whether a failed refresh most recently left previously loaded tables in use.
+        path: Snapshot file path when one exists; injected in-memory stores have no path.
+    """
+
+    version: str
+    source: Literal["memory", "snapshot", "download", "stale"]
+    stale: bool
+    path: Path | None = None
+
+
 def _digest(value: Any) -> str:
     return hashlib.sha256(
         json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()
@@ -78,6 +95,8 @@ class AssetStore:
             else user_cache_path("hoyo", appauthor=False) / "hsr"
         )
         self.version = "unloaded"
+        self._stale = False
+        self._snapshot_loaded = False
         self._tables: dict[str, dict[str, Any]] = {}
         self._native_icons: dict[tuple[str, str], str] = {}
         self._lock = asyncio.Lock()
@@ -155,26 +174,115 @@ class AssetStore:
             raise MissingAssetError(name, "table", self.version) from None
 
     async def ensure(self, http: HttpClient) -> None:
-        """Load a validated snapshot, downloading only if no snapshot exists."""
-        if self._tables:
-            return
+        """Ensure tables are available, loading a snapshot or downloading as needed."""
+        await self.load(http)
+
+    async def load(
+        self,
+        http: HttpClient,
+        *,
+        refresh: bool = False,
+        allow_stale: bool = True,
+    ) -> AssetLoadResult:
+        """Load metadata before serving traffic, optionally refreshing a valid snapshot.
+
+        A failed refresh returns previously loaded tables when ``allow_stale`` is true.
+        Invalid snapshots are never used as stale fallback data.
+
+        Args:
+            http: Client HTTP transport used to download missing or refreshed tables.
+            refresh: Download a new snapshot even when tables are already available.
+            allow_stale: Return previously loaded valid tables if a refresh fails.
+        Returns:
+            AssetLoadResult with the available snapshot version and freshness status.
+        Raises:
+            AssetUpdateError: No usable snapshot is available after a failed download,
+                or stale fallback is disabled for a failed refresh.
+        """
+        started = perf_counter()
         async with self._lock:
-            if self._tables:
-                return
-            snapshot = self.path / "snapshot.json"
-            if snapshot.is_file():
-                try:
-                    package = await asyncio.to_thread(
-                        lambda: json.loads(snapshot.read_text(encoding="utf-8"))
+            if self._tables and not refresh:
+                source: Literal["memory", "stale"] = "stale" if self._stale else "memory"
+                http.event(
+                    "assets.load.stale" if self._stale else "assets.load.memory",
+                    "assets",
+                    "snapshot",
+                    duration=perf_counter() - started,
+                )
+                return self._load_result(source)
+
+            if not self._tables and await self._load_snapshot():
+                if not refresh:
+                    http.event(
+                        "assets.load.snapshot",
+                        "assets",
+                        "snapshot",
+                        duration=perf_counter() - started,
                     )
-                    self._validate(package)
-                    self._tables, self.version = package["tables"], package["version"]
-                    return
-                except (OSError, ValueError, KeyError, TypeError):
-                    raise AssetError(
-                        "Cached assets are invalid; call update_assets(force=True)."
-                    ) from None
-            await self._download(http)
+                    return self._load_result("snapshot")
+
+            try:
+                update = await self._download(http)
+            except AssetUpdateError as error:
+                if self._tables:
+                    self._stale = True
+                if self._tables and allow_stale:
+                    http.event(
+                        "assets.load.stale",
+                        "assets",
+                        "snapshot",
+                        duration=perf_counter() - started,
+                        error=type(error).__name__,
+                    )
+                    return self._load_result("stale")
+                http.event(
+                    "assets.load.error",
+                    "assets",
+                    "snapshot",
+                    duration=perf_counter() - started,
+                    error=type(error).__name__,
+                )
+                raise
+
+            http.event(
+                "assets.load.download",
+                "assets",
+                "snapshot",
+                duration=perf_counter() - started,
+            )
+            return AssetLoadResult(
+                version=update.version,
+                source="download",
+                stale=False,
+                path=update.path,
+            )
+
+    async def _load_snapshot(self) -> bool:
+        snapshot = self.path / "snapshot.json"
+        if not snapshot.is_file():
+            return False
+        try:
+            package = await asyncio.to_thread(
+                lambda: json.loads(snapshot.read_text(encoding="utf-8"))
+            )
+            self._validate(package)
+        except (OSError, ValueError, KeyError, TypeError):
+            return False
+        self._tables, self.version = package["tables"], package["version"]
+        self._stale = False
+        self._snapshot_loaded = True
+        return True
+
+    def _load_result(
+        self, source: Literal["memory", "snapshot", "stale"]
+    ) -> AssetLoadResult:
+        snapshot = self.path / "snapshot.json"
+        return AssetLoadResult(
+            version=self.version,
+            source=source,
+            stale=source == "stale",
+            path=snapshot if self._snapshot_loaded and snapshot.is_file() else None,
+        )
 
     async def update(self, http: HttpClient, *, force: bool = False) -> AssetUpdateResult:
         """Download a complete revision-pinned snapshot; preserve old data on failure.
@@ -184,9 +292,15 @@ class AssetStore:
             force: Accepted for explicit refresh intent; updates always revalidate sources.
         """
         async with self._lock:
-            return await self._download(http)
+            try:
+                return await self._download(http)
+            except AssetUpdateError:
+                if self._tables:
+                    self._stale = True
+                raise
 
     async def _download(self, http: HttpClient) -> AssetUpdateResult:
+        started = perf_counter()
         http.event("assets.update.start", "assets")
         try:
             revisions: dict[str, str] = {}
@@ -228,7 +342,13 @@ class AssetStore:
             self._validate(package)
             await asyncio.to_thread(self._write, package)
             self._tables, self.version = tables, package["version"]
-            http.event("assets.update.complete", "assets")
+            self._stale = False
+            self._snapshot_loaded = True
+            http.event(
+                "assets.update.complete",
+                "assets",
+                duration=perf_counter() - started,
+            )
             return AssetUpdateResult(
                 version=self.version,
                 files=len(tables),
@@ -236,7 +356,13 @@ class AssetStore:
                 updated_at=updated,
                 revisions=revisions,
             )
-        except (HoyoError, OSError, ValueError, KeyError, TypeError):
+        except (HoyoError, OSError, ValueError, KeyError, TypeError) as error:
+            http.event(
+                "assets.update.error",
+                "assets",
+                duration=perf_counter() - started,
+                error=type(error).__name__,
+            )
             raise AssetUpdateError(
                 "Asset update failed; previous snapshot has been preserved."
             ) from None

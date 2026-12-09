@@ -13,3 +13,5 @@ Caching is enabled across client contexts by default. See
 ::: hoyo.core.locale.Language
 
 ::: hoyo.core.models.AssetPolicy
+
+::: hoyo.core.observability.HttpEvent

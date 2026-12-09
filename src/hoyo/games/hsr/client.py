@@ -26,10 +26,11 @@ from ...core.errors import (
 from ...core.http import HttpClient
 from ...core.locale import Language
 from ...core.models import AssetPolicy, Issue, Model, PlayerInfo, ResponseMeta, VerificationResult
+from ...core.observability import HttpObserver
 from ...providers.hoyolab.api import HoYoLABAPI
 from ...providers.hoyolab.endpoints import RECORD_CARD, HoYoLABEndpoint
 from . import endpoints as routes
-from .assets import AssetStore
+from .assets import AssetLoadResult, AssetStore
 from .enums import Mode, Schedule, Server
 from .models.calendar import Banners, Calendar, EndgameSchedules, Events
 from .models.characters import OwnedCharacter, OwnedCharacters
@@ -61,6 +62,7 @@ class HSRClient:
         timeout: Per-attempt total deadline in seconds.
         cache: Optional response cache; defaults to the shared process-wide memory cache.
         debug: Emit detailed safe events to the application's hoyo logger.
+        observer: Optional synchronous callback receiving redacted HttpEvent records.
         max_retries: Maximum idempotent retries after the first HTTP attempt.
         asset_store: Optional metadata store, loaded lazily for equipped light-cone paths
             and detailed HP/ATK/DEF. Native character totals retain their displayed values.
@@ -83,6 +85,7 @@ class HSRClient:
         debug: bool = False,
         max_retries: int = 2,
         asset_store: AssetStore | None = None,
+        observer: HttpObserver | None = None,
     ) -> None:
         self._credentials, self.game_uid = resolve_defaults(
             cookies, game_uid, env_file, uid_env_key="HSR_GAME_UID"
@@ -91,7 +94,12 @@ class HSRClient:
         self.server = Server(server) if server is not None else Server.for_uid(self.game_uid)
         self.assets = asset_store if asset_store is not None else AssetStore()
         self._http = HttpClient(
-            session=session, timeout=timeout, cache=cache, debug=debug, max_retries=max_retries
+            session=session,
+            timeout=timeout,
+            cache=cache,
+            debug=debug,
+            max_retries=max_retries,
+            observer=observer,
         )
         self._api = HoYoLABAPI(self._http, self.lang)
 
@@ -110,6 +118,21 @@ class HSRClient:
     async def close(self) -> None:
         """Close owned HTTP resources; safe to call repeatedly."""
         await self._http.close()
+
+    async def load_assets(
+        self, *, refresh: bool = False, allow_stale: bool = True
+    ) -> AssetLoadResult:
+        """Preload HSR metadata before serving requests.
+
+        Args:
+            refresh: Download a new revision-pinned snapshot even when one is loaded.
+            allow_stale: Keep a valid loaded snapshot if a requested refresh fails.
+        Returns:
+            AssetLoadResult identifying the loaded snapshot and whether it is stale.
+        Raises:
+            AssetUpdateError: Initial loading fails or a refresh fails with stale fallback disabled.
+        """
+        return await self.assets.load(self._http, refresh=refresh, allow_stale=allow_stale)
 
     def _identity(
         self,
@@ -158,9 +181,11 @@ class HSRClient:
                 {**payload, **extra, "meta": ResponseMeta(provider="hoyolab", language=self.lang)}
             )
         except ValidationError:
-            raise ResponseValidationError(
+            error = ResponseValidationError(
                 "Unsupported HoYoLAB response schema.", endpoint=endpoint.path
-            ) from None
+            )
+            self._observe_validation(error, endpoint.path)
+            raise error from None
 
     async def fetch_notes(
         self, uid: int | str, *, private_cookies: CookieInput, server: Server | str | None = None
@@ -212,9 +237,13 @@ class HSRClient:
             self._api.fetch(routes.CHARACTERS, identity, {"need_wiki": "true"}),
         )
         asset_issue = await self._prepare_character_assets(data, asset_policy)
-        result = parse_owner_characters(
-            data, identity.uid, self.lang, asset_policy, assets=self.assets, player=player
-        )
+        try:
+            result = parse_owner_characters(
+                data, identity.uid, self.lang, asset_policy, assets=self.assets, player=player
+            )
+        except ResponseValidationError as error:
+            self._observe_validation(error, routes.CHARACTERS.path)
+            raise
         if asset_issue is not None:
             result.meta.issues.append(asset_issue)
         return result
@@ -227,10 +256,16 @@ class HSRClient:
     ) -> Issue | None:
         entries = data.get("avatar_list")
         if not isinstance(entries, list):
-            raise ResponseValidationError(
+            error = ResponseValidationError(
                 "Unsupported owner character list.", endpoint=routes.CHARACTERS.path
             )
-        entries = select_characters(entries, "id", character_id, "hoyolab")
+            self._observe_validation(error, routes.CHARACTERS.path)
+            raise error
+        try:
+            entries = select_characters(entries, "id", character_id, "hoyolab")
+        except ResponseValidationError as error:
+            self._observe_validation(error, routes.CHARACTERS.path)
+            raise
         if any(
             entry.get("level") in ASCENSION_BREAKPOINTS
             or isinstance(entry.get("equip"), dict)
@@ -260,9 +295,11 @@ class HSRClient:
                 background_image=index.get("phone_background_image_url") or None,
             )
         except (ValidationError, KeyError, TypeError, ValueError):
-            raise ResponseValidationError(
+            error = ResponseValidationError(
                 "Unsupported owner index response.", endpoint=routes.INDEX.path
-            ) from None
+            )
+            self._observe_validation(error, routes.INDEX.path)
+            raise error from None
         try:
             roles = card["list"]
             if not isinstance(roles, list) or any(not isinstance(role, dict) for role in roles):
@@ -293,9 +330,11 @@ class HSRClient:
         except (ValidationError, KeyError, TypeError, ValueError) as error:
             if isinstance(error, UIDMismatchError):
                 raise
-            raise ResponseValidationError(
+            validation_error = ResponseValidationError(
                 "Unsupported owner identity response.", endpoint=RECORD_CARD.path
-            ) from None
+            )
+            self._observe_validation(validation_error, RECORD_CARD.path)
+            raise validation_error from None
 
     async def fetch_character(
         self,
@@ -328,15 +367,19 @@ class HSRClient:
             self._api.fetch(routes.CHARACTERS, identity, {"need_wiki": "true"}),
         )
         asset_issue = await self._prepare_character_assets(data, asset_policy, identifier)
-        result = parse_owner_characters(
-            data,
-            identity.uid,
-            self.lang,
-            asset_policy,
-            assets=self.assets,
-            player=player,
-            character_id=identifier,
-        )
+        try:
+            result = parse_owner_characters(
+                data,
+                identity.uid,
+                self.lang,
+                asset_policy,
+                assets=self.assets,
+                player=player,
+                character_id=identifier,
+            )
+        except ResponseValidationError as error:
+            self._observe_validation(error, routes.CHARACTERS.path)
+            raise
         if asset_issue is not None:
             result.meta.issues.append(asset_issue)
         return OwnedCharacter(
@@ -685,9 +728,11 @@ class HSRClient:
         try:
             overview = Overview.model_validate(overview_data["stats"])
         except (ValidationError, KeyError, TypeError):
-            raise ResponseValidationError(
+            error = ResponseValidationError(
                 "Unsupported public overview response.", endpoint=routes.INDEX.path
-            ) from None
+            )
+            self._observe_validation(error, routes.INDEX.path)
+            raise error from None
         try:
             player = PlayerInfo(
                 uid=identity.uid,
@@ -702,9 +747,11 @@ class HSRClient:
             if player.region != identity.server:
                 raise ValueError("Unexpected player region")
         except (ValidationError, KeyError, TypeError, ValueError):
-            raise ResponseValidationError(
+            error = ResponseValidationError(
                 "Unsupported public player response.", endpoint=routes.BASIC_INFO.path
-            ) from None
+            )
+            self._observe_validation(error, routes.BASIC_INFO.path)
+            raise error from None
         mode_results = await asyncio.gather(
             self.fetch_moc(uid, schedule=schedule, private_cookies=private_cookies, server=server),
             self.fetch_pf(uid, schedule=schedule, private_cookies=private_cookies, server=server),
@@ -815,14 +862,20 @@ class HSRClient:
         )
         entries = index.get("avatar_list")
         if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
-            raise ResponseValidationError(
+            error = ResponseValidationError(
                 "Unsupported compact owner roster.", endpoint=routes.INDEX.path
             )
+            self._observe_validation(error, routes.INDEX.path)
+            raise error
         if any(
             isinstance(entry.get("equip"), dict) and entry["equip"].get("id") for entry in entries
         ):
             await self.assets.ensure(self._http)
-        characters, issues = parse_owner_summaries(index, self.assets, asset_policy)
+        try:
+            characters, issues = parse_owner_summaries(index, self.assets, asset_policy)
+        except ResponseValidationError as error:
+            self._observe_validation(error, routes.INDEX.path)
+            raise
         meta = info.meta.model_copy(update={"issues": [*info.meta.issues, *issues]})
         return Profile(
             **info.model_dump(exclude={"meta", "player"}),
@@ -834,3 +887,13 @@ class HSRClient:
     fetch_memory_of_chaos = fetch_moc
     fetch_pure_fiction = fetch_pf
     fetch_currency_war = fetch_cw
+
+    def _observe_validation(self, error: ResponseValidationError, endpoint: str) -> None:
+        self._http.event(
+            "response.validation_error",
+            "hoyolab",
+            endpoint,
+            status=error.status,
+            retcode=error.retcode,
+            error=type(error).__name__,
+        )

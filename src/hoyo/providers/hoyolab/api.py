@@ -48,6 +48,13 @@ class HoYoLABAPI:
         )
         code = response.get("retcode")
         if not isinstance(code, int):
+            self.http.event(
+                "response.validation_error",
+                "hoyolab",
+                endpoint.path,
+                status=200,
+                error="ResponseValidationError",
+            )
             raise ResponseValidationError("Missing HoYoLAB retcode.", endpoint=endpoint.path)
         if code != 0:
             error: type[APIError] = APIError
@@ -57,6 +64,14 @@ class HoYoLABAPI:
                 error = VerificationRequiredError
             elif code in {10104, 10102, 1008}:
                 error = RecordUnavailableError
+            self.http.event(
+                "provider.error",
+                "hoyolab",
+                endpoint.path,
+                status=200,
+                retcode=code,
+                error=error.__name__,
+            )
             raise error(
                 "HoYoLAB rejected the record request.",
                 endpoint=endpoint.path,
@@ -65,6 +80,13 @@ class HoYoLABAPI:
             )
         data = response.get("data")
         if not isinstance(data, dict):
+            self.http.event(
+                "response.validation_error",
+                "hoyolab",
+                endpoint.path,
+                status=200,
+                error="ResponseValidationError",
+            )
             raise ResponseValidationError(
                 "HoYoLAB success response has no data object.", endpoint=endpoint.path
             )
