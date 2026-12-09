@@ -17,7 +17,7 @@ from typing import Any, Literal
 from platformdirs import user_cache_path
 from pydantic import Field
 
-from ....core.errors import AssetUpdateError, HoyoError, MissingAssetError
+from ....core.errors import AssetError, AssetUpdateError, HoyoError, MissingAssetError
 from ....core.http import HttpClient
 from ....core.locale import Language
 from ....core.models import IconSources, Model
@@ -198,6 +198,7 @@ class AssetStore:
         Raises:
             AssetUpdateError: No usable snapshot is available after a failed download,
                 or stale fallback is disabled for a failed refresh.
+            AssetError: An existing snapshot is corrupt or invalid.
         """
         started = perf_counter()
         async with self._lock:
@@ -266,8 +267,8 @@ class AssetStore:
                 lambda: json.loads(snapshot.read_text(encoding="utf-8"))
             )
             self._validate(package)
-        except (OSError, ValueError, KeyError, TypeError):
-            return False
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            raise AssetError("Asset snapshot is corrupt or invalid.") from error
         self._tables, self.version = package["tables"], package["version"]
         self._stale = False
         self._snapshot_loaded = True

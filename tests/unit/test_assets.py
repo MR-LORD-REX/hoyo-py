@@ -39,8 +39,10 @@ async def test_atomic_snapshot_roundtrip_and_failed_update_preserves_old(tmp_pat
 async def test_corrupt_snapshot_is_not_silently_accepted(tmp_path):
     (tmp_path / "snapshot.json").write_text('{"schema_version": 1}')
     transport = HttpClient()
+    transport.get_json = AsyncMock()
     try:
         with pytest.raises(AssetError):
             await AssetStore(tmp_path).ensure(transport)
+        transport.get_json.assert_not_awaited()
     finally:
         await transport.close()
