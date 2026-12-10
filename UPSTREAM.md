@@ -27,3 +27,19 @@ Enka models. Elation's base contribution key was added from the observed
 metadata. Computed-field inputs are discarded before normalized round trips.
 Character and light-cone models distinguish level-inferred ascension from
 promotion values reported by Enka.
+
+The December 2026 Enka review adds typed `enhancedId`, separately retained
+trained trace levels and cumulative eidolon bonuses, repeat-safe enrichment,
+HP/ATK/DEF/SPD base/added components, and additional-eidolon icon provenance.
+The canonical planar slot names are PLANAR_SPHERE/LINK_ROPE; legacy enum aliases
+retain their numeric values. Calculated displays follow the website's SPD
+two-place rounding and single percentage truncation; native display text is
+preserved. Cumulative E3/E5 Elation bonuses intentionally differ from the
+captured website's last-key-wins merge, following the independently specified
+rank additions instead. Base rank artwork remains aligned with the website.
+
+Core metadata updates now adapt the modern EnkaNetwork/API-docs HSR files,
+while five enka-py-assets text/icon tables remain supplemental. New snapshots
+record source paths, revisions and normalization version; older normalized
+snapshots and eleven-file asset directories remain readable. Installed enka
+source and its baseline hashes above remain unchanged.

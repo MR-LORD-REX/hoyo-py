@@ -4,6 +4,33 @@ Release changes are listed here and linked from each GitHub release.
 
 ## Unreleased
 
+### Fixed
+
+- Enka enhancement IDs, exact/enhanced-scoped eidolon skill matching and
+  cumulative bonuses, with trained levels retained across repeat enrichment.
+- Stat formatting now preserves native display text and matches Enka's
+  two-place SPD rounding and single percentage truncation.
+- Canonical planar slot labels and additional-eidolon icon provenance.
+
+### Added
+
+- Precise Enka HP/ATK/DEF/SPD base and added stat components.
+- Validated recovery of missing Enka relic properties from complete affix
+  metadata, with derived provenance and explicit incomplete-data handling.
+
+### Changed
+
+- Core HSR asset updates use modern official Enka files with schema adapters;
+  supplemental skill/text/icon data and existing cache compatibility remain.
+- New snapshots record normalization version and source paths alongside
+  revision pins and checksums.
+
+### Notes
+
+- Cumulative E3/E5 Elation bonuses follow the separate rank definitions and
+  intentionally differ from the captured website's overwrite behavior.
+- Dedicated HoYoLAB parser/model changes remain a separate phase.
+
 ## 0.1.0b1 - 2026-12-09
 
 Beta release focused on production readiness and documentation.

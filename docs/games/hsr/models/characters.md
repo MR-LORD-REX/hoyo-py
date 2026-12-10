@@ -24,6 +24,10 @@ example, `0.1` represents 10%).
 Native `raw_value`, `base_value` and `added_value` preserve displayed precision.
 Enka calculations use the pinned metadata/calculation subset. A native build
 does not pretend rounded display values have Enka calculation precision.
+`formatted_value` returns unchanged native display text when present.
+Calculated percentages truncate once to one decimal place; SPD rounds to two
+decimal places with trailing zeroes, matching Enka's website. Numeric values
+retain their original precision independently of display formatting.
 Relic/trace contribution properties use upstream base-stat enum keys (for
 example `CRIT_RATE_BASE`), while final character stats use `CRIT_RATE`.
 
@@ -100,6 +104,35 @@ eidolons are preserved in `extra_eidolons` and are not also mapped into
 an observed support-character flag. The `missing_fields` list tracks selected
 enrichment gaps and is not an exhaustive list of these provider differences.
 See [image variants](../assets.md) before selecting artwork.
+
+## Enka levels and calculated components
+
+Enka `enhancedId` is normalized into `enhancement_id` and the `enhanced` flag.
+Base character/rank identities remain unchanged; enhanced point matching uses
+an enhanced-scoped compatibility mapping only after exact matching fails.
+
+Enka traces expose `trained_level`, `eidolon_bonus` and effective `level`.
+All unlocked applicable rank additions accumulate, and enrichment can run again
+without adding them twice. `max_level` remains the metadata's trained cap rather
+than an asserted effective cap. Native trace levels already include rank boosts
+and are not passed through this Enka bonus calculation.
+
+For Elation skills, E3 and E5 can independently add one level each. The library
+sums these additions; the website captured in December 2026 overwrites the
+duplicate key and shows only one. This is an intentional metadata-based policy
+difference; a synthetic E5 level test is not an observed live E5 game capture.
+
+Enka final HP/ATK/DEF/SPD now retain precise `base_value` and `added_value` from
+the calculation layers. Each displayed component is formatted independently;
+rounded base plus rounded added can therefore be one below the displayed total.
+Percentage baseline splits remain unset rather than borrowing native semantics.
+
+An Enka relic with missing numeric properties can be reconstructed from complete
+main/sub-affix IDs, roll counts, tier steps and pinned coefficients. The result
+sets `stats_derived=True`; existing nonempty properties remain untouched.
+Incomplete or invalid inputs fail in strict mode. Best-effort responses report
+the missing relic-stat path and leave final character stats unavailable, rather
+than returning totals calculated without the unresolved relic.
 
 ::: hoyo.games.hsr.models.characters
     options:
