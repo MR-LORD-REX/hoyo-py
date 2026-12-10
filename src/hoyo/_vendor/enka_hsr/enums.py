@@ -38,10 +38,10 @@ class RelicType(IntEnum):
     HAND = 2
     BODY = 3
     FOOT = 4
-    ROPE = 5  # NECK
-    ORBIT = 6  # OBJECT
     PLANAR_SPHERE = 5
     LINK_ROPE = 6
+    ROPE = 5  # Legacy alias for the planar sphere slot.
+    ORBIT = 6  # Legacy alias for the link rope slot.
 
 
 class StatType(StrEnum):

@@ -1,11 +1,12 @@
+import math
 from typing import Any, Literal
 from ...core.models import IconSources, Issue, Model
 
-from pydantic import ConfigDict, Field, JsonValue, computed_field, field_validator, model_validator
+from pydantic import AliasChoices, ConfigDict, Field, JsonValue, computed_field, field_validator, model_validator
 
 from .constants import ASCENSION_TO_MAX_LEVEL, DMG_BONUS_PROPS, PERCENT_STAT_TYPES
 from .enums import Element, Path, RelicType, StatType, TraceType
-from .utils import round_down
+from .utils import fixed, round_down
 from .icon import CharacterIcon, LightConeIcon
 
 __all__ = ("Character", "LightCone", "Relic", "RelicSubAffix", "Stat", "Trace")
@@ -17,6 +18,8 @@ class Trace(Model):
     Attributes:
         id: Upstream skill-tree point identifier.
         level: Current trace level, including any eidolon level boost.
+        trained_level: Unboosted Enka level, retained when enrichment resolves rank bonuses.
+        eidolon_bonus: Total applicable Enka rank level bonus, separate from the trained level.
         boosted: Whether an unlocked eidolon raises the displayed trace level.
         icon_sources: Matching trace icon URLs from HoYoLAB or Enka, when known.
         icon: Preferred or enriched trace icon URL.
@@ -37,6 +40,8 @@ class Trace(Model):
 
     id: int = Field(alias="pointId")
     level: int
+    trained_level: int | None = None
+    eidolon_bonus: int = 0
     boosted: bool = False
     """Whether the level of this trace is boosted by an activated eidolon's effect."""
 
@@ -110,10 +115,14 @@ class Stat(Model):
     @property
     def formatted_value(self) -> str:
         """The formatted value of the stat."""
+        if self.raw_value is not None:
+            return self.raw_value
         if self.is_percentage:
-            return f"{round_down(self.value * 100, 1)}%"
+            # Match Enka's floor(value * 1000) / 10 without an intermediate
+            # multiplication by 100 that can introduce another binary error.
+            return f"{math.floor(self.value * 1000) / 10:.1f}%"
         if self.type in {StatType.SPD, StatType.SPEED_DELTA}:
-            return str(round_down(self.value, 2))
+            return fixed(self.value, 2)
         return str(int(round_down(self.value, 0)))
 
 
@@ -252,6 +261,13 @@ class RelicSubAffix(Model):
     cnt: int
     step: int | None = None
 
+    @field_validator("id", "cnt", "step", mode="before")
+    @classmethod
+    def _reject_boolean_affix_inputs(cls, value: Any) -> Any:
+        if isinstance(value, bool):
+            raise ValueError("Relic affix identifiers, counts and steps must be integers")
+        return value
+
 
 class Relic(Model):
     """Equipped HSR relic with provider properties and optional asset enrichment.
@@ -269,6 +285,7 @@ class Relic(Model):
         set_id: Relic set identifier when resolved; zero is the default placeholder.
         set_name: Localized set name when resolved; an empty string is the default placeholder.
         name: Provider-supplied localized relic item name, when available.
+        stats_derived: Whether missing numeric affixes were reconstructed from metadata.
         reported_roll_counts: HoYoLAB sub-stat roll counts in provider order; these do not infer roll sizes.
         main_stat: First stat entry, or None when no stat entries exist.
         sub_stats: Stat entries after the first item.
@@ -281,7 +298,7 @@ class Relic(Model):
     type: RelicType
     main_affix_id: int | None = Field(None, alias="mainAffixId")
 
-    stats: list[Stat] = Field(alias="props")
+    stats: list[Stat] = Field(default_factory=list, alias="props")
     sub_affix_list: list[RelicSubAffix] = Field(alias="subAffixList", default_factory=list)
 
     # The following fields are added in post-processing
@@ -291,7 +308,15 @@ class Relic(Model):
     set_id: int = 0
     set_name: str = ""
     name: str = ""
+    stats_derived: bool = False
     reported_roll_counts: list[int | None] = Field(default_factory=list)
+
+    @field_validator("level", "main_affix_id", mode="before")
+    @classmethod
+    def _reject_boolean_relic_inputs(cls, value: Any) -> Any:
+        if isinstance(value, bool):
+            raise ValueError("Relic levels and affix identifiers must be integers")
+        return value
 
     @field_validator("set_name", mode="before")
     @classmethod
@@ -365,8 +390,8 @@ class Character(Model):
         element: Character Element when known.
         path: Character Path when known.
         stats: Final stat mapping keyed by StatType or an unknown provider key.
-        enhanced: Whether HoYoLAB reports an active enhanced form for this entry.
-        enhancement_id: Current enhanced-form identifier, when reported by HoYoLAB.
+        enhanced: Whether the provider reports an active enhanced form for this entry.
+        enhancement_id: Current enhanced-form identifier, when reported by the provider.
         servant_detail: Memosprite or servant details, when returned by HoYoLAB.
         special_skills: Native special skill entries, when returned.
         series_skill: Native series skill entries, when returned.
@@ -409,11 +434,24 @@ class Character(Model):
     stats: dict[StatType | str, Stat] = Field(default_factory=dict)
 
     enhanced: bool = Field(False, alias="enhanceId")
-    enhancement_id: int | None = None
+    enhancement_id: int | None = Field(
+        None, validation_alias=AliasChoices("enhancedId", "enhancement_id")
+    )
     servant_detail: ServantDetail | None = None
     special_skills: list[NativeSkill] = Field(default_factory=list)
     series_skill: list[NativeSkill] = Field(default_factory=list)
     extra_eidolons: list[NativeSkill] = Field(default_factory=list)
+
+    @model_validator(mode="before")
+    @classmethod
+    def _normalize_enhanced_id(cls, value: dict[str, Any]) -> dict[str, Any]:
+        if isinstance(value, dict):
+            identifier = value.get("enhancedId", value.get("enhancement_id"))
+            if identifier is None:
+                return value
+            value = dict(value)
+            value["enhanceId"] = int(identifier) > 0
+        return value
 
     @computed_field
     @property
@@ -439,14 +477,18 @@ class Character(Model):
             return value
         # The API only gives the IDs of unlocked ones and there is no asset data for them,
         # so the icon is derived from the ID ({character_id}{index:02}) like Enka's site does.
-        return [
-            {
-                "id": id_,
-                "icon": f"https://enka.network/ui/hsr/SpriteOutput/SkillIcons/Avatar/{id_ // 100}/SkillIcon_{id_ // 100}_ExRank{id_ % 100:02}.png",
-                "unlocked": True,
-            }
-            for id_ in value
-        ]
+        entries = []
+        for id_ in value:
+            icon = f"https://enka.network/ui/hsr/SpriteOutput/SkillIcons/Avatar/{id_ // 100}/SkillIcon_{id_ // 100}_ExRank{id_ % 100:02}.png"
+            entries.append(
+                {
+                    "id": id_,
+                    "icon": icon,
+                    "unlocked": True,
+                    "icon_sources": IconSources(enka=icon, prefer="enka"),
+                }
+            )
+        return entries
 
     @field_validator("light_cone", mode="before")
     @classmethod
