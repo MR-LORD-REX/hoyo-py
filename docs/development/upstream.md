@@ -32,7 +32,7 @@ does not use a long-lived PyPI API token. It publishes the built artifact with
 PyPI attestations enabled. GitHub environment reviewer rules are managed in the
 repository settings; the current `pypi` environment has no required reviewer.
 
-The current beta release is `0.1.0b1`; the tagged release workflow publishes it
+The current beta release is `0.1.0b2`; the tagged release workflow publishes it
 to PyPI and backward compatibility is not yet promised. Broader roster/region
 coverage and ongoing upstream monitoring remain part of production
 qualification.

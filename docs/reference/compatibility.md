@@ -47,6 +47,17 @@ UID and do not require HoYoLAB cookies.
 
 ## Release status
 
-The current package version is `0.1.0b1`. It is a beta release, so applications
+The current package version is `0.1.0b2`. It is a beta release, so applications
 should pin the package version and review the [changelog](https://github.com/MR-LORD-REX/hoyo-py/blob/main/CHANGELOG.md)
 before upgrading.
+
+## Model changes in 0.1.0b2
+
+HSR builds separate cavern summaries in `equipped_relic_sets` from matching
+sphere/rope summaries in `equipped_planar_sets`. Each summary has only
+`set_id`, `name` and `relic_count`, with no set `icon` field. Item artwork
+remains on the original relics. See [character builds](../games/hsr/models/characters.md)
+for the shared contracts and native precision rules.
+
+The semantic skill-role API is deferred. Missing upstream trace artwork for
+character 1511 remains a CDN issue; the supplied trace URLs are preserved.

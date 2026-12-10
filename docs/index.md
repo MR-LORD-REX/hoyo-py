@@ -25,5 +25,5 @@ read HoYoLAB credentials.
 pip install hoyo-py
 ```
 
-The current release is `0.1.0b1`. To contribute or validate changes, see the
+The current release is `0.1.0b2`. To contribute or validate changes, see the
 [development guide](development/fixtures.md).

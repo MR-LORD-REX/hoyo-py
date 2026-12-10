@@ -2,7 +2,10 @@
 
 Release changes are listed here and linked from each GitHub release.
 
-## Unreleased
+## 0.1.0b2 - 2026-12-10
+
+Beta release normalizing HoYoLAB and Enka character builds, preserving native
+precision and effective trace levels, and separating equipped cavern/planar sets.
 
 ### Fixed
 
@@ -47,6 +50,8 @@ Release changes are listed here and linked from each GitHub release.
   promotion boundaries. Localized character/cone/stat labels use validated
   metadata with native fallback and retained overridden labels in `native_name`.
 - Native SPD padding is display-only; hidden relic precision remains unknown.
+- Equipped-set summaries contain `set_id`, `name` and `relic_count`; their removed
+  `icon` input is also discarded when loading earlier JSON exports.
 
 ### Notes
 
