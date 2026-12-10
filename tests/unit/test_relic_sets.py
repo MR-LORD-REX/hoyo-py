@@ -1,0 +1,212 @@
+"""Set identity/tier normalization must leave native numeric observations intact."""
+
+import copy
+
+import pytest
+
+from hoyo import AssetPolicy, AssetStore, Language, StatType
+from hoyo.errors import MissingAssetError
+from hoyo.games.hsr.models.character import Character, Relic, Stat
+from hoyo.games.hsr.parsers.relic_sets import build_equipped_relic_sets, resolve_native_relic_sets
+
+
+def set_case(pieces, *, provider="hoyolab"):
+    relics = []
+    items = {}
+    definitions = {}
+    text = {"en": {}, "es": {}}
+    for identifier, count in pieces:
+        planar = identifier >= 300
+        definitions[str(identifier)] = {
+            "name": f"set-{identifier}",
+            "icon": f"/ui/hsr/SpriteOutput/ItemIcon/{identifier}.png",
+            "is_planar": planar,
+            "set_nums": [2] if planar else [2, 4],
+        }
+        text["en"][f"set-{identifier}"] = f"Set {identifier}"
+        text["es"][f"set-{identifier}"] = f"Conjunto {identifier}"
+        for index in range(count):
+            item_id = 60000 + len(relics)
+            items[str(item_id)] = {"SetID": identifier}
+            relics.append(
+                Relic(
+                    id=item_id,
+                    level=15,
+                    rarity=5,
+                    type=5 + index % 2 if planar else 1 + index % 4,
+                    name="Native item name",
+                    icon="https://example.invalid/native.png",
+                    stats=[
+                        Stat(type=StatType.HP_DELTA, value=705, raw_value="705", property_id=27),
+                        Stat(type=StatType.SPEED_DELTA, value=9, raw_value="9", property_id=51),
+                    ],
+                    reported_roll_counts=[4],
+                    set_id=identifier if provider == "enka" else None,
+                    set_name=f"Set {identifier}" if provider == "enka" else None,
+                )
+            )
+    character = Character(
+        id=1506,
+        level=80,
+        traces=[],
+        relics=relics,
+        provider=provider,
+        stats={StatType.SPD: Stat(type=StatType.SPD, value=204, raw_value="204")},
+    )
+    assets = AssetStore.from_tables({"relic": items, "relic_set": definitions, "text_map": text})
+    return character, assets
+
+
+@pytest.mark.parametrize("count,tier", [(1, None), (2, 2), (3, 2), (4, 4), (5, 4)])
+def test_equipped_piece_tiers_preserve_native_values(count, tier):
+    character, assets = set_case([(101, count)])
+    before = [
+        (relic.stats, relic.reported_roll_counts, relic.name, relic.icon)
+        for relic in character.relics
+    ]
+    original = copy.deepcopy(before)
+    final_stats = copy.deepcopy(character.stats)
+    resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert all(relic.set_id == 101 and relic.set_name == "Set 101" for relic in character.relics)
+    if tier is None:
+        assert character.equipped_relic_sets == []
+    else:
+        group = character.equipped_relic_sets[0]
+        assert (group.set_id, group.name, group.relic_count) == (101, "Set 101", tier)
+        assert group.icon == "https://enka.network/ui/hsr/SpriteOutput/ItemIcon/101.png"
+    assert [
+        (relic.stats, relic.reported_roll_counts, relic.name, relic.icon)
+        for relic in character.relics
+    ] == original
+    assert character.stats == final_stats
+    assert all(
+        relic.main_affix_id is None and relic.sub_affix_list == [] for relic in character.relics
+    )
+    assert all(not relic.stats_derived for relic in character.relics)
+    assert not character.issues and not character.missing_fields
+
+
+@pytest.mark.parametrize("count", [2, 3, 4])
+def test_planar_metadata_caps_the_tier_at_two(count):
+    character, assets = set_case([(301, count)])
+    resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert character.equipped_relic_sets[0].relic_count == 2
+
+
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+def test_distinct_two_piece_sets_stay_separate_and_enka_needs_no_item_lookup(provider):
+    character, assets = set_case([(102, 2), (101, 2), (301, 2)], provider=provider)
+    if provider == "hoyolab":
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    else:
+        assets.table("relic").clear()
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
+        (101, 2),
+        (102, 2),
+        (301, 2),
+    ]
+    restored = Character.model_validate_json(character.model_dump_json())
+    assert restored.equipped_relic_sets == character.equipped_relic_sets
+
+
+def test_requested_language_controls_item_and_group_set_names():
+    character, assets = set_case([(101, 2)])
+    resolve_native_relic_sets(character, assets, Language.SPANISH)
+    build_equipped_relic_sets(character, assets, Language.SPANISH)
+    assert all(relic.set_name == "Conjunto 101" for relic in character.relics)
+    assert character.equipped_relic_sets[0].name == "Conjunto 101"
+
+
+def test_unknown_item_is_strict_or_explicitly_partial_without_affix_inference():
+    character, assets = set_case([(101, 2), (102, 2)])
+    unknown = character.relics[0]
+    del assets.table("relic")[str(unknown.id)]
+    before = copy.deepcopy(unknown.stats)
+    with pytest.raises(MissingAssetError) as error:
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    assert error.value.table == "relic"
+    resolve_native_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    assert unknown.set_id is None and unknown.set_name is None
+    assert unknown.stats == before and not unknown.stats_derived
+    assert unknown.main_affix_id is None and unknown.sub_affix_list == []
+    assert f"relics.{unknown.id}.set_id" in character.missing_fields
+    assert f"relics.{unknown.id}.set_name" in character.missing_fields
+    assert character.issues
+    assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
+        (102, 2)
+    ]
+
+
+def test_missing_name_keeps_known_identity_and_group_tier_with_none_name():
+    character, assets = set_case([(101, 2)])
+    del assets.lookup("text_map", "en")["set-101"]
+    with pytest.raises(MissingAssetError):
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    resolve_native_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    assert all(relic.set_id == 101 and relic.set_name is None for relic in character.relics)
+    group = character.equipped_relic_sets[0]
+    assert group.set_id == 101 and group.name is None and group.relic_count == 2
+    assert group.icon is not None
+    assert "equipped_relic_sets.101.name" in character.missing_fields
+
+
+def test_missing_icon_reports_once_and_keeps_available_group_fields():
+    character, assets = set_case([(101, 2)])
+    del assets.lookup("relic_set", 101)["icon"]
+    resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    with pytest.raises(MissingAssetError) as error:
+        build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert error.value.table == "relic_set.icon"
+    for _ in range(2):
+        build_equipped_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    group = character.equipped_relic_sets[0]
+    assert group.icon is None and group.name == "Set 101" and group.relic_count == 2
+    assert character.missing_fields.count("equipped_relic_sets.101.icon") == 1
+    assert len(character.issues) == 1
+    restored = Character.model_validate_json(character.model_dump_json())
+    assert restored.equipped_relic_sets[0].icon is None
+
+
+def test_unloaded_metadata_never_fabricates_native_set_identity():
+    character, _ = set_case([(101, 2)])
+    with pytest.raises(MissingAssetError):
+        resolve_native_relic_sets(character, None, Language.ENGLISH)
+    resolve_native_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    build_equipped_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    assert all(relic.set_id is None and relic.set_name is None for relic in character.relics)
+    assert character.equipped_relic_sets == [] and character.issues
+
+
+def test_resolved_enka_identity_survives_partial_group_artwork_metadata():
+    character, _ = set_case([(101, 2)], provider="enka")
+    build_equipped_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    group = character.equipped_relic_sets[0]
+    assert group.set_id == 101 and group.name == "Set 101" and group.relic_count == 2
+    assert group.icon is None and character.issues
+
+
+def test_captured_native_item_ids_resolve_to_known_localized_sets(load_fixture, asset_store):
+    raw = load_fixture("owner_avatar_info")["data"]["avatar_list"][0]
+    character = Character(
+        id=raw["id"],
+        level=raw["level"],
+        traces=[],
+        provider="hoyolab",
+        relics=[
+            Relic(id=entry["id"], level=entry["level"], type=int(entry["pos"]))
+            for entry in raw["relics"] + raw["ornaments"]
+        ],
+    )
+    resolve_native_relic_sets(character, asset_store, Language.ENGLISH)
+    build_equipped_relic_sets(character, asset_store, Language.ENGLISH)
+    assert [
+        (group.set_id, group.name, group.relic_count) for group in character.equipped_relic_sets
+    ] == [
+        (129, "Ever-Glorious Magical Girl", 4),
+        (325, "Punklorde Stage Zero", 2),
+    ]

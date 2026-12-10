@@ -1,0 +1,179 @@
+{
+  "provenance": "Selected unmodified skill levels/text from the 2026-12-10 HoYoLAB avatar/info capture; public icon URLs replaced; no UID or credentials retained.",
+  "id": 1106,
+  "name": "Pela",
+  "level": 80,
+  "rank": 6,
+  "skills": [
+    {
+      "point_id": "1106001",
+      "point_type": 2,
+      "item_url": "https://example.invalid/native-skill.png",
+      "level": 3,
+      "is_activated": true,
+      "is_rank_work": true,
+      "pre_point": "0",
+      "anchor": "Point01",
+      "remake": "Basic ATK",
+      "skill_stages": [
+        {
+          "desc": "Deals Ice DMG equal to 70% of Pela's ATK to one designated enemy target.",
+          "name": "Frost Shot",
+          "level": 3,
+          "remake": "Basic ATK",
+          "item_url": "https://example.invalid/native-skill.png",
+          "is_activated": true,
+          "is_rank_work": true,
+          "exclusive_skill": {
+            "name": "",
+            "desc": ""
+          },
+          "skill_id": "110601",
+          "special_point_type": "PointTypeNormal",
+          "linked_avatar_list": [],
+          "desc_icon_map": {},
+          "elation_skill_priority": "0"
+        }
+      ],
+      "special_point_type": "PointTypeNormal"
+    },
+    {
+      "point_id": "1106002",
+      "point_type": 2,
+      "item_url": "https://example.invalid/native-skill.png",
+      "level": 6,
+      "is_activated": true,
+      "is_rank_work": true,
+      "pre_point": "0",
+      "anchor": "Point02",
+      "remake": "Skill",
+      "skill_stages": [
+        {
+          "desc": "Removes 1 buff(s) and deals Ice DMG equal to 157% of Pela's ATK to one designated target enemy.",
+          "name": "Frostbite",
+          "level": 6,
+          "remake": "Skill",
+          "item_url": "https://example.invalid/native-skill.png",
+          "is_activated": true,
+          "is_rank_work": true,
+          "exclusive_skill": {
+            "name": "",
+            "desc": ""
+          },
+          "skill_id": "110602",
+          "special_point_type": "PointTypeNormal",
+          "linked_avatar_list": [],
+          "desc_icon_map": {},
+          "elation_skill_priority": "0"
+        }
+      ],
+      "special_point_type": "PointTypeNormal"
+    },
+    {
+      "point_id": "1106003",
+      "point_type": 2,
+      "item_url": "https://example.invalid/native-skill.png",
+      "level": 12,
+      "is_activated": true,
+      "is_rank_work": true,
+      "pre_point": "0",
+      "anchor": "Point03",
+      "remake": "Ultimate",
+      "skill_stages": [
+        {
+          "desc": "Deals Ice DMG equal to 108% of Pela's ATK to all enemies, with a 100% base chance to inflict Exposed on all enemies.\nWhen Exposed, enemies' DEF is reduced by 42% for 2 turn(s).",
+          "name": "Zone Suppression",
+          "level": 12,
+          "remake": "Ultimate",
+          "item_url": "https://example.invalid/native-skill.png",
+          "is_activated": true,
+          "is_rank_work": true,
+          "exclusive_skill": {
+            "name": "",
+            "desc": ""
+          },
+          "skill_id": "110603",
+          "special_point_type": "PointTypeNormal",
+          "linked_avatar_list": [],
+          "desc_icon_map": {},
+          "elation_skill_priority": "0"
+        }
+      ],
+      "special_point_type": "PointTypeNormal"
+    },
+    {
+      "point_id": "1106004",
+      "point_type": 2,
+      "item_url": "https://example.invalid/native-skill.png",
+      "level": 12,
+      "is_activated": true,
+      "is_rank_work": true,
+      "pre_point": "0",
+      "anchor": "Point04",
+      "remake": "Talent",
+      "skill_stages": [
+        {
+          "desc": "If the enemy is debuffed after Pela's attack, Pela will restore 11.0 additional Energy. This effect can only be triggered 1 time per attack.",
+          "name": "Data Collecting",
+          "level": 12,
+          "remake": "Talent",
+          "item_url": "https://example.invalid/native-skill.png",
+          "is_activated": true,
+          "is_rank_work": true,
+          "exclusive_skill": {
+            "name": "",
+            "desc": ""
+          },
+          "skill_id": "110604",
+          "special_point_type": "PointTypeNormal",
+          "linked_avatar_list": [],
+          "desc_icon_map": {},
+          "elation_skill_priority": "0"
+        }
+      ],
+      "special_point_type": "PointTypeNormal"
+    },
+    {
+      "point_id": "1106007",
+      "point_type": 2,
+      "item_url": "https://example.invalid/native-skill.png",
+      "level": 1,
+      "is_activated": true,
+      "is_rank_work": false,
+      "pre_point": "0",
+      "anchor": "Point05",
+      "remake": "Technique",
+      "skill_stages": [
+        {
+          "desc": "Immediately attacks the enemy. Upon entering battle, Pela deals Ice DMG equal to 80% of her ATK to a random enemy, with a 100% base chance of lowering the DEF of all enemies by 20% for 2 turn(s).",
+          "name": "Preemptive Strike",
+          "level": 1,
+          "remake": "Technique",
+          "item_url": "https://example.invalid/native-skill.png",
+          "is_activated": true,
+          "is_rank_work": false,
+          "exclusive_skill": {
+            "name": "",
+            "desc": ""
+          },
+          "skill_id": "110607",
+          "special_point_type": "PointTypeNormal",
+          "linked_avatar_list": [],
+          "desc_icon_map": {},
+          "elation_skill_priority": "0"
+        }
+      ],
+      "special_point_type": "PointTypeNormal"
+    }
+  ],
+  "rank_bonuses": {
+    "110603": {
+      "1106001": 1,
+      "1106002": 2
+    },
+    "110605": {
+      "1106003": 2,
+      "1106004": 2
+    }
+  }
+}
