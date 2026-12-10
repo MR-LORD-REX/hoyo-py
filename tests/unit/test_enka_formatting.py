@@ -53,5 +53,8 @@ def test_percentage_matches_single_browser_truncation(value, expected):
 )
 def test_native_display_is_not_reformatted(kind, value, display):
     stat = Stat(type=kind, value=value, raw_value=display)
-    assert stat.formatted_value == display
-    assert type(stat).model_validate_json(stat.model_dump_json()).formatted_value == display
+    expected = "204.00" if kind == StatType.SPD else display
+    assert stat.raw_value == display
+    assert stat.formatted_value == expected
+    restored = type(stat).model_validate_json(stat.model_dump_json())
+    assert restored.raw_value == display and restored.formatted_value == expected

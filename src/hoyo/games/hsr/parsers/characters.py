@@ -20,7 +20,7 @@ from ....core.errors import (
 from ....core.locale import Language
 from ....core.models import AssetPolicy, IconSources, Issue, PlayerInfo, ResponseMeta
 from ..assets.store import AssetStore
-from ..enums import Element, Path, StatType, TraceType
+from ..enums import Element, Path, StatType
 from ..models.character import (
     Character,
     CharacterIcon,
@@ -36,7 +36,12 @@ from ..models.character import (
 )
 from ..models.characters import EnkaCharacters, OwnedCharacters
 from ..models.profile import EnkaProfile
+from .images import build_character_images
+from .localization import localized_item_name, localized_label
 from .promotions import ASCENSION_BREAKPOINTS, ascension_for_level, match_ascensions
+from .relic_sets import build_equipped_relic_sets, resolve_native_relic_sets
+from .rolls import apply_native_preferences, attach_enka_roll_counts, canonical_substat_type
+from .traces import parse_native_trace
 
 _PROPERTIES: dict[int, StatType] = {
     1: StatType.MAX_HP,
@@ -119,7 +124,10 @@ _ELEMENTS = {
 
 
 def _light_cone_stats(
-    cone: LightCone, descriptions: dict[str, Any], assets: AssetStore
+    cone: LightCone,
+    descriptions: dict[str, Any],
+    assets: AssetStore,
+    language: Language = Language.ENGLISH,
 ) -> list[Stat]:
     if cone.ascension is None:
         return []
@@ -146,13 +154,16 @@ def _light_cone_stats(
                 raise ValueError("Invalid calculated light-cone stat")
             descriptor = descriptions.get(str(property_id), {})
             url = descriptor.get("icon") or None
+            native_name = descriptor.get("name", "")
+            name = localized_label(assets, language, str(kind), native_name)
             stats.append(
                 Stat(
                     type=kind,
                     value=value,
                     percentage=False,
                     property_id=property_id,
-                    name=descriptor.get("name", ""),
+                    name=name,
+                    native_name=native_name if name != native_name else None,
                     icon=url or "",
                     icon_sources=IconSources(hoyolab=url),
                 )
@@ -199,21 +210,35 @@ def numeric(value: str | int | float) -> float:
         ) from None
 
 
-def _stat(raw: dict[str, Any], descriptions: dict[str, Any], policy: AssetPolicy) -> Stat:
+def _stat(
+    raw: dict[str, Any],
+    descriptions: dict[str, Any],
+    policy: AssetPolicy,
+    *,
+    substat: bool = False,
+    assets: AssetStore | None = None,
+    language: Language = Language.ENGLISH,
+) -> Stat:
     identifier = int(raw["property_type"])
     kind: StatType | str = _PROPERTIES.get(identifier, f"hoyolab:{identifier}")
+    if substat:
+        kind = canonical_substat_type(kind)
     descriptor = descriptions.get(str(identifier), {})
     if identifier not in _PROPERTIES and policy == AssetPolicy.STRICT:
         raise MissingAssetError("property_mapping", str(identifier), "builtin-1")
     display = str(raw.get("value", raw.get("final", "0")))
     url = descriptor.get("icon") or None
+    native_name = descriptor.get("name", "")
+    name = localized_label(assets, language, str(kind), native_name)
     return Stat(
         type=kind,
         value=numeric(display),
         raw_value=display,
         property_id=identifier,
         percentage=display.endswith(("%", "\uff05")),
-        name=descriptor.get("name", ""),
+        name=name,
+        native_name=native_name if name != native_name else None,
+        roll_count=raw.get("times") if substat else None,
         icon=url or "",
         icon_sources=IconSources(hoyolab=url),
         base_value=numeric(raw["base"]) if "base" in raw else None,
@@ -221,21 +246,50 @@ def _stat(raw: dict[str, Any], descriptions: dict[str, Any], policy: AssetPolicy
     )
 
 
-def _trace(raw: dict[str, Any]) -> Trace:
-    point_type = int(raw.get("point_type", 0))
-    return Trace(
-        id=int(raw["point_id"]),
-        level=int(raw["level"]),
-        type=TraceType(point_type)
-        if point_type in TraceType._value2member_map_
-        else TraceType.UNKNOWN,
-        icon=raw.get("item_url", ""),
-        anchor=raw.get("anchor", ""),
-        boosted=raw.get("is_rank_work", False),
-        is_activated=raw.get("is_activated", False),
-        skill_stages=raw.get("skill_stages", []),
-        raw_point_type=point_type,
+def _trace(raw: dict[str, Any], assets: AssetStore | None = None) -> Trace:
+    return parse_native_trace(raw, assets)
+
+
+def _native_servant(raw: Any) -> Any:
+    if raw is None or raw == {}:
+        return None
+    if (
+        isinstance(raw, dict)
+        and set(raw)
+        == {
+            "servant_id",
+            "servant_name",
+            "servant_icon",
+            "servant_properties",
+            "servant_skills",
+            "is_health_secret",
+        }
+        and (
+            type(raw["servant_id"]) in {int, str}
+            and raw["servant_id"] in (0, "0")
+            and raw["servant_name"] == ""
+            and raw["servant_icon"] == ""
+            and raw["servant_properties"] == []
+            and raw["servant_skills"] == []
+            and raw["is_health_secret"] is False
+        )
+    ):
+        return None
+    return raw
+
+
+def _native_affinitive(item: dict[str, Any]) -> Eidolon:
+    payload = dict(item)
+    identifier = int(payload["id"])
+    icon = payload["icon"]
+    payload["unlocked"] = payload.pop("is_unlocked")
+    payload["description"] = payload.pop("desc", "")
+    inferred = (
+        "https://enka.network/ui/hsr/SpriteOutput/SkillIcons/Avatar/"
+        f"{identifier // 100}/SkillIcon_{identifier // 100}_ExRank{identifier % 100:02}.png"
     )
+    payload["icon_sources"] = IconSources(hoyolab=icon or None, enka=inferred, prefer="hoyolab")
+    return Eidolon.model_validate(payload)
 
 
 def parse_owner_characters(
@@ -258,18 +312,33 @@ def parse_owner_characters(
                     "Detailed character builds require matching owner cookies.",
                     endpoint="avatar/info",
                 )
-            stats = [_stat(item, descriptions, policy) for item in raw["properties"]]
+            stats = [
+                _stat(item, descriptions, policy, assets=assets, language=language)
+                for item in raw["properties"]
+            ]
             relics = []
             for relic in raw.get("relics", []) + raw.get("ornaments", []):
                 substats = [
-                    _stat(item, descriptions, policy) for item in relic.get("properties", [])
+                    _stat(
+                        item, descriptions, policy, substat=True, assets=assets, language=language
+                    )
+                    for item in relic.get("properties", [])
                 ]
                 relics.append(
                     Relic(
                         id=relic["id"],
                         level=relic["level"],
                         type=int(relic["pos"]),
-                        stats=[_stat(relic["main_property"], descriptions, policy), *substats],
+                        stats=[
+                            _stat(
+                                relic["main_property"],
+                                descriptions,
+                                policy,
+                                assets=assets,
+                                language=language,
+                            ),
+                            *substats,
+                        ],
                         icon=relic["icon"],
                         icon_sources=IconSources(hoyolab=relic["icon"]),
                         rarity=relic["rarity"],
@@ -285,6 +354,14 @@ def parse_owner_characters(
             character_resolved = raw["level"] not in ASCENSION_BREAKPOINTS
             character_issues = []
             if equipment and int(equipment.get("id", 0)):
+                cone_name = localized_item_name(
+                    assets,
+                    language,
+                    "light_cone",
+                    equipment["id"],
+                    "EquipmentName",
+                    equipment["name"],
+                )
                 cone_path = Path.NONE
                 if assets is not None:
                     try:
@@ -299,7 +376,8 @@ def parse_owner_characters(
                     ascension=ascension_for_level(equipment["level"]),
                     ascension_inferred=True,
                     superimpose=equipment["rank"],
-                    name=equipment["name"],
+                    name=cone_name,
+                    native_name=equipment["name"] if cone_name != equipment["name"] else None,
                     path=cone_path,
                     stats=[],
                     rarity=equipment["rarity"],
@@ -324,7 +402,7 @@ def parse_owner_characters(
                     )
             if cone is not None and cone_resolved and assets is not None:
                 try:
-                    cone.stats = _light_cone_stats(cone, descriptions, assets)
+                    cone.stats = _light_cone_stats(cone, descriptions, assets, language)
                     cone.stats_available = bool(cone.stats)
                 except MissingAssetError as error:
                     if policy == AssetPolicy.STRICT:
@@ -336,20 +414,24 @@ def parse_owner_characters(
             path = _PATHS.get(int(raw["base_type"]))
             if element is None or path is None:
                 raise MissingAssetError("element_or_path_mapping", str(raw["id"]), "builtin-1")
+            character_name = localized_item_name(
+                assets, language, "characters", raw["id"], "AvatarName", raw["name"]
+            )
             character = Character(
                 id=raw["id"],
                 level=raw["level"],
                 ascension=character_phase,
                 ascension_inferred=True,
                 icon=CharacterIcon(character_id=raw["id"]),
-                name=raw["name"],
+                name=character_name,
+                native_name=raw["name"] if character_name != raw["name"] else None,
                 rarity=raw["rarity"],
                 element=element,
                 path=path,
                 eidolons_unlocked=raw["rank"],
                 relics=relics,
                 light_cone=cone,
-                traces=[_trace(item) for item in raw["skills"]],
+                traces=[_trace(item, assets) for item in raw["skills"]],
                 stats={stat.type: stat for stat in stats},
                 eidolons=[
                     Eidolon(
@@ -362,16 +444,20 @@ def parse_owner_characters(
                     )
                     for item in raw.get("ranks", [])
                 ],
-                affinitive_eidolons=[],
+                affinitive_eidolons=[_native_affinitive(item) for item in raw.get("ex_ranks", [])],
+                is_assist=None,
                 provider="hoyolab",
                 issues=character_issues,
                 enhanced=int(raw.get("cur_enhanced_id") or 0) > 0,
-                icons={
-                    "avatar": IconSources(hoyolab=raw.get("icon") or None),
-                    "portrait": IconSources(hoyolab=raw.get("image") or None),
-                },
+                icons=build_character_images(
+                    raw["id"],
+                    "hoyolab",
+                    hoyolab_avatar=raw.get("icon"),
+                    hoyolab_portrait=raw.get("image"),
+                    hoyolab_card=raw.get("figure_path"),
+                ),
                 missing_fields=[] if character_resolved else ["ascension"],
-                servant_detail=raw.get("servant_detail"),
+                servant_detail=_native_servant(raw.get("servant_detail")),
                 special_skills=raw.get("special_skills", []),
                 series_skill=raw.get("series_skill", []),
                 extra_eidolons=raw.get("ex_ranks", []),
@@ -394,6 +480,15 @@ def parse_owner_characters(
                     )
                 )
                 character.missing_fields.append("property_mapping")
+            metadata_policy = policy if assets is not None else AssetPolicy.BEST_EFFORT
+            resolve_native_relic_sets(character, assets, language, metadata_policy)
+            build_equipped_relic_sets(character, assets, language, metadata_policy)
+            apply_native_preferences(
+                character,
+                data.get("recommend_property", {}).get(str(character.id)),
+                _PROPERTIES,
+                policy,
+            )
             if assets is not None:
                 _map_icons(character, assets, "hoyolab")
             characters.append(character)
@@ -428,10 +523,10 @@ def parse_enka_characters(
             assets.enka_view(), _TextMap(assets.lookup("text_map", language.value))
         )
         characters = []
-        issues = []
         for payload in select_characters(
             detail.get("avatarDetailList", []), "avatarId", character_id, "enka"
         ):
+            payload.setdefault("_assist", False)
             character = Character.model_validate(payload)
             enrichment._missing_assets = False
             try:
@@ -446,17 +541,20 @@ def parse_enka_characters(
                 issue = Issue(code="missing_assets", message="Character metadata is incomplete.")
                 character.issues.append(issue)
                 character.missing_fields.append("asset_enrichment")
-                issues.append(issue)
-            character.icons = {
-                "round": IconSources(enka=character.icon.round),
-                "gacha": IconSources(enka=character.icon.gacha),
-            }
+            character.icons = build_character_images(character.id, "enka")
+            character.figure_path = character.icon.card
+            build_equipped_relic_sets(character, assets, language, policy)
+            attach_enka_roll_counts(character, assets)
             _map_icons(character, assets, "enka")
             characters.append(character)
         player, player_issues = parse_enka_player(data, assets, policy)
-        issues.extend(player_issues)
         return EnkaCharacters(
-            meta=ResponseMeta(provider="enka", language=language, issues=issues),
+            meta=ResponseMeta(
+                provider="enka",
+                language=language,
+                issues=[issue for character in characters for issue in character.issues]
+                + player_issues,
+            ),
             uid=str(data["uid"]),
             characters=characters,
             player=player,

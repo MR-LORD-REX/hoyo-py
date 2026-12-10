@@ -45,6 +45,13 @@ def cookies():
 @pytest.fixture
 def asset_store(load_fixture):
     data = load_fixture("assets")
+    # Native locale captures contain equipped items outside the original Enka
+    # showcase subset. Add public item/set labels only; keep golden stat metadata.
+    supplement = load_fixture("native_relic_metadata")["tables"]
+    for name in ("relic", "relic_set"):
+        data["tables"][name].update(supplement[name])
+    for language, labels in supplement["text_map"].items():
+        data["tables"]["text_map"][language].update(labels)
     return AssetStore.from_tables(data["tables"], version=data["version"])
 
 

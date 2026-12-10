@@ -1,0 +1,635 @@
+{
+  "provenance": {
+    "source_snapshot_version": "d81f99ad9500833c",
+    "source_snapshot_sha256": "cb9a5c95873b56ac62ade9d3e5390c3f357619f1c5338d5ed013b9fe5b038a7d",
+    "revisions": {
+      "EnkaNetwork/API-docs": "9d65ef057a72afdc2f66f93fc793af5faf21e23f",
+      "seriaati/enka-py-assets": "1711e9c44c2e9f4380645971755611ca53ca4967"
+    },
+    "sources": {
+      "relic": "EnkaNetwork/API-docs/store/hsr/relics.json (normalized Items)",
+      "relic_set": "seriaati/enka-py-assets/data/hsr/relic_set.json",
+      "text_map": "seriaati/enka-py-assets/data/hsr/hsr.json (set-name labels only)"
+    },
+    "fixture_files": [
+      "localized_de.json",
+      "localized_en.json",
+      "localized_es.json",
+      "localized_fr.json",
+      "localized_id.json",
+      "localized_ja.json",
+      "localized_ko.json",
+      "localized_pt.json",
+      "localized_ru.json",
+      "localized_th.json",
+      "localized_vi.json",
+      "localized_zh-cn.json",
+      "localized_zh-tw.json",
+      "owner_avatar_info.json",
+      "public_avatar_info.json"
+    ],
+    "description": "Unmodified public metadata records selected for equipped relic IDs in native owner/localized fixtures. Contains no accounts, cookies, observed character stats or promotion overrides."
+  },
+  "tables": {
+    "relic": {
+      "61143": {
+        "Rarity": 5,
+        "Type": "BODY",
+        "MainAffixGroup": 53,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_114_3.png",
+        "SetID": 114
+      },
+      "61144": {
+        "Rarity": 5,
+        "Type": "FOOT",
+        "MainAffixGroup": 54,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_114_4.png",
+        "SetID": 114
+      },
+      "61181": {
+        "Rarity": 5,
+        "Type": "HEAD",
+        "MainAffixGroup": 51,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_118_1.png",
+        "SetID": 118
+      },
+      "61182": {
+        "Rarity": 5,
+        "Type": "HAND",
+        "MainAffixGroup": 52,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_118_2.png",
+        "SetID": 118
+      },
+      "61271": {
+        "Rarity": 5,
+        "Type": "HEAD",
+        "MainAffixGroup": 51,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_127_1.png",
+        "SetID": 127
+      },
+      "61272": {
+        "Rarity": 5,
+        "Type": "HAND",
+        "MainAffixGroup": 52,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_127_2.png",
+        "SetID": 127
+      },
+      "61273": {
+        "Rarity": 5,
+        "Type": "BODY",
+        "MainAffixGroup": 53,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_127_3.png",
+        "SetID": 127
+      },
+      "61274": {
+        "Rarity": 5,
+        "Type": "FOOT",
+        "MainAffixGroup": 54,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_127_4.png",
+        "SetID": 127
+      },
+      "61291": {
+        "Rarity": 5,
+        "Type": "HEAD",
+        "MainAffixGroup": 51,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_1.png",
+        "SetID": 129
+      },
+      "61292": {
+        "Rarity": 5,
+        "Type": "HAND",
+        "MainAffixGroup": 52,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_2.png",
+        "SetID": 129
+      },
+      "61293": {
+        "Rarity": 5,
+        "Type": "BODY",
+        "MainAffixGroup": 53,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_3.png",
+        "SetID": 129
+      },
+      "61294": {
+        "Rarity": 5,
+        "Type": "FOOT",
+        "MainAffixGroup": 54,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_4.png",
+        "SetID": 129
+      },
+      "61301": {
+        "Rarity": 5,
+        "Type": "HEAD",
+        "MainAffixGroup": 51,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_1.png",
+        "SetID": 130
+      },
+      "61302": {
+        "Rarity": 5,
+        "Type": "HAND",
+        "MainAffixGroup": 52,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_2.png",
+        "SetID": 130
+      },
+      "61303": {
+        "Rarity": 5,
+        "Type": "BODY",
+        "MainAffixGroup": 53,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_3.png",
+        "SetID": 130
+      },
+      "61304": {
+        "Rarity": 5,
+        "Type": "FOOT",
+        "MainAffixGroup": 54,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_4.png",
+        "SetID": 130
+      },
+      "61311": {
+        "Rarity": 5,
+        "Type": "HEAD",
+        "MainAffixGroup": 51,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_1.png",
+        "SetID": 131
+      },
+      "61312": {
+        "Rarity": 5,
+        "Type": "HAND",
+        "MainAffixGroup": 52,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_2.png",
+        "SetID": 131
+      },
+      "61313": {
+        "Rarity": 5,
+        "Type": "BODY",
+        "MainAffixGroup": 53,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_3.png",
+        "SetID": 131
+      },
+      "61314": {
+        "Rarity": 5,
+        "Type": "FOOT",
+        "MainAffixGroup": 54,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_4.png",
+        "SetID": 131
+      },
+      "61331": {
+        "Rarity": 5,
+        "Type": "HEAD",
+        "MainAffixGroup": 51,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_1.png",
+        "SetID": 133
+      },
+      "61332": {
+        "Rarity": 5,
+        "Type": "HAND",
+        "MainAffixGroup": 52,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_2.png",
+        "SetID": 133
+      },
+      "61333": {
+        "Rarity": 5,
+        "Type": "BODY",
+        "MainAffixGroup": 53,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_3.png",
+        "SetID": 133
+      },
+      "61334": {
+        "Rarity": 5,
+        "Type": "FOOT",
+        "MainAffixGroup": 54,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_4.png",
+        "SetID": 133
+      },
+      "63165": {
+        "Rarity": 5,
+        "Type": "NECK",
+        "MainAffixGroup": 55,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_316_5.png",
+        "SetID": 316
+      },
+      "63166": {
+        "Rarity": 5,
+        "Type": "OBJECT",
+        "MainAffixGroup": 56,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_316_6.png",
+        "SetID": 316
+      },
+      "63175": {
+        "Rarity": 5,
+        "Type": "NECK",
+        "MainAffixGroup": 55,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_317_5.png",
+        "SetID": 317
+      },
+      "63176": {
+        "Rarity": 5,
+        "Type": "OBJECT",
+        "MainAffixGroup": 56,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_317_6.png",
+        "SetID": 317
+      },
+      "63235": {
+        "Rarity": 5,
+        "Type": "NECK",
+        "MainAffixGroup": 55,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_323_5.png",
+        "SetID": 323
+      },
+      "63236": {
+        "Rarity": 5,
+        "Type": "OBJECT",
+        "MainAffixGroup": 56,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_323_6.png",
+        "SetID": 323
+      },
+      "63255": {
+        "Rarity": 5,
+        "Type": "NECK",
+        "MainAffixGroup": 55,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_325_5.png",
+        "SetID": 325
+      },
+      "63256": {
+        "Rarity": 5,
+        "Type": "OBJECT",
+        "MainAffixGroup": 56,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_325_6.png",
+        "SetID": 325
+      },
+      "63275": {
+        "Rarity": 5,
+        "Type": "NECK",
+        "MainAffixGroup": 55,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_327_5.png",
+        "SetID": 327
+      },
+      "63276": {
+        "Rarity": 5,
+        "Type": "OBJECT",
+        "MainAffixGroup": 56,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_327_6.png",
+        "SetID": 327
+      },
+      "63295": {
+        "Rarity": 5,
+        "Type": "NECK",
+        "MainAffixGroup": 55,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_329_5.png",
+        "SetID": 329
+      },
+      "63296": {
+        "Rarity": 5,
+        "Type": "OBJECT",
+        "MainAffixGroup": 56,
+        "SubAffixGroup": 5,
+        "Icon": "SpriteOutput/ItemIcon/RelicIcons/IconRelic_329_6.png",
+        "SetID": 329
+      }
+    },
+    "relic_set": {
+      "114": {
+        "icon": "SpriteOutput/ItemIcon/71021.png",
+        "is_planar": false,
+        "name": 1311116816978843608,
+        "set_nums": [
+          2,
+          4
+        ]
+      },
+      "118": {
+        "icon": "SpriteOutput/ItemIcon/71029.png",
+        "is_planar": false,
+        "name": 6302684422138455917,
+        "set_nums": [
+          2,
+          4
+        ]
+      },
+      "127": {
+        "icon": "SpriteOutput/ItemIcon/71048.png",
+        "is_planar": false,
+        "name": 5301884846018242609,
+        "set_nums": [
+          2,
+          4
+        ]
+      },
+      "129": {
+        "icon": "SpriteOutput/ItemIcon/71052.png",
+        "is_planar": false,
+        "name": 1599487174086117004,
+        "set_nums": [
+          2,
+          4
+        ]
+      },
+      "130": {
+        "icon": "SpriteOutput/ItemIcon/71053.png",
+        "is_planar": false,
+        "name": 13307658032444742069,
+        "set_nums": [
+          2,
+          4
+        ]
+      },
+      "131": {
+        "icon": "SpriteOutput/ItemIcon/71056.png",
+        "is_planar": false,
+        "name": 12452603746065532437,
+        "set_nums": [
+          2,
+          4
+        ]
+      },
+      "133": {
+        "icon": "SpriteOutput/ItemIcon/71060.png",
+        "is_planar": false,
+        "name": 8056168288867632377,
+        "set_nums": [
+          2,
+          4
+        ]
+      },
+      "316": {
+        "icon": "SpriteOutput/ItemIcon/71035.png",
+        "is_planar": true,
+        "name": 16917815488065231256,
+        "set_nums": [
+          2
+        ]
+      },
+      "317": {
+        "icon": "SpriteOutput/ItemIcon/71036.png",
+        "is_planar": true,
+        "name": 3738598112399278588,
+        "set_nums": [
+          2
+        ]
+      },
+      "323": {
+        "icon": "SpriteOutput/ItemIcon/71050.png",
+        "is_planar": true,
+        "name": 7090327831512511378,
+        "set_nums": [
+          2
+        ]
+      },
+      "325": {
+        "icon": "SpriteOutput/ItemIcon/71054.png",
+        "is_planar": true,
+        "name": 18363073575970124857,
+        "set_nums": [
+          2
+        ]
+      },
+      "327": {
+        "icon": "SpriteOutput/ItemIcon/71058.png",
+        "is_planar": true,
+        "name": 5193102279325840555,
+        "set_nums": [
+          2
+        ]
+      },
+      "329": {
+        "icon": "SpriteOutput/ItemIcon/71062.png",
+        "is_planar": true,
+        "name": 1875939160447789830,
+        "set_nums": [
+          2
+        ]
+      }
+    },
+    "text_map": {
+      "de": {
+        "12452603746065532437": "Wie Navigator Isee es sieht",
+        "1311116816978843608": "Bote im Hackerspace",
+        "13307658032444742069": "Himmelweitreichender Wahrsager",
+        "1599487174086117004": "Magisches Mädchen mit glänzendem Verdienst",
+        "16917815488065231256": "Schmiede der Kalpagni-Laterne",
+        "18363073575970124857": "Etappe Nr. Null von Punklorde",
+        "1875939160447789830": "Gottes Moment der Freude",
+        "3738598112399278588": "Lushaka, die versunkene See",
+        "5193102279325840555": "Ankerplatz des gefallenen Sterns",
+        "5301884846018242609": "{F#Erlöserin}{M#Erlöser} der Weltneuschöpfung",
+        "6302684422138455917": "Uhrmacher der maschinellen Traumspiele",
+        "7090327831512511378": "Amphoreus, Land der Ewigkeit",
+        "8056168288867632377": "Die Traumlicht-Mimen"
+      },
+      "en": {
+        "12452603746065532437": "As Navigator Isee Sees It",
+        "1311116816978843608": "Messenger Traversing Hackerspace",
+        "13307658032444742069": "Diviner of Distant Reach",
+        "1599487174086117004": "Ever-Glorious Magical Girl",
+        "16917815488065231256": "Forge of the Kalpagni Lantern",
+        "18363073575970124857": "Punklorde Stage Zero",
+        "1875939160447789830": "God's Moment of Joy",
+        "3738598112399278588": "Lushaka, the Sunken Seas",
+        "5193102279325840555": "Fallen Star Anchorage",
+        "5301884846018242609": "World-Remaking Deliverer",
+        "6302684422138455917": "Watchmaker, Master of Dream Machinations",
+        "7090327831512511378": "Amphoreus, The Eternal Land",
+        "8056168288867632377": "Dreamlit Actor"
+      },
+      "es": {
+        "12452603746065532437": "Piloto estelar como Yoveo",
+        "1311116816978843608": "Mensajero del espacio hackeado",
+        "13307658032444742069": "Adivino de alcance remoto",
+        "1599487174086117004": "Chica mágica de hazañas gloriosas",
+        "16917815488065231256": "Fragua de la linterna Kalpagni",
+        "18363073575970124857": "Etapa cero de Punklorde",
+        "1875939160447789830": "Alegría efímera divina",
+        "3738598112399278588": "Lushaka, sumergido bajo el mar",
+        "5193102279325840555": "Punto de partida de la estrella caída",
+        "5301884846018242609": "Salvado{F#ra}{M#r} que reforja el mundo",
+        "6302684422138455917": "Relojero de maquinaciones oníricas",
+        "7090327831512511378": "Amphoreus, la tierra eterna",
+        "8056168288867632377": "Plañidera iluminaestrellas"
+      },
+      "fr": {
+        "12452603746065532437": "Comme le navigateur Japper Soie le voit",
+        "1311116816978843608": "Messager du hackerspace",
+        "13307658032444742069": "Oracle des horizons lointains",
+        "1599487174086117004": "Illustre magical girl",
+        "16917815488065231256": "Forge de la lanterne Kalpagni",
+        "18363073575970124857": "Punklorde : niveau zéro",
+        "1875939160447789830": "Moment d'allégresse divin",
+        "3738598112399278588": "Lushaka, les mers englouties",
+        "5193102279325840555": "Ancrage de l'étoile déchue",
+        "5301884846018242609": "{F#Libératrice}{M#Libérateur} d'un monde nouveau",
+        "6302684422138455917": "Horloger, maître des machinations oniriques",
+        "7090327831512511378": "Amphoreus, la terre éternelle",
+        "8056168288867632377": "Actrice des songes étoilés"
+      },
+      "id": {
+        "12452603746065532437": "As Navigator Isee Sees It",
+        "1311116816978843608": "Messenger Traversing Hackerspace",
+        "13307658032444742069": "Diviner of Distant Reach",
+        "1599487174086117004": "Ever-Glorious Magical Girl",
+        "16917815488065231256": "Forge of the Kalpagni Lantern",
+        "18363073575970124857": "Punklorde Stage Zero",
+        "1875939160447789830": "God's Moment of Joy",
+        "3738598112399278588": "Lushaka, the Sunken Seas",
+        "5193102279325840555": "Fallen Star Anchorage",
+        "5301884846018242609": "World-Remaking Deliverer",
+        "6302684422138455917": "Watchmaker, Master of Dream Machinations",
+        "7090327831512511378": "Amphoreus, The Eternal Land",
+        "8056168288867632377": "Dreamlit Actor"
+      },
+      "ja": {
+        "12452603746065532437": "星巡るナビゲーター「シケン」",
+        "1311116816978843608": "仮想空間を漫遊するメッセンジャー",
+        "13307658032444742069": "天命に従う旅の卜者",
+        "1599487174086117004": "功績輝く魔法少女",
+        "16917815488065231256": "劫火と蓮灯の鋳煉宮",
+        "18363073575970124857": "ステージゼロ：パンクロード",
+        "1875939160447789830": "神の刹那の愉悦",
+        "3738598112399278588": "海に沈んだルサカ",
+        "5193102279325840555": "墜星の出航地",
+        "5301884846018242609": "天地再創の救世主",
+        "6302684422138455917": "夢を弄ぶ時計屋",
+        "7090327831512511378": "永遠の地オンパロス",
+        "8056168288867632377": "星灯す夢芝居の伶人"
+      },
+      "ko": {
+        "12452603746065532437": "별을 갈망하는 항법사 아집",
+        "1311116816978843608": "가상공간을 누비는 메신저",
+        "13307658032444742069": "천명에 응해 먼 길을 떠난 점술가",
+        "1599487174086117004": "빛나는 공훈의 마법 소녀",
+        "16917815488065231256": "겁화 연등의 연마궁",
+        "18363073575970124857": "0호 스테이지 펑크 로드",
+        "1875939160447789830": "신의 순간의 환락",
+        "3738598112399278588": "바다에 잠긴 루샤카",
+        "5193102279325840555": "추락한 별의 출항지",
+        "5301884846018242609": "천지를 재창조한 구세주",
+        "6302684422138455917": "꿈을 조작하는 시계공",
+        "7090327831512511378": "영원의 땅 앰포리어스",
+        "8056168288867632377": "꿈같은 유희 속 별을 밝히는 연극인"
+      },
+      "pt": {
+        "12452603746065532437": "Como o Navegador Isee Vê",
+        "1311116816978843608": "Mensageira Atravessando o Hackerspace",
+        "13307658032444742069": "Profeta de Alcance Distante",
+        "1599487174086117004": "Menina Mágica Sempre Gloriosa",
+        "16917815488065231256": "Forja da Lanterna Kalpagni",
+        "18363073575970124857": "Estágio Zero de Punklorde",
+        "1875939160447789830": "Euforia Efêmera da Divindade",
+        "3738598112399278588": "Lushaka, os Mares Submersos",
+        "5193102279325840555": "Ancoradouro da Estrela Caída",
+        "5301884846018242609": "Portador da Reconstrução do Mundo",
+        "6302684422138455917": "Relojoeiro, Mestre de Maquinações de Sonhos",
+        "7090327831512511378": "Amphoreus, a Terra Eterna",
+        "8056168288867632377": "Ator Onírico"
+      },
+      "ru": {
+        "12452603746065532437": "Взор навигатора Взираи",
+        "1311116816978843608": "Вестник, блуждающий в хакерском пространстве",
+        "13307658032444742069": "Недосягаемый прорицатель",
+        "1599487174086117004": "Блистательная чародейка",
+        "16917815488065231256": "Лотосовый фонарь дворца",
+        "18363073575970124857": "Уровень Зеро Панклорда",
+        "1875939160447789830": "Миг радости бога",
+        "3738598112399278588": "Русалка, затопленные берега",
+        "5193102279325840555": "Порт падающих звёзд",
+        "5301884846018242609": "Воссоздающий мир спаситель",
+        "6302684422138455917": "Часовщик сонных махинаций",
+        "7090327831512511378": "Вечная земля Амфореус",
+        "8056168288867632377": "Актёр звёздной точки"
+      },
+      "th": {
+        "12452603746065532437": "As Navigator Isee Sees It",
+        "1311116816978843608": "Messenger Traversing Hackerspace",
+        "13307658032444742069": "Diviner of Distant Reach",
+        "1599487174086117004": "Ever-Glorious Magical Girl",
+        "16917815488065231256": "Forge of the Kalpagni Lantern",
+        "18363073575970124857": "Punklorde Stage Zero",
+        "1875939160447789830": "God's Moment of Joy",
+        "3738598112399278588": "Lushaka, the Sunken Seas",
+        "5193102279325840555": "Fallen Star Anchorage",
+        "5301884846018242609": "World-Remaking Deliverer",
+        "6302684422138455917": "Watchmaker, Master of Dream Machinations",
+        "7090327831512511378": "Amphoreus, The Eternal Land",
+        "8056168288867632377": "Dreamlit Actor"
+      },
+      "vi": {
+        "12452603746065532437": "Biển Sao Như Hoa Tiêu Isee Nhìn Thấy",
+        "1311116816978843608": "Tín Sứ Du Ngoạn Không Gian Hacker",
+        "13307658032444742069": "Nhà Chiêm Tinh Tuân Mệnh Trời",
+        "1599487174086117004": "Cô Gái Phép Thuật Công Lao Lấp Lánh",
+        "16917815488065231256": "Cung Điện Rèn Đúc Kiếp Hỏa Liên Đăng",
+        "18363073575970124857": "Punklorde Ải Zero",
+        "1875939160447789830": "Vui Vẻ Phút Chốc Của Thần",
+        "3738598112399278588": "Biển Lục Địa Chìm - Lushaka",
+        "5193102279325840555": "Điểm Khởi Hành Sao Rơi",
+        "5301884846018242609": "Đấng Cứu Thế Tái Tạo Trời Đất",
+        "6302684422138455917": "Thợ Đồng Hồ, Bậc Thầy Máy Móc",
+        "7090327831512511378": "Vùng Đất Vĩnh Hằng Amphoreus",
+        "8056168288867632377": "Kẻ Khóc Thuê Thắp Sao Mộng Kịch"
+      },
+      "zh-cn": {
+        "12452603746065532437": "星如我见的领航员",
+        "1311116816978843608": "骇域漫游的信使",
+        "13307658032444742069": "应天涉远的卜者",
+        "1599487174086117004": "闪耀功勋的魔法少女",
+        "16917815488065231256": "劫火莲灯铸炼宫",
+        "18363073575970124857": "零号关卡朋克洛德",
+        "1875939160447789830": "神的瞬息欢愉",
+        "3738598112399278588": "沉陆海域露莎卡",
+        "5193102279325840555": "坠星启航地",
+        "5301884846018242609": "再创天地的救世主",
+        "6302684422138455917": "机心戏梦的钟表匠",
+        "7090327831512511378": "永恒之地翁法罗斯",
+        "8056168288867632377": "戏梦点星的伶人"
+      },
+      "zh-tw": {
+        "12452603746065532437": "星如我見的領航員",
+        "1311116816978843608": "駭域漫遊的信使",
+        "13307658032444742069": "應天涉遠的卜者",
+        "1599487174086117004": "功勳閃耀的魔法少女",
+        "16917815488065231256": "劫火蓮燈鑄煉宮",
+        "18363073575970124857": "零號關卡龐克洛德",
+        "1875939160447789830": "神的瞬息歡愉",
+        "3738598112399278588": "沉陸海域露莎卡",
+        "5193102279325840555": "墜星啟航地",
+        "5301884846018242609": "再創天地的救世主",
+        "6302684422138455917": "機心戲夢的鐘錶匠",
+        "7090327831512511378": "永恆之地翁法羅斯",
+        "8056168288867632377": "戲夢點星的伶人"
+      }
+    }
+  }
+}

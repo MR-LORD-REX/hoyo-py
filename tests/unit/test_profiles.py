@@ -453,7 +453,9 @@ async def test_detailed_owner_methods_load_cone_metadata(client, cookies, load_f
 
 
 @pytest.mark.parametrize("method", ["fetch_character", "fetch_characters"])
-async def test_unequipped_owner_builds_do_not_load_assets(client, cookies, load_fixture, method):
+async def test_relic_equipped_owner_builds_load_assets_without_a_cone(
+    client, cookies, load_fixture, method
+):
     original = client._http.get_json.side_effect
 
     async def response(*args, **kwargs):
@@ -465,6 +467,34 @@ async def test_unequipped_owner_builds_do_not_load_assets(client, cookies, load_
         return raw
 
     client._http.get_json.side_effect = response
+    client.assets.ensure = AsyncMock(wraps=client.assets.ensure)
+    arguments = ["800000001"]
+    if method == "fetch_character":
+        arguments.append(load_fixture("owner_avatar_info")["data"]["avatar_list"][0]["id"])
+    result = await getattr(client, method)(*arguments, private_cookies=cookies)
+    client.assets.ensure.assert_awaited_once_with(client._http)
+    character = result.character if method == "fetch_character" else result.characters[0]
+    assert character.light_cone is None
+    assert character.relics and character.equipped_relic_sets
+
+
+@pytest.mark.parametrize("method", ["fetch_character", "fetch_characters"])
+async def test_fully_unequipped_owner_builds_do_not_load_assets(
+    client, cookies, load_fixture, method
+):
+    original = client._http.get_json.side_effect
+
+    async def response(*args, **kwargs):
+        raw = await original(*args, **kwargs)
+        if kwargs["endpoint"] == "avatar/info":
+            entries = raw["data"]["avatar_list"]
+            for entry in entries[:1] if method == "fetch_character" else entries:
+                entry["equip"] = None
+                entry["relics"] = []
+                entry["ornaments"] = []
+        return raw
+
+    client._http.get_json.side_effect = response
     client.assets.ensure = AsyncMock(side_effect=AssertionError("Unexpected metadata load"))
     arguments = ["800000001"]
     if method == "fetch_character":
@@ -472,7 +502,8 @@ async def test_unequipped_owner_builds_do_not_load_assets(client, cookies, load_
     result = await getattr(client, method)(*arguments, private_cookies=cookies)
     client.assets.ensure.assert_not_called()
     character = result.character if method == "fetch_character" else result.characters[0]
-    assert character.light_cone is None
+    assert character.light_cone is None and not character.relics
+    assert character.equipped_relic_sets == []
 
 
 @pytest.mark.parametrize("policy", [AssetPolicy.STRICT, AssetPolicy.BEST_EFFORT])
@@ -488,6 +519,8 @@ async def test_unequipped_boundary_loads_metadata_and_resolves_phase(
             entries = raw["data"]["avatar_list"]
             for entry in entries:
                 entry["equip"] = None
+                entry["relics"] = []
+                entry["ornaments"] = []
             entries[0]["level"] = 60
             properties = {item["property_type"]: item for item in entries[0]["properties"]}
             for identifier, value in ((1, "848"), (2, "314"), (3, "530")):
@@ -513,6 +546,8 @@ async def test_single_character_ignores_other_boundary_metadata(client, cookies)
         if kwargs["endpoint"] == "avatar/info":
             entries = raw["data"]["avatar_list"]
             entries[0]["equip"] = None
+            entries[0]["relics"] = []
+            entries[0]["ornaments"] = []
             entries[1]["level"] = 60
         return raw
 

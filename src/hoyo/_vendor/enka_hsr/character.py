@@ -41,7 +41,7 @@ class Trace(Model):
     id: int = Field(alias="pointId")
     level: int
     trained_level: int | None = None
-    eidolon_bonus: int = 0
+    eidolon_bonus: int | None = None
     boosted: bool = False
     """Whether the level of this trace is boosted by an activated eidolon's effect."""
 
@@ -51,6 +51,10 @@ class Trace(Model):
     max_level: int | None = None
     is_activated: bool | None = None
     skill_stages: list[dict[str, JsonValue]] = Field(default_factory=list)
+    pre_point: str | None = None
+    remake: str = ""
+    special_point_type: str = ""
+    raw_point_type: int | None = None
     anchor: str = ""
     type: TraceType = TraceType.UNKNOWN
     name: str = ""
@@ -93,10 +97,12 @@ class Stat(Model):
 
     percentage: bool | None = None
     raw_value: str | None = None
+    native_name: str | None = None
     property_id: int | None = None
     base_value: float | None = None
     added_value: float | None = None
     value: float
+    roll_count: int | None = Field(None, ge=0)
 
     # Following fields are added in post-processing
     name: str = ""
@@ -116,6 +122,8 @@ class Stat(Model):
     def formatted_value(self) -> str:
         """The formatted value of the stat."""
         if self.raw_value is not None:
+            if self.type in {StatType.SPD, StatType.SPEED_DELTA}:
+                return fixed(self.value, 2)
             return self.raw_value
         if self.is_percentage:
             # Match Enka's floor(value * 1000) / 10 without an intermediate
@@ -124,6 +132,11 @@ class Stat(Model):
         if self.type in {StatType.SPD, StatType.SPEED_DELTA}:
             return fixed(self.value, 2)
         return str(int(round_down(self.value, 0)))
+
+    @property
+    def upgrade_count(self) -> int | None:
+        """Upgrades after the initial contribution, when the source reports a count."""
+        return max(self.roll_count - 1, 0) if self.roll_count is not None else None
 
 
 class NativeProperty(Model):
@@ -217,6 +230,7 @@ class LightCone(Model):
     )
     superimpose: Literal[1, 2, 3, 4, 5] = Field(alias="rank")
     name: str  # Returned as text map hash in the API response
+    native_name: str | None = None
     stats: list[Stat] = Field(alias="props")
 
     # Following fields are added in post-processing
@@ -282,8 +296,8 @@ class Relic(Model):
         icon_sources: Matching relic icon URLs from HoYoLAB or Enka, when known.
         icon: Preferred or enriched relic icon URL.
         rarity: Relic rarity when known.
-        set_id: Relic set identifier when resolved; zero is the default placeholder.
-        set_name: Localized set name when resolved; an empty string is the default placeholder.
+        set_id: Relic set identifier when resolved; None when unavailable.
+        set_name: Localized set name when resolved; None when unavailable.
         name: Provider-supplied localized relic item name, when available.
         stats_derived: Whether missing numeric affixes were reconstructed from metadata.
         reported_roll_counts: HoYoLAB sub-stat roll counts in provider order; these do not infer roll sizes.
@@ -305,8 +319,8 @@ class Relic(Model):
     icon_sources: IconSources = Field(default_factory=IconSources)
     icon: str = ""
     rarity: Literal[2, 3, 4, 5] = 3
-    set_id: int = 0
-    set_name: str = ""
+    set_id: int | None = None
+    set_name: str | None = None
     name: str = ""
     stats_derived: bool = False
     reported_roll_counts: list[int | None] = Field(default_factory=list)
@@ -320,8 +334,8 @@ class Relic(Model):
 
     @field_validator("set_name", mode="before")
     @classmethod
-    def _stringify_set_name(cls, value: int) -> str:
-        return str(value)
+    def _stringify_set_name(cls, value: Any) -> str | None:
+        return None if value is None else str(value)
 
     @model_validator(mode="before")
     @classmethod
@@ -364,6 +378,27 @@ class Eidolon(Model):
     icon_sources: IconSources = Field(default_factory=IconSources)
     name: str = ""
     description: str = ""
+
+
+class EquippedRelicSet(Model):
+    """One equipped set at its active two- or four-piece threshold."""
+
+    set_id: int
+    name: str | None
+    icon: str | None
+    relic_count: Literal[2, 4]
+
+
+class PreferredStats(Model):
+    """Native preferred-substat selection and its reported contribution totals."""
+
+    recommended: list[StatType | str]
+    custom: list[StatType | str]
+    is_custom_valid: bool
+    selected: list[StatType | str]
+    source: Literal["custom", "recommended"]
+    counts: dict[StatType | str, int | None]
+    total: int | None
 
 
 class Character(Model):
@@ -420,18 +455,22 @@ class Character(Model):
     traces: list[Trace] = Field(alias="skillTreeList")
     light_cone: LightCone | None = Field(None, alias="equipment")
     relics: list[Relic] = Field(alias="relicList", default_factory=list)
+    equipped_relic_sets: list[EquippedRelicSet] = Field(default_factory=list)
+    preferred_stats: PreferredStats | None = None
     eidolons: list[Eidolon] = Field(default_factory=list)
     eidolons_unlocked: int = Field(0, alias="rank")
     affinitive_eidolons: list[Eidolon] = Field(alias="exRankList", default_factory=list)
-    is_assist: bool = Field(False, alias="_assist")
+    is_assist: bool | None = Field(None, alias="_assist")
 
     # Following fields are added in post-processing
     icon: CharacterIcon = CharacterIcon(character_id=0)
     name: str = ""
+    native_name: str | None = None
     rarity: Literal[4, 5] = 4
     element: Element = Element.FIRE
     path: Path = Path.ABUNDANCE
     stats: dict[StatType | str, Stat] = Field(default_factory=dict)
+    figure_path: str | None = None
 
     enhanced: bool = Field(False, alias="enhanceId")
     enhancement_id: int | None = Field(
@@ -450,6 +489,7 @@ class Character(Model):
             if identifier is None:
                 return value
             value = dict(value)
+            value.pop("enhanced", None)
             value["enhanceId"] = int(identifier) > 0
         return value
 
@@ -469,6 +509,26 @@ class Character(Model):
             key=lambda stat: (stat.value, stat.type == element_stat_type),
             default=Stat(type=StatType(element_stat_type), value=0),
         )
+
+    @property
+    def display_stats(self) -> list[Stat]:
+        """Available final stats in a stable order, without inventing absent data."""
+        ordered = [
+            StatType.MAX_HP, StatType.ATK, StatType.DEF, StatType.SPD,
+            StatType.CRIT_RATE, StatType.CRIT_DMG, StatType.BREAK_EFFECT,
+            StatType.HEALING_BOOST, StatType.ENERGY_REGEN_RATE,
+            StatType.EFFECT_HIT_RATE, StatType.EFFECT_RES, StatType.ELATION_DMG_BOOST,
+            *DMG_BONUS_PROPS.values(),
+        ]
+        result = [self.stats[kind] for kind in ordered if kind in self.stats]
+        result.extend(stat for kind, stat in self.stats.items() if kind not in ordered)
+        return result
+
+    @property
+    def own_dmg_bonus_stat(self) -> Stat | None:
+        """The returned bonus for this character's element, if the source supplied it."""
+        key = DMG_BONUS_PROPS.get(self.element)
+        return self.stats.get(key) if key is not None else None
 
     @field_validator("affinitive_eidolons", mode="before")
     @classmethod

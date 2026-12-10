@@ -268,6 +268,7 @@ class HSRClient:
             raise
         if any(
             entry.get("level") in ASCENSION_BREAKPOINTS
+            or bool(entry.get("relics") or entry.get("ornaments"))
             or isinstance(entry.get("equip"), dict)
             and entry["equip"].get("id")
             for entry in entries

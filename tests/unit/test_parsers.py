@@ -21,7 +21,9 @@ def test_native_localized_showcase_fixtures(load_fixture, asset_store, language)
     cone = result.characters[0].light_cone
     assert cone.stats_available
     for stat, identifier in zip(cone.stats, (26, 28, 30), strict=True):
-        assert stat.name == raw["property_info"][str(identifier)]["name"]
+        assert stat.name == asset_store.lookup("text_map", language.value)[str(stat.type)]
+        native_name = raw["property_info"][str(identifier)]["name"]
+        assert stat.native_name == (native_name if native_name != stat.name else None)
     assert raw == original
     restored = type(result).model_validate_json(result.model_dump_json())
     assert restored.characters[0].stats == result.characters[0].stats
@@ -44,8 +46,13 @@ def test_native_units_relic_slots_and_roll_precision(load_fixture):
     assert any(
         stat.type == StatType.CRIT_RATE_BASE for relic in character.relics for stat in relic.stats
     )
+    assert any(
+        stat.type == StatType.CRIT_RATE for relic in character.relics for stat in relic.sub_stats
+    )
     assert all(
-        stat.type != StatType.CRIT_RATE for relic in character.relics for stat in relic.stats
+        stat.type != StatType.CRIT_RATE_BASE
+        for relic in character.relics
+        for stat in relic.sub_stats
     )
 
 
@@ -288,19 +295,28 @@ def test_matching_icon_variants_share_only_observed_native_urls(load_fixture, as
         assert relic.icon_sources.hoyolab == native_by_id[relic.id].icon
         assert relic.icon_sources.enka == relic.icon
         assert relic.icon_sources.preferred_url == relic.icon
-    assert all("round" not in character.icons for character in native.characters)
-    assert all("portrait" not in character.icons for character in public.characters)
+    assert all(
+        {"round", "gacha", "card"} <= character.icons.keys() for character in native.characters
+    )
+    assert all(
+        {"round", "gacha", "card"} <= character.icons.keys() for character in public.characters
+    )
+    for character in native.characters:
+        assert character.icons["round"] == character.icons["avatar"]
+        assert character.icons["gacha"] == character.icons["portrait"]
 
 
-def test_absent_optional_icon_metadata_does_not_break_native_parsing(load_fixture):
+def test_absent_optional_icon_metadata_does_not_break_native_parsing(load_fixture, asset_store):
     from hoyo import AssetStore
 
-    store = AssetStore.from_tables({"promotions": load_fixture("assets")["tables"]["promotions"]})
+    store = AssetStore.from_tables(
+        {name: asset_store.table(name) for name in ("promotions", "relic", "relic_set", "text_map")}
+    )
     result = parse_owner_characters(
         load_fixture("owner_avatar_info")["data"], "800000001", Language.ENGLISH, assets=store
     )
     assert result.characters[0].relics[0].icon_sources.hoyolab
-    assert result.characters[0].relics[0].icon_sources.enka is None
+    assert all(stat.icon_sources.enka is None for stat in result.characters[0].stats.values())
     assert result.characters[0].light_cone.stats_available
 
 
