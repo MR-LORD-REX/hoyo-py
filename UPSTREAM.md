@@ -22,8 +22,10 @@ relic stats. Validators copy input and preserve normalized round trips. Enrichme
 is the selected HSR processing subset with stdlib logging and injected snapshots.
 No backup providers or implicit network/file operations are included. Asset source
 revisions and checksums are recorded in downloaded snapshots; data is not bundled.
-Known native relic contributions use the same base-stat keys as the copied
-Enka models. Elation's base contribution key was added from the observed
+Native main contributions retain the copied Enka base-stat keys; the five
+crit/effect/break relic substat aliases use Enka's canonical substat keys.
+Flat HP/ATK/DEF and their percentage contributions remain distinct.
+Elation's base contribution key was added from the observed
 metadata. Computed-field inputs are discarded before normalized round trips.
 Character and light-cone models distinguish level-inferred ascension from
 promotion values reported by Enka.
@@ -33,8 +35,9 @@ trained trace levels and cumulative eidolon bonuses, repeat-safe enrichment,
 HP/ATK/DEF/SPD base/added components, and additional-eidolon icon provenance.
 The canonical planar slot names are PLANAR_SPHERE/LINK_ROPE; legacy enum aliases
 retain their numeric values. Calculated displays follow the website's SPD
-two-place rounding and single percentage truncation; native display text is
-preserved. Cumulative E3/E5 Elation bonuses intentionally differ from the
+two-place rounding and single percentage truncation; native percentages and
+numeric observations are preserved, with display-only SPD padding.
+Cumulative E3/E5 Elation bonuses intentionally differ from the
 captured website's last-key-wins merge, following the independently specified
 rank additions instead. Base rank artwork remains aligned with the website.
 
@@ -43,3 +46,21 @@ while five enka-py-assets text/icon tables remain supplemental. New snapshots
 record source paths, revisions and normalization version; older normalized
 snapshots and eleven-file asset directories remain readable. Installed enka
 source and its baseline hashes above remain unchanged.
+
+Native HoYoLAB adapters now resolve validated character/cone/stat labels with
+native fallback, set identities and active equipped-set thresholds. Native
+effective trace levels are not passed through another Enka rank calculation;
+matching stage text is retained without choosing among distinct variants.
+Additional native eidolons use the shared typed list while the original extra
+field remains available. Unknown assist flags and unsupported placeholders stay
+`None`. Native relic numeric precision, main-affix IDs and quality steps are not
+reconstructed.
+
+Reported roll counts include their initial contribution. Native preferred
+selection and totals preserve empty custom choices and unknown counts; Enka
+rolls join through available property metadata without positional assumptions.
+Runtime display/upgrade helpers avoid duplicate serialized projections.
+Character round/gacha/card purposes preserve original native URLs and existing
+alternatives, including the legacy Yatta card host; they do not transform image
+canvases or crops. Existing provider fields and aliases remain available, and a
+stable semantic skill-role API is deferred.

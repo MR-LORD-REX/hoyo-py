@@ -8,15 +8,28 @@ Release changes are listed here and linked from each GitHub release.
 
 - Enka enhancement IDs, exact/enhanced-scoped eidolon skill matching and
   cumulative bonuses, with trained levels retained across repeat enrichment.
-- Stat formatting now preserves native display text and matches Enka's
-  two-place SPD rounding and single percentage truncation.
+- Stat formatting preserves native percentages and numeric observations while
+  applying shared two-place SPD display and Enka's single percentage truncation.
 - Canonical planar slot labels and additional-eidolon icon provenance.
+- Native relic substat aliases now match Enka's canonical types without merging
+  flat and percentage HP/ATK/DEF contributions.
+- HoYoLAB effective trace levels are preserved without a second rank boost;
+  unambiguous native stage names/descriptions and trained caps are exposed.
+- Unreported assist flags and empty native servant placeholders remain `None`.
 
 ### Added
 
 - Precise Enka HP/ATK/DEF/SPD base and added stat components.
 - Validated recovery of missing Enka relic properties from complete affix
   metadata, with derived provenance and explicit incomplete-data handling.
+- Shared equipped set IDs, localized names/artwork and two/four-piece threshold
+  projections for HoYoLAB and Enka.
+- Reported substat roll counts, runtime upgrade counts and native recommended/
+  custom preference lists with explicit unknown totals.
+- Native additional eidolons in the shared `affinitive_eidolons` list, retaining
+  the existing raw extra-eidolon field.
+- Runtime ordered display stats and own-element damage bonus access, plus
+  common character image-purpose aliases with provider provenance preserved.
 
 ### Changed
 
@@ -24,12 +37,17 @@ Release changes are listed here and linked from each GitHub release.
   supplemental skill/text/icon data and existing cache compatibility remain.
 - New snapshots record normalization version and source paths alongside
   revision pins and checksums.
+- Detailed native builds load metadata for equipped relics as well as cones and
+  promotion boundaries. Localized character/cone/stat labels use validated
+  metadata with native fallback and retained overridden labels in `native_name`.
+- Native SPD padding is display-only; hidden relic precision remains unknown.
 
 ### Notes
 
 - Cumulative E3/E5 Elation bonuses follow the separate rank definitions and
   intentionally differ from the captured website's overwrite behavior.
-- Dedicated HoYoLAB parser/model changes remain a separate phase.
+- Stable semantic skill roles and removal of existing provider fields remain
+  deferred. Current raw/category/stage metadata and legacy aliases are retained.
 
 ## 0.1.0b1 - 2026-12-09
 
