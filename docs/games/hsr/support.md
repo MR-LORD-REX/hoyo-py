@@ -98,6 +98,13 @@ response; use native `observed_at` or `server_time` fields where available. See
 - A missing or inaccessible endgame record is not a zero-star result.
 - `BEST_EFFORT` character parsing can return explicit enrichment gaps; it does
   not invent missing stats, names or metadata.
+- Detailed owner and Enka builds share character/relic/trace types, active
+  equipped-set thresholds and reported roll fields. Native effective trace
+  levels and numeric observations remain provider supplied; SPD padding is
+  display-only. See [character builds](models/characters.md).
+- Unreported support flags and unavailable field values remain `None`.
+  Semantic skill-role classification is deferred, and existing provider fields
+  are retained alongside normalized projections.
 - HSR durations are represented as `timedelta`, and provider timestamps should
   be interpreted using the model-specific timestamp documentation.
 - `Notes.period_score` is the weekly Currency Wars or Divergent Universe score;

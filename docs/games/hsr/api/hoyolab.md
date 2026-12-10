@@ -30,6 +30,14 @@ Descriptive names `fetch_memory_of_chaos`, `fetch_pure_fiction` and
 `Schedule.CURRENT` is `"1"` and
 `PREVIOUS` is `"2"`; only modes advertising a previous-period selector accept it.
 
+Detailed owner builds use the shared character models, including localized
+canonical labels, equipped set thresholds, native effective trace levels,
+additional eidolons and reported roll preferences. Metadata loads for equipped
+relics/cones or promotion boundaries. Native numerical observations remain
+unchanged. See [character builds](../models/characters.md) for availability and
+display rules and [image purposes](../assets.md#character-image-purposes) for
+provider artwork aliases.
+
 ::: hoyo.games.hsr.client.HSRClient
     options:
       members:

@@ -3,7 +3,7 @@
 ## Metadata lifecycle
 
 `AssetStore` loads lazily. Enka player fetches and detailed HoYoLAB builds with
-equipped light cones or characters at ascension breakpoints load a cached
+equipped relics, equipped light cones or characters at ascension breakpoints load a cached
 snapshot or download twelve source JSON files and normalize them into eleven
 metadata tables. Updates resolve source repositories to commit SHAs, download
 those revisions, check structure/coverage and write checksums. One snapshot file
@@ -70,9 +70,12 @@ updates do not substitute a different dataset automatically. Skill description
 templates may retain unresolved parameter tokens when level-specific parameter
 values are unavailable.
 
-Owner HoYoLAB builds retain native character names, displayed stats and URLs.
+Owner HoYoLAB builds retain native displayed stats and URLs. Character,
+light-cone and stat names prefer validated localized metadata, with native
+fallback and `native_name` when a label is overridden.
 Their isolated light-cone HP/ATK/DEF, cone path and boundary ascension matching
-use the shared game metadata.
+use the shared game metadata. Item/set lookups also supply native relic set IDs,
+localized names and the shared `character.equipped_relic_sets` projection.
 Metadata loading failures raise `AssetError` in strict mode; `BEST_EFFORT`
 keeps the native build and reports missing enrichment. Already loaded metadata
 is reused between calls. A reviewed built-in property/path mapping supplies
@@ -83,7 +86,7 @@ for promotion matching and unresolved phases.
 
 ## Partial data
 
-`AssetPolicy.STRICT` is the default. `BEST_EFFORT` permits missing Enka enrichment
+`AssetPolicy.STRICT` is the default. `BEST_EFFORT` permits missing required enrichment
 and marks `character.issues`, `character.missing_fields` and `result.meta.issues`.
 It does not invent equipment stats, exact relic rolls or missing localized
 metadata. Partial characters may be unusable for calculations until refreshed.
@@ -115,9 +118,30 @@ async def compare(general: Credentials, owner: Credentials) -> None:
 Without a native observation, Enka results leave `hoyolab=None`; hashed CDN URLs
 are never guessed. Without loaded metadata, native results retain native URLs.
 
-Character round icons, gacha artwork, native avatar thumbnails and native
-portraits are different variants and stay under distinct `character.icons`
-keys. Similarly, a native light-cone item icon is not Enka's full-size light-cone
-figure: `light_cone.icon_sources` describes the native item variant, while
-`light_cone.icon.image` is the Enka figure helper. Legacy `.card`/`.item`
-helpers point to Project Yatta and are not mislabeled as Enka alternatives.
+## Character image purposes
+
+Both providers expose `character.icons["round"]`, `["gacha"]` and `["card"]`
+as `IconSources`. Native `icon`, `image` and `figure_path` supply those purposes,
+respectively. The existing `avatar` and `portrait` keys remain aliases for
+`round` and `gacha`. Choose a purpose, then use its `preferred_url`; source
+preference follows the provider and falls back when a native URL is absent.
+
+These aliases describe artwork use, not identical bitmaps or framing. In the
+December 2026 comparison, Himeko · Nova's native avatar was a 160×188 rectangular
+crop while Enka's round image was 128×127 with a circular crop. Native portrait
+artwork used a 1500×3248 portrait canvas with transparency and cropping; Enka's
+gacha artwork used a 2041×1834 canvas. Native and Yatta card portraits were
+376×512 and 376×509 with slightly different transparent bounds. Applications
+still choose their own scaling, cropping and display frame. The SDK does not
+resize, crop or mask an image.
+
+Observed native URLs are preserved exactly. For these character purpose
+aliases, `IconSources.enka` holds the existing Enka adapter's alternative:
+`round`/`gacha` use `enka.network`, while the legacy `card` helper uses Project
+Yatta at `sr.yatta.moe`. Inspect the URL for its actual host; the alias does not
+rewrite provenance. `CharacterIcon.round`, `.gacha` and `.card` remain available.
+
+A native light-cone item icon is a separate variant from full-size artwork:
+`light_cone.icon_sources` describes the native item, while
+`light_cone.icon.image` is the Enka figure helper. The legacy `.item` helper
+retains its Project Yatta URL.

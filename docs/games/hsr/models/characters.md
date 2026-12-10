@@ -16,6 +16,9 @@ does not prevent fetching a known selected character.
 `provider`, `issues`, and `missing_fields` explain differences. Unknown upstream
 additions remain available in `model_extra`. Models support `model_dump_json()`
 and `model_validate_json()` round trips; computed values are recalculated.
+Both providers use the same `Character`, `Relic`, `Stat`, `Trace`, `Eidolon`
+and `EquippedRelicSet` types. Provider-specific fields remain available, and
+unsupported information stays `None` rather than acquiring a guessed value.
 
 ## Precision and equipment
 
@@ -24,12 +27,27 @@ example, `0.1` represents 10%).
 Native `raw_value`, `base_value` and `added_value` preserve displayed precision.
 Enka calculations use the pinned metadata/calculation subset. A native build
 does not pretend rounded display values have Enka calculation precision.
-`formatted_value` returns unchanged native display text when present.
+`formatted_value` preserves native display text, except that SPD and SPD
+contributions use the shared two-decimal display: native `204` becomes `204.00`
+and `9.5` becomes `9.50`. `raw_value` and the numeric value remain unchanged;
+padding does not recover missing fractional precision. Integer HP/ATK/DEF and
+native one-decimal percentages keep their existing display rules.
 Calculated percentages truncate once to one decimal place; SPD rounds to two
 decimal places with trailing zeroes, matching Enka's website. Numeric values
 retain their original precision independently of display formatting.
-Relic/trace contribution properties use upstream base-stat enum keys (for
-example `CRIT_RATE_BASE`), while final character stats use `CRIT_RATE`.
+
+Native relic substats use the same canonical types as Enka: CRIT Rate, CRIT DMG,
+Effect Hit Rate, Effect RES and Break Effect map to `CRIT_RATE`, `CRIT_DMG`,
+`EFFECT_HIT_RATE`, `EFFECT_RES` and `BREAK_EFFECT`. Main properties retain their
+upstream contribution types, such as `CRIT_RATE_BASE`. Flat HP/ATK/DEF
+contributions stay distinct from percentage boosts. Native `property_id`
+preserves the original numeric identifier.
+
+Character, light-cone and stat `name` fields prefer validated labels from the
+selected Enka language map. Missing or unresolved labels fall back to the native
+response. When metadata overrides a native label, `native_name` retains that
+original label; otherwise it is `None`. Relic item names and native eidolon
+descriptions remain provider supplied.
 
 Native character and light-cone ascension is inferred from the level caps
 20, 30, 40, 50, 60 and 70. Levels 1 to 20 imply phase 0, levels 21 to 30 imply
@@ -52,8 +70,10 @@ display precision, no match or multiple matches retain the minimum phases and
 must be available before a phase can be confirmed. Derived phases retain
 `ascension_inferred=True`, and native character totals stay unchanged.
 
-Detailed HoYoLAB methods lazily load the shared metadata for equipped cones
-and characters at promotion breakpoints, including unequipped characters.
+Detailed HoYoLAB methods lazily load the shared metadata for equipped relics,
+equipped cones and characters at promotion breakpoints. A relic-equipped build
+can require metadata even when its cone is unequipped. A completely unequipped
+character outside a breakpoint needs no metadata load.
 `light_cone.stats` contains `BASE_HP`, `BASE_ATK` and `BASE_DEF` calculated from
 the `promotions.equipment` row for the cone ID and ascension phase:
 
@@ -81,9 +101,10 @@ remain `None`; an unequipped character outside a breakpoint needs no metadata.
 
 Native light-cone paths use the same metadata store. An unavailable mapping
 retains `Path.NONE` and a `missing_fields` marker. Native relic `set_id` and
-`set_name` currently remain unpopulated even when their metadata is available.
-Relic `reported_roll_counts` preserves native counts, without inventing exact
-sub-affix IDs or step sizes.
+localized `set_name` resolve through the item's metadata, without changing its
+numeric properties. Missing set information stays `None` and is reported under
+the configured asset policy. Native relic sub-affix IDs, steps and hidden
+fractional values are not reconstructed.
 
 HoYoLAB's final property list can omit damage bonuses for other elements.
 The returned stat list follows HoYoLAB, including those omissions. Native
@@ -94,16 +115,92 @@ Relic slots 1 to 6 are head, hands, body, feet, planar sphere and link rope.
 Prefer `RelicType.PLANAR_SPHERE` and `LINK_ROPE`; historical upstream aliases
 `ROPE`/`ORBIT` retain their numeric values for compatibility.
 
-Native traces preserve activation/stages and eidolon boosts. Memosprite details,
-special/series skills and enhancement IDs remain typed/preserved separately;
-they are not silently folded into conventional trace/stat calculations.
-Use `trace.skill_stages` for native localized names and descriptions; flat
-trace labels and `max_level` currently remain unpopulated. Extra native
-eidolons are preserved in `extra_eidolons` and are not also mapped into
-`affinitive_eidolons`. Native `is_assist=False` is a model default rather than
-an observed support-character flag. The `missing_fields` list tracks selected
-enrichment gaps and is not an exhaustive list of these provider differences.
-See [image variants](../assets.md) before selecting artwork.
+Native traces, additional eidolons and image purposes are described below.
+The `missing_fields` list tracks selected enrichment gaps and is not an
+exhaustive availability map. See [image variants](../assets.md#character-image-purposes)
+before selecting artwork.
+
+## Equipped sets and roll preferences
+
+`character.equipped_relic_sets` is available for both providers. Each
+`EquippedRelicSet` contains `set_id`, localized `name`, set `icon` and
+`relic_count`. The count is the active piece threshold: two or three equipped
+pieces produce `2`, four or more produce `4`, and planar sets remain `2`.
+Single pieces are omitted. Two different two-piece sets remain two entries.
+The original equipped items remain in `character.relics` if an application
+needs their actual counts.
+
+Metadata lookup uses item ID, set ID and localization hash. Required missing
+metadata fails in strict mode; best effort keeps known IDs/thresholds and leaves
+unavailable names or artwork `None`, with issues and missing-field paths.
+
+Relic substats expose `stat.roll_count`: HoYoLAB supplies `times`, and Enka
+supplies `cnt` joined to the stat through affix property metadata. These counts
+include the initial contribution. The runtime `stat.upgrade_count` subtracts
+that initial contribution, so four reported rolls mean three upgrades. It is
+`None` when the count is unknown and is not a serialized field. Legacy
+`relic.reported_roll_counts` and raw Enka `sub_affix_list` remain available.
+Missing legacy Enka affix metadata leaves roll counts `None` without rejecting
+an otherwise usable build; no numeric value or tier step is inferred.
+
+HoYoLAB `character.preferred_stats` contains the canonical `recommended` and
+`custom` lists, `is_custom_valid`, the `selected` list, its `source`, per-type
+`counts` and `total`. A valid empty custom list remains empty and totals zero;
+it does not fall back to recommendations. Counts include initial rolls. An
+absent selected type counts as zero, while a missing count for an observed
+selected substat makes that type and the total `None`. Enka does not report the
+owner's native preference configuration, so its `preferred_stats` is `None`.
+
+## Native traces and additional metadata
+
+HoYoLAB trace `level` is already effective, including any applied rank boost.
+The parser preserves it and never adds an Enka rank bonus again. In the captured
+Pela E6 example, Basic ATK remains level 3, Skill level 6, Ultimate and Talent
+level 12, and Technique level 1. The trained cap of 10 does not clamp the
+effective Ultimate or Talent level of 12. When the
+provider explicitly reports an unboosted trace, `trained_level` equals `level`
+and `eidolon_bonus` is zero; boosted or unknown cases leave those values `None`.
+Optional tree metadata provides `max_level` as a trained cap.
+
+Native stage text is flattened into `trace.name`/`description` only when matching
+effective-level stages agree. Distinct attack or skill variants remain in
+`skill_stages`. The parser also preserves activation, `pre_point`, `remake`,
+`raw_point_type` and `special_point_type`. A stable semantic skill-role API is
+deferred: numeric category4 currently covers both Elation and memosprite nodes.
+Use the preserved stage and category metadata without assuming that every
+category4 node is a memosprite skill.
+
+Additional native eidolons now populate the same `affinitive_eidolons` list used
+by Enka, including their reported names, descriptions and icon sources. Standard
+rank remains separate. Acheron's additional entry and standard E1 can share
+numeric ID130801 while representing different icons/effects. Legacy native
+`extra_eidolons` remains available; it has not been removed.
+
+`is_assist=None` means the provider did not report a support-character flag.
+An empty native servant placeholder becomes `servant_detail=None`; meaningful
+servant details, special/series skills and enhancement IDs remain preserved.
+`figure_path` retains the native card artwork URL when supplied. Existing
+provider-specific fields and aliases are retained; field removal is deferred.
+
+## Runtime display helpers
+
+`character.display_stats` returns available final stats in a stable order,
+including any remaining provider keys. It does not pad the mapping with absent
+elemental damage bonuses or remove returned zero values.
+`character.own_dmg_bonus_stat` returns the available bonus for the character's
+element, or `None` when absent. The existing `highest_dmg_bonus_stat` remains
+available with its original maximum/tie behavior.
+
+These two display helpers and `stat.upgrade_count` are runtime properties rather
+than duplicate serialized fields. The full `character.stats` mapping remains
+available in JSON.
+
+```python
+for stat in character.display_stats:
+    print(stat.name, stat.formatted_value)
+for relic_set in character.equipped_relic_sets:
+    print(relic_set.name, relic_set.relic_count)
+```
 
 ## Enka levels and calculated components
 
@@ -149,6 +246,10 @@ than returning totals calculated without the unresolved relic.
 ::: hoyo.games.hsr.models.character.Relic
 
 ::: hoyo.games.hsr.models.character.RelicSubAffix
+
+::: hoyo.games.hsr.models.character.EquippedRelicSet
+
+::: hoyo.games.hsr.models.character.PreferredStats
 
 ::: hoyo.games.hsr.models.character.Stat
 

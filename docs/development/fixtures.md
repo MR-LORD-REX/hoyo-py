@@ -39,6 +39,14 @@ roster. Its expected-stat fixture records the independently run enka-py 2.8.0
 baseline, allowing comparisons against the locally adapted calculator without
 a runtime dependency on that package.
 
+`native_relic_metadata.json` adds public item/set records and set-name labels
+for native owner/localization captures. Its source revisions and snapshot
+checksum are recorded, and the merge preserves the original promotion tables
+and Enka golden stat numbers. The selected Pela trace fixture retains observed
+effective levels and stage text with replacement public icon URLs. Regression
+tests cover native aliasing, display-only SPD padding, set thresholds, reported
+roll preferences, missing data, image-purpose provenance and JSON round trips.
+
 To deliberately capture HSR fixtures, supply a cookie export explicitly:
 
 ```sh
