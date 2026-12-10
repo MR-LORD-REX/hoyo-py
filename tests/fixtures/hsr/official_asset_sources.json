@@ -1,0 +1,5350 @@
+{
+  "repository": "EnkaNetwork/API-docs",
+  "revision": "9d65ef057a72afdc2f66f93fc793af5faf21e23f",
+  "provenance": "Unmodified records selected from revision-pinned modern store/hsr JSON files. Supplemental metadata comes from assets.json in tests.",
+  "sources": {
+    "characters": {
+      "1005": {
+        "AvatarName": {
+          "Hash": "831482934451783913"
+        },
+        "AvatarFullName": {
+          "Hash": "10572658971334269700"
+        },
+        "Rarity": 5,
+        "Element": "Thunder",
+        "AvatarBaseType": "Warlock",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1005.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1005B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1005.png",
+        "RankIDList": [
+          100501,
+          100502,
+          100503,
+          100504,
+          100505,
+          100506
+        ],
+        "SkillList": [
+          100501,
+          100502,
+          100503,
+          100504,
+          100506,
+          100507
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1005001,
+              1005002,
+              1005003,
+              1005004,
+              1005007
+            ],
+            "PropSkills": [
+              [
+                1005103,
+                1005209,
+                1005208
+              ],
+              [
+                1005102,
+                1005205,
+                1005206,
+                1005207
+              ],
+              [
+                1005101,
+                1005202,
+                1005203,
+                1005204
+              ],
+              [
+                1005201,
+                1005210
+              ]
+            ],
+            "SummonSkills": []
+          },
+          "1": {
+            "AvatarSkills": [
+              11005001,
+              11005002,
+              11005003,
+              11005004,
+              11005007
+            ],
+            "PropSkills": [
+              [
+                11005103,
+                11005209,
+                11005208
+              ],
+              [
+                11005102,
+                11005205,
+                11005206,
+                11005207
+              ],
+              [
+                11005101,
+                11005202,
+                11005203,
+                11005204
+              ],
+              [
+                11005201,
+                11005210
+              ]
+            ],
+            "SummonSkills": []
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.62,
+            "AttackBase": 92.4,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 66,
+            "HPAdd": 7.392,
+            "HPBase": 147.84,
+            "SpeedBase": 100
+          },
+          "1": {
+            "AttackAdd": 4.62,
+            "AttackBase": 129.36,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 92.4,
+            "HPAdd": 7.392,
+            "HPBase": 206.976,
+            "SpeedBase": 100
+          },
+          "2": {
+            "AttackAdd": 4.62,
+            "AttackBase": 166.32,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 118.8,
+            "HPAdd": 7.392,
+            "HPBase": 266.112,
+            "SpeedBase": 100
+          },
+          "3": {
+            "AttackAdd": 4.62,
+            "AttackBase": 203.28,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 145.2,
+            "HPAdd": 7.392,
+            "HPBase": 325.248,
+            "SpeedBase": 100
+          },
+          "4": {
+            "AttackAdd": 4.62,
+            "AttackBase": 240.24,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 171.6,
+            "HPAdd": 7.392,
+            "HPBase": 384.384,
+            "SpeedBase": 100
+          },
+          "5": {
+            "AttackAdd": 4.62,
+            "AttackBase": 277.2,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 198,
+            "HPAdd": 7.392,
+            "HPBase": 443.52,
+            "SpeedBase": 100
+          },
+          "6": {
+            "AttackAdd": 4.62,
+            "AttackBase": 314.16,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 224.4,
+            "HPAdd": 7.392,
+            "HPBase": 502.656,
+            "SpeedBase": 100
+          }
+        }
+      },
+      "1307": {
+        "AvatarName": {
+          "Hash": "5006907115971129934"
+        },
+        "AvatarFullName": {
+          "Hash": "13204313422718342644"
+        },
+        "Rarity": 5,
+        "Element": "Wind",
+        "AvatarBaseType": "Warlock",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1307.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1307B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1307.png",
+        "RankIDList": [
+          130701,
+          130702,
+          130703,
+          130704,
+          130705,
+          130706
+        ],
+        "SkillList": [
+          130701,
+          130702,
+          130703,
+          130704,
+          130706,
+          130707
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1307001,
+              1307002,
+              1307003,
+              1307004,
+              1307007
+            ],
+            "PropSkills": [
+              [
+                1307103,
+                1307209,
+                1307208
+              ],
+              [
+                1307102,
+                1307205,
+                1307206,
+                1307207
+              ],
+              [
+                1307101,
+                1307202,
+                1307203,
+                1307204
+              ],
+              [
+                1307201,
+                1307210
+              ]
+            ],
+            "SummonSkills": []
+          },
+          "1": {
+            "AvatarSkills": [
+              11307001,
+              11307002,
+              11307003,
+              11307004,
+              11307007
+            ],
+            "PropSkills": [
+              [
+                11307103,
+                11307209,
+                11307208
+              ],
+              [
+                11307102,
+                11307205,
+                11307206,
+                11307207
+              ],
+              [
+                11307101,
+                11307202,
+                11307203,
+                11307204
+              ],
+              [
+                11307201,
+                11307210
+              ]
+            ],
+            "SummonSkills": []
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.488,
+            "AttackBase": 89.76,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 66,
+            "HPAdd": 7.392,
+            "HPBase": 147.84,
+            "SpeedBase": 102
+          },
+          "1": {
+            "AttackAdd": 4.488,
+            "AttackBase": 125.664,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 92.4,
+            "HPAdd": 7.392,
+            "HPBase": 206.976,
+            "SpeedBase": 102
+          },
+          "2": {
+            "AttackAdd": 4.488,
+            "AttackBase": 161.568,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 118.8,
+            "HPAdd": 7.392,
+            "HPBase": 266.112,
+            "SpeedBase": 102
+          },
+          "3": {
+            "AttackAdd": 4.488,
+            "AttackBase": 197.472,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 145.2,
+            "HPAdd": 7.392,
+            "HPBase": 325.248,
+            "SpeedBase": 102
+          },
+          "4": {
+            "AttackAdd": 4.488,
+            "AttackBase": 233.376,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 171.6,
+            "HPAdd": 7.392,
+            "HPBase": 384.384,
+            "SpeedBase": 102
+          },
+          "5": {
+            "AttackAdd": 4.488,
+            "AttackBase": 269.28,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 198,
+            "HPAdd": 7.392,
+            "HPBase": 443.52,
+            "SpeedBase": 102
+          },
+          "6": {
+            "AttackAdd": 4.488,
+            "AttackBase": 305.184,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 224.4,
+            "HPAdd": 7.392,
+            "HPBase": 502.656,
+            "SpeedBase": 102
+          }
+        }
+      },
+      "1308": {
+        "AvatarName": {
+          "Hash": "15302882570557665677"
+        },
+        "AvatarFullName": {
+          "Hash": "13552546598161712110"
+        },
+        "Rarity": 5,
+        "Element": "Thunder",
+        "AvatarBaseType": "Warlock",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1308.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1308B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1308.png",
+        "RankIDList": [
+          130801,
+          130802,
+          130803,
+          130804,
+          130805,
+          130806
+        ],
+        "SkillList": [
+          130801,
+          130802,
+          130803,
+          130804,
+          130806,
+          130807,
+          130814,
+          130815,
+          130816,
+          130817
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1308001,
+              1308002,
+              1308003,
+              1308004,
+              1308007
+            ],
+            "PropSkills": [
+              [
+                1308103,
+                1308209,
+                1308208
+              ],
+              [
+                1308102,
+                1308205,
+                1308206,
+                1308207
+              ],
+              [
+                1308101,
+                1308202,
+                1308203,
+                1308204
+              ],
+              [
+                1308201,
+                1308210
+              ]
+            ],
+            "SummonSkills": []
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.752,
+            "AttackBase": 95.04,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 2.97,
+            "DefenceBase": 59.4,
+            "HPAdd": 7.656,
+            "HPBase": 153.12,
+            "SpeedBase": 101
+          },
+          "1": {
+            "AttackAdd": 4.752,
+            "AttackBase": 133.056,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 2.97,
+            "DefenceBase": 83.16,
+            "HPAdd": 7.656,
+            "HPBase": 214.368,
+            "SpeedBase": 101
+          },
+          "2": {
+            "AttackAdd": 4.752,
+            "AttackBase": 171.072,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 2.97,
+            "DefenceBase": 106.92,
+            "HPAdd": 7.656,
+            "HPBase": 275.616,
+            "SpeedBase": 101
+          },
+          "3": {
+            "AttackAdd": 4.752,
+            "AttackBase": 209.088,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 2.97,
+            "DefenceBase": 130.68,
+            "HPAdd": 7.656,
+            "HPBase": 336.864,
+            "SpeedBase": 101
+          },
+          "4": {
+            "AttackAdd": 4.752,
+            "AttackBase": 247.104,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 2.97,
+            "DefenceBase": 154.44,
+            "HPAdd": 7.656,
+            "HPBase": 398.112,
+            "SpeedBase": 101
+          },
+          "5": {
+            "AttackAdd": 4.752,
+            "AttackBase": 285.12,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 2.97,
+            "DefenceBase": 178.2,
+            "HPAdd": 7.656,
+            "HPBase": 459.36,
+            "SpeedBase": 101
+          },
+          "6": {
+            "AttackAdd": 4.752,
+            "AttackBase": 323.136,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 2.97,
+            "DefenceBase": 201.96,
+            "HPAdd": 7.656,
+            "HPBase": 520.608,
+            "SpeedBase": 101
+          }
+        }
+      },
+      "1313": {
+        "AvatarName": {
+          "Hash": "7913253176711977067"
+        },
+        "AvatarFullName": {
+          "Hash": "12376678529046609582"
+        },
+        "Rarity": 5,
+        "Element": "Imaginary",
+        "AvatarBaseType": "Shaman",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1313.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1313B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1313.png",
+        "RankIDList": [
+          131301,
+          131302,
+          131303,
+          131304,
+          131305,
+          131306
+        ],
+        "SkillList": [
+          131301,
+          131302,
+          131303,
+          131304,
+          131306,
+          131307
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1313001,
+              1313002,
+              1313003,
+              1313004,
+              1313007
+            ],
+            "PropSkills": [
+              [
+                1313103,
+                1313208,
+                1313210,
+                1313209
+              ],
+              [
+                1313102,
+                1313205,
+                1313206
+              ],
+              [
+                1313101,
+                1313202,
+                1313203
+              ],
+              [
+                1313201,
+                1313204,
+                1313207
+              ]
+            ],
+            "SummonSkills": []
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.356,
+            "AttackBase": 87.12,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.63,
+            "DefenceBase": 72.6,
+            "HPAdd": 8.448,
+            "HPBase": 168.96,
+            "SpeedBase": 96
+          },
+          "1": {
+            "AttackAdd": 4.356,
+            "AttackBase": 121.968,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.63,
+            "DefenceBase": 101.64,
+            "HPAdd": 8.448,
+            "HPBase": 236.544,
+            "SpeedBase": 96
+          },
+          "2": {
+            "AttackAdd": 4.356,
+            "AttackBase": 156.816,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.63,
+            "DefenceBase": 130.68,
+            "HPAdd": 8.448,
+            "HPBase": 304.128,
+            "SpeedBase": 96
+          },
+          "3": {
+            "AttackAdd": 4.356,
+            "AttackBase": 191.664,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.63,
+            "DefenceBase": 159.72,
+            "HPAdd": 8.448,
+            "HPBase": 371.712,
+            "SpeedBase": 96
+          },
+          "4": {
+            "AttackAdd": 4.356,
+            "AttackBase": 226.512,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.63,
+            "DefenceBase": 188.76,
+            "HPAdd": 8.448,
+            "HPBase": 439.296,
+            "SpeedBase": 96
+          },
+          "5": {
+            "AttackAdd": 4.356,
+            "AttackBase": 261.36,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.63,
+            "DefenceBase": 217.8,
+            "HPAdd": 8.448,
+            "HPBase": 506.88,
+            "SpeedBase": 96
+          },
+          "6": {
+            "AttackAdd": 4.356,
+            "AttackBase": 296.208,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.63,
+            "DefenceBase": 246.84,
+            "HPAdd": 8.448,
+            "HPBase": 574.464,
+            "SpeedBase": 96
+          }
+        }
+      },
+      "1321": {
+        "AvatarName": {
+          "Hash": "16283352174817039417"
+        },
+        "AvatarFullName": {
+          "Hash": "8110034527426232864"
+        },
+        "Rarity": 5,
+        "Element": "Fire",
+        "AvatarBaseType": "Warlock",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1321.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1321B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1321.png",
+        "RankIDList": [
+          132101,
+          132102,
+          132103,
+          132104,
+          132105,
+          132106
+        ],
+        "SkillList": [
+          132101,
+          132102,
+          132103,
+          132104,
+          132106,
+          132107
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1321001,
+              1321002,
+              1321003,
+              1321004,
+              1321007
+            ],
+            "PropSkills": [
+              [
+                1321103,
+                1321209,
+                1321208
+              ],
+              [
+                1321102,
+                1321205,
+                1321206,
+                1321207
+              ],
+              [
+                1321101,
+                1321202,
+                1321203,
+                1321204
+              ],
+              [
+                1321201,
+                1321210
+              ]
+            ],
+            "SummonSkills": []
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.62,
+            "AttackBase": 92.4,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.125,
+            "DefenceBase": 82.5,
+            "HPAdd": 7.392,
+            "HPBase": 147.84,
+            "SpeedBase": 96
+          },
+          "1": {
+            "AttackAdd": 4.62,
+            "AttackBase": 129.36,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.125,
+            "DefenceBase": 115.5,
+            "HPAdd": 7.392,
+            "HPBase": 206.976,
+            "SpeedBase": 96
+          },
+          "2": {
+            "AttackAdd": 4.62,
+            "AttackBase": 166.32,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.125,
+            "DefenceBase": 148.5,
+            "HPAdd": 7.392,
+            "HPBase": 266.112,
+            "SpeedBase": 96
+          },
+          "3": {
+            "AttackAdd": 4.62,
+            "AttackBase": 203.28,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.125,
+            "DefenceBase": 181.5,
+            "HPAdd": 7.392,
+            "HPBase": 325.248,
+            "SpeedBase": 96
+          },
+          "4": {
+            "AttackAdd": 4.62,
+            "AttackBase": 240.24,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.125,
+            "DefenceBase": 214.5,
+            "HPAdd": 7.392,
+            "HPBase": 384.384,
+            "SpeedBase": 96
+          },
+          "5": {
+            "AttackAdd": 4.62,
+            "AttackBase": 277.2,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.125,
+            "DefenceBase": 247.5,
+            "HPAdd": 7.392,
+            "HPBase": 443.52,
+            "SpeedBase": 96
+          },
+          "6": {
+            "AttackAdd": 4.62,
+            "AttackBase": 314.16,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.125,
+            "DefenceBase": 280.5,
+            "HPAdd": 7.392,
+            "HPBase": 502.656,
+            "SpeedBase": 96
+          }
+        }
+      },
+      "1402": {
+        "AvatarName": {
+          "Hash": "764283421684818925"
+        },
+        "AvatarFullName": {
+          "Hash": "6742128773131150834"
+        },
+        "Rarity": 5,
+        "Element": "Thunder",
+        "AvatarBaseType": "Memory",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1402.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1402B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1402.png",
+        "RankIDList": [
+          140201,
+          140202,
+          140203,
+          140204,
+          140205,
+          140206
+        ],
+        "SkillList": [
+          140201,
+          140202,
+          140203,
+          140204,
+          140206,
+          140207,
+          140208,
+          140209
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1402001,
+              1402002,
+              1402003,
+              1402004,
+              1402007
+            ],
+            "PropSkills": [
+              [
+                1402103,
+                1402208,
+                1402209,
+                1402210
+              ],
+              [
+                1402102,
+                1402207,
+                1402206
+              ],
+              [
+                1402101,
+                1402205,
+                1402204
+              ],
+              [
+                1402201,
+                1402202,
+                1402203
+              ]
+            ],
+            "SummonSkills": [
+              [
+                1402301
+              ],
+              [
+                1402302
+              ]
+            ]
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.752,
+            "AttackBase": 95.04,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 66,
+            "HPAdd": 8.448,
+            "HPBase": 168.96,
+            "SpeedBase": 102
+          },
+          "1": {
+            "AttackAdd": 4.752,
+            "AttackBase": 133.056,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 92.4,
+            "HPAdd": 8.448,
+            "HPBase": 236.544,
+            "SpeedBase": 102
+          },
+          "2": {
+            "AttackAdd": 4.752,
+            "AttackBase": 171.072,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 118.8,
+            "HPAdd": 8.448,
+            "HPBase": 304.128,
+            "SpeedBase": 102
+          },
+          "3": {
+            "AttackAdd": 4.752,
+            "AttackBase": 209.088,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 145.2,
+            "HPAdd": 8.448,
+            "HPBase": 371.712,
+            "SpeedBase": 102
+          },
+          "4": {
+            "AttackAdd": 4.752,
+            "AttackBase": 247.104,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 171.6,
+            "HPAdd": 8.448,
+            "HPBase": 439.296,
+            "SpeedBase": 102
+          },
+          "5": {
+            "AttackAdd": 4.752,
+            "AttackBase": 285.12,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 198,
+            "HPAdd": 8.448,
+            "HPBase": 506.88,
+            "SpeedBase": 102
+          },
+          "6": {
+            "AttackAdd": 4.752,
+            "AttackBase": 323.136,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 224.4,
+            "HPAdd": 8.448,
+            "HPBase": 574.464,
+            "SpeedBase": 102
+          }
+        }
+      },
+      "1502": {
+        "AvatarName": {
+          "Hash": "5676363387127417629"
+        },
+        "AvatarFullName": {
+          "Hash": "11478089599346980340"
+        },
+        "Rarity": 5,
+        "Element": "Physical",
+        "AvatarBaseType": "Elation",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1502.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1502B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1502.png",
+        "RankIDList": [
+          150201,
+          150202,
+          150203,
+          150204,
+          150205,
+          150206
+        ],
+        "SkillList": [
+          150201,
+          150202,
+          150203,
+          150204,
+          150206,
+          150207,
+          150220,
+          150229
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1502001,
+              1502002,
+              1502003,
+              1502004,
+              1502007
+            ],
+            "PropSkills": [
+              [
+                1502103,
+                1502208,
+                1502209,
+                1502210
+              ],
+              [
+                1502102,
+                1502205,
+                1502206,
+                1502207
+              ],
+              [
+                1502101,
+                1502204,
+                1502203
+              ],
+              [
+                1502201,
+                1502202
+              ]
+            ],
+            "SummonSkills": [
+              [
+                1502420
+              ]
+            ]
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 3.168,
+            "AttackBase": 63.36,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 89.1,
+            "HPAdd": 8.448,
+            "HPBase": 168.96,
+            "SpeedBase": 101
+          },
+          "1": {
+            "AttackAdd": 3.168,
+            "AttackBase": 88.704,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 124.74,
+            "HPAdd": 8.448,
+            "HPBase": 236.544,
+            "SpeedBase": 101
+          },
+          "2": {
+            "AttackAdd": 3.168,
+            "AttackBase": 114.048,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 160.38,
+            "HPAdd": 8.448,
+            "HPBase": 304.128,
+            "SpeedBase": 101
+          },
+          "3": {
+            "AttackAdd": 3.168,
+            "AttackBase": 139.392,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 196.02,
+            "HPAdd": 8.448,
+            "HPBase": 371.712,
+            "SpeedBase": 101
+          },
+          "4": {
+            "AttackAdd": 3.168,
+            "AttackBase": 164.736,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 231.66,
+            "HPAdd": 8.448,
+            "HPBase": 439.296,
+            "SpeedBase": 101
+          },
+          "5": {
+            "AttackAdd": 3.168,
+            "AttackBase": 190.08,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 267.3,
+            "HPAdd": 8.448,
+            "HPBase": 506.88,
+            "SpeedBase": 101
+          },
+          "6": {
+            "AttackAdd": 3.168,
+            "AttackBase": 215.424,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 302.94,
+            "HPAdd": 8.448,
+            "HPBase": 574.464,
+            "SpeedBase": 101
+          }
+        }
+      },
+      "1506": {
+        "AvatarName": {
+          "Hash": "11557317042334401025"
+        },
+        "AvatarFullName": {
+          "Hash": "14980980692475262942"
+        },
+        "Rarity": 5,
+        "Element": "Imaginary",
+        "AvatarBaseType": "Elation",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1506.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1506B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1506.png",
+        "RankIDList": [
+          150601,
+          150602,
+          150603,
+          150604,
+          150605,
+          150606
+        ],
+        "SkillList": [
+          150601,
+          150602,
+          150603,
+          150604,
+          150606,
+          150607,
+          150608,
+          150610,
+          150612,
+          150618,
+          150620,
+          150621,
+          150629
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1506001,
+              1506002,
+              1506003,
+              1506004,
+              1506007
+            ],
+            "PropSkills": [
+              [
+                1506103,
+                1506208,
+                1506209,
+                1506210
+              ],
+              [
+                1506102,
+                1506205,
+                1506206,
+                1506207
+              ],
+              [
+                1506101,
+                1506204,
+                1506203
+              ],
+              [
+                1506201,
+                1506202
+              ]
+            ],
+            "SummonSkills": [
+              [
+                1506420
+              ]
+            ]
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 2.64,
+            "AttackBase": 52.8,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 89.1,
+            "HPAdd": 7.128,
+            "HPBase": 142.56,
+            "SpeedBase": 110
+          },
+          "1": {
+            "AttackAdd": 2.64,
+            "AttackBase": 73.92,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 124.74,
+            "HPAdd": 7.128,
+            "HPBase": 199.584,
+            "SpeedBase": 110
+          },
+          "2": {
+            "AttackAdd": 2.64,
+            "AttackBase": 95.04,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 160.38,
+            "HPAdd": 7.128,
+            "HPBase": 256.608,
+            "SpeedBase": 110
+          },
+          "3": {
+            "AttackAdd": 2.64,
+            "AttackBase": 116.16,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 196.02,
+            "HPAdd": 7.128,
+            "HPBase": 313.632,
+            "SpeedBase": 110
+          },
+          "4": {
+            "AttackAdd": 2.64,
+            "AttackBase": 137.28,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 231.66,
+            "HPAdd": 7.128,
+            "HPBase": 370.656,
+            "SpeedBase": 110
+          },
+          "5": {
+            "AttackAdd": 2.64,
+            "AttackBase": 158.4,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 267.3,
+            "HPAdd": 7.128,
+            "HPBase": 427.68,
+            "SpeedBase": 110
+          },
+          "6": {
+            "AttackAdd": 2.64,
+            "AttackBase": 179.52,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 302.94,
+            "HPAdd": 7.128,
+            "HPBase": 484.704,
+            "SpeedBase": 110
+          }
+        }
+      },
+      "1510": {
+        "AvatarName": {
+          "Hash": "12653203655511224443"
+        },
+        "AvatarFullName": {
+          "Hash": "7884683580397389352"
+        },
+        "Rarity": 5,
+        "Element": "Fire",
+        "AvatarBaseType": "Mage",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1510.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1510B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1510.png",
+        "RankIDList": [
+          151001,
+          151002,
+          151003,
+          151004,
+          151005,
+          151006
+        ],
+        "SkillList": [
+          151001,
+          151002,
+          151003,
+          151004,
+          151006,
+          151007,
+          151008,
+          151009,
+          151014,
+          151022,
+          151025,
+          151026
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1510001,
+              1510002,
+              1510003,
+              1510004,
+              1510007
+            ],
+            "PropSkills": [
+              [
+                1510103,
+                1510209,
+                1510208
+              ],
+              [
+                1510102,
+                1510205,
+                1510207,
+                1510206
+              ],
+              [
+                1510101,
+                1510202,
+                1510204,
+                1510203
+              ],
+              [
+                1510201,
+                1510210
+              ]
+            ],
+            "SummonSkills": []
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 5.148,
+            "AttackBase": 102.96,
+            "BaseAggro": 75,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 66,
+            "HPAdd": 7.656,
+            "HPBase": 153.12,
+            "SpeedBase": 98
+          },
+          "1": {
+            "AttackAdd": 5.148,
+            "AttackBase": 144.144,
+            "BaseAggro": 75,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 92.4,
+            "HPAdd": 7.656,
+            "HPBase": 214.368,
+            "SpeedBase": 98
+          },
+          "2": {
+            "AttackAdd": 5.148,
+            "AttackBase": 185.328,
+            "BaseAggro": 75,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 118.8,
+            "HPAdd": 7.656,
+            "HPBase": 275.616,
+            "SpeedBase": 98
+          },
+          "3": {
+            "AttackAdd": 5.148,
+            "AttackBase": 226.512,
+            "BaseAggro": 75,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 145.2,
+            "HPAdd": 7.656,
+            "HPBase": 336.864,
+            "SpeedBase": 98
+          },
+          "4": {
+            "AttackAdd": 5.148,
+            "AttackBase": 267.696,
+            "BaseAggro": 75,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 171.6,
+            "HPAdd": 7.656,
+            "HPBase": 398.112,
+            "SpeedBase": 98
+          },
+          "5": {
+            "AttackAdd": 5.148,
+            "AttackBase": 308.88,
+            "BaseAggro": 75,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 198,
+            "HPAdd": 7.656,
+            "HPBase": 459.36,
+            "SpeedBase": 98
+          },
+          "6": {
+            "AttackAdd": 5.148,
+            "AttackBase": 350.064,
+            "BaseAggro": 75,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.3,
+            "DefenceBase": 224.4,
+            "HPAdd": 7.656,
+            "HPBase": 520.608,
+            "SpeedBase": 98
+          }
+        }
+      },
+      "1511": {
+        "AvatarName": {
+          "Hash": "14922431951980054096"
+        },
+        "AvatarFullName": {
+          "Hash": "15518082392812178012"
+        },
+        "Rarity": 5,
+        "Element": "Quantum",
+        "AvatarBaseType": "Elation",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1511.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1511B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1511.png",
+        "RankIDList": [
+          151101,
+          151102,
+          151103,
+          151104,
+          151105,
+          151106
+        ],
+        "SkillList": [
+          151101,
+          151102,
+          151103,
+          151104,
+          151106,
+          151107,
+          151120,
+          151129,
+          151131
+        ],
+        "Skins": {
+          "1151101": {
+            "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/AvatarSkin/1151101.png",
+            "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/AvatarSkin/1151101.png"
+          }
+        },
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1511001,
+              1511002,
+              1511003,
+              1511004,
+              1511007
+            ],
+            "PropSkills": [
+              [
+                1511103,
+                1511208,
+                1511209,
+                1511210
+              ],
+              [
+                1511102,
+                1511205,
+                1511206,
+                1511207
+              ],
+              [
+                1511101,
+                1511204,
+                1511203
+              ],
+              [
+                1511201,
+                1511202
+              ]
+            ],
+            "SummonSkills": [
+              [
+                1511420
+              ]
+            ]
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.62,
+            "AttackBase": 92.4,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.465,
+            "DefenceBase": 69.3,
+            "HPAdd": 7.128,
+            "HPBase": 142.56,
+            "SpeedBase": 94
+          },
+          "1": {
+            "AttackAdd": 4.62,
+            "AttackBase": 129.36,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.465,
+            "DefenceBase": 97.02,
+            "HPAdd": 7.128,
+            "HPBase": 199.584,
+            "SpeedBase": 94
+          },
+          "2": {
+            "AttackAdd": 4.62,
+            "AttackBase": 166.32,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.465,
+            "DefenceBase": 124.74,
+            "HPAdd": 7.128,
+            "HPBase": 256.608,
+            "SpeedBase": 94
+          },
+          "3": {
+            "AttackAdd": 4.62,
+            "AttackBase": 203.28,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.465,
+            "DefenceBase": 152.46,
+            "HPAdd": 7.128,
+            "HPBase": 313.632,
+            "SpeedBase": 94
+          },
+          "4": {
+            "AttackAdd": 4.62,
+            "AttackBase": 240.24,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.465,
+            "DefenceBase": 180.18,
+            "HPAdd": 7.128,
+            "HPBase": 370.656,
+            "SpeedBase": 94
+          },
+          "5": {
+            "AttackAdd": 4.62,
+            "AttackBase": 277.2,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.465,
+            "DefenceBase": 207.9,
+            "HPAdd": 7.128,
+            "HPBase": 427.68,
+            "SpeedBase": 94
+          },
+          "6": {
+            "AttackAdd": 4.62,
+            "AttackBase": 314.16,
+            "BaseAggro": 100,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 3.465,
+            "DefenceBase": 235.62,
+            "HPAdd": 7.128,
+            "HPBase": 484.704,
+            "SpeedBase": 94
+          }
+        }
+      },
+      "1014": {
+        "AvatarName": {
+          "Hash": "11292532298779825003"
+        },
+        "AvatarFullName": {
+          "Hash": "8951245737780219460"
+        },
+        "Rarity": 5,
+        "Element": "Wind",
+        "AvatarBaseType": "Warrior",
+        "AvatarSideIconPath": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1014.png",
+        "ActionAvatarHeadIconPath": "/ui/hsr/SpriteOutput/AvatarIconTeam/1014B.png",
+        "AvatarCutinFrontImgPath": "/ui/hsr/SpriteOutput/AvatarDrawCard/1014.png",
+        "RankIDList": [
+          101401,
+          101402,
+          101403,
+          101404,
+          101405,
+          101406
+        ],
+        "SkillList": [
+          101401,
+          101402,
+          101403,
+          101404,
+          101406,
+          101407,
+          101408
+        ],
+        "Skins": {},
+        "SkillTree": {
+          "0": {
+            "AvatarSkills": [
+              1014001,
+              1014002,
+              1014003,
+              1014004,
+              1014007
+            ],
+            "PropSkills": [
+              [
+                1014103,
+                1014208,
+                1014210,
+                1014209
+              ],
+              [
+                1014102,
+                1014205,
+                1014206,
+                1014207
+              ],
+              [
+                1014101,
+                1014202,
+                1014203,
+                1014204
+              ],
+              [
+                1014201
+              ]
+            ],
+            "SummonSkills": []
+          }
+        },
+        "Promotion": {
+          "0": {
+            "AttackAdd": 4.092,
+            "AttackBase": 81.84,
+            "BaseAggro": 125,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 89.1,
+            "HPAdd": 8.448,
+            "HPBase": 168.96,
+            "SpeedBase": 101
+          },
+          "1": {
+            "AttackAdd": 4.092,
+            "AttackBase": 114.576,
+            "BaseAggro": 125,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 124.74,
+            "HPAdd": 8.448,
+            "HPBase": 236.544,
+            "SpeedBase": 101
+          },
+          "2": {
+            "AttackAdd": 4.092,
+            "AttackBase": 147.312,
+            "BaseAggro": 125,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 160.38,
+            "HPAdd": 8.448,
+            "HPBase": 304.128,
+            "SpeedBase": 101
+          },
+          "3": {
+            "AttackAdd": 4.092,
+            "AttackBase": 180.048,
+            "BaseAggro": 125,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 196.02,
+            "HPAdd": 8.448,
+            "HPBase": 371.712,
+            "SpeedBase": 101
+          },
+          "4": {
+            "AttackAdd": 4.092,
+            "AttackBase": 212.784,
+            "BaseAggro": 125,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 231.66,
+            "HPAdd": 8.448,
+            "HPBase": 439.296,
+            "SpeedBase": 101
+          },
+          "5": {
+            "AttackAdd": 4.092,
+            "AttackBase": 245.52,
+            "BaseAggro": 125,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 267.3,
+            "HPAdd": 8.448,
+            "HPBase": 506.88,
+            "SpeedBase": 101
+          },
+          "6": {
+            "AttackAdd": 4.092,
+            "AttackBase": 278.256,
+            "BaseAggro": 125,
+            "CriticalChance": 0.05,
+            "CriticalDamage": 0.5,
+            "DefenceAdd": 4.455,
+            "DefenceBase": 302.94,
+            "HPAdd": 8.448,
+            "HPBase": 574.464,
+            "SpeedBase": 101
+          }
+        }
+      }
+    },
+    "light_cone": {
+      "21054": {
+        "Rarity": 4,
+        "AvatarBaseType": "Memory",
+        "EquipmentName": {
+          "Hash": "925285841184946344"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/21054.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 16.8,
+            "BaseAttackAdd": 2.52,
+            "BaseDefence": 18,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 48,
+            "BaseHPAdd": 7.2
+          },
+          "1": {
+            "BaseAttack": 36.96,
+            "BaseAttackAdd": 2.52,
+            "BaseDefence": 39.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 105.6,
+            "BaseHPAdd": 7.2
+          },
+          "2": {
+            "BaseAttack": 63.84,
+            "BaseAttackAdd": 2.52,
+            "BaseDefence": 68.4,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 182.4,
+            "BaseHPAdd": 7.2
+          },
+          "3": {
+            "BaseAttack": 90.72,
+            "BaseAttackAdd": 2.52,
+            "BaseDefence": 97.2,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 259.2,
+            "BaseHPAdd": 7.2
+          },
+          "4": {
+            "BaseAttack": 117.6,
+            "BaseAttackAdd": 2.52,
+            "BaseDefence": 126,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 336,
+            "BaseHPAdd": 7.2
+          },
+          "5": {
+            "BaseAttack": 144.48,
+            "BaseAttackAdd": 2.52,
+            "BaseDefence": 154.8,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 412.8,
+            "BaseHPAdd": 7.2
+          },
+          "6": {
+            "BaseAttack": 171.36,
+            "BaseAttackAdd": 2.52,
+            "BaseDefence": 183.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 489.6,
+            "BaseHPAdd": 7.2
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "HPAddedRatio": 0.16
+            }
+          },
+          "2": {
+            "props": {
+              "HPAddedRatio": 0.2
+            }
+          },
+          "3": {
+            "props": {
+              "HPAddedRatio": 0.24
+            }
+          },
+          "4": {
+            "props": {
+              "HPAddedRatio": 0.28
+            }
+          },
+          "5": {
+            "props": {
+              "HPAddedRatio": 0.32
+            }
+          }
+        }
+      },
+      "21064": {
+        "Rarity": 4,
+        "AvatarBaseType": "Elation",
+        "EquipmentName": {
+          "Hash": "3318507436183091065"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/21064.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 21.6,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 18,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 38.4,
+            "BaseHPAdd": 5.76
+          },
+          "1": {
+            "BaseAttack": 47.52,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 39.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 84.48,
+            "BaseHPAdd": 5.76
+          },
+          "2": {
+            "BaseAttack": 82.08,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 68.4,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 145.92,
+            "BaseHPAdd": 5.76
+          },
+          "3": {
+            "BaseAttack": 116.64,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 97.2,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 207.36,
+            "BaseHPAdd": 5.76
+          },
+          "4": {
+            "BaseAttack": 151.2,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 126,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 268.8,
+            "BaseHPAdd": 5.76
+          },
+          "5": {
+            "BaseAttack": 185.76,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 154.8,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 330.24,
+            "BaseHPAdd": 5.76
+          },
+          "6": {
+            "BaseAttack": 220.32,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 183.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 391.68,
+            "BaseHPAdd": 5.76
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "ElationDamageAddedRatioBase": 0.12
+            }
+          },
+          "2": {
+            "props": {
+              "ElationDamageAddedRatioBase": 0.14
+            }
+          },
+          "3": {
+            "props": {
+              "ElationDamageAddedRatioBase": 0.16
+            }
+          },
+          "4": {
+            "props": {
+              "ElationDamageAddedRatioBase": 0.18
+            }
+          },
+          "5": {
+            "props": {
+              "ElationDamageAddedRatioBase": 0.2
+            }
+          }
+        }
+      },
+      "23003": {
+        "Rarity": 5,
+        "AvatarBaseType": "Shaman",
+        "EquipmentName": {
+          "Hash": "8522650187971319173"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/23003.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 24,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 21,
+            "BaseDefenceAdd": 3.15,
+            "BaseHP": 52.8,
+            "BaseHPAdd": 7.92
+          },
+          "1": {
+            "BaseAttack": 52.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 46.2,
+            "BaseDefenceAdd": 3.15,
+            "BaseHP": 116.16,
+            "BaseHPAdd": 7.92
+          },
+          "2": {
+            "BaseAttack": 91.2,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 79.8,
+            "BaseDefenceAdd": 3.15,
+            "BaseHP": 200.64,
+            "BaseHPAdd": 7.92
+          },
+          "3": {
+            "BaseAttack": 129.6,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 113.4,
+            "BaseDefenceAdd": 3.15,
+            "BaseHP": 285.12,
+            "BaseHPAdd": 7.92
+          },
+          "4": {
+            "BaseAttack": 168,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 147,
+            "BaseDefenceAdd": 3.15,
+            "BaseHP": 369.6,
+            "BaseHPAdd": 7.92
+          },
+          "5": {
+            "BaseAttack": 206.4,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 180.6,
+            "BaseDefenceAdd": 3.15,
+            "BaseHP": 454.08,
+            "BaseHPAdd": 7.92
+          },
+          "6": {
+            "BaseAttack": 244.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 214.2,
+            "BaseDefenceAdd": 3.15,
+            "BaseHP": 538.56,
+            "BaseHPAdd": 7.92
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "SPRatioBase": 0.1
+            }
+          },
+          "2": {
+            "props": {
+              "SPRatioBase": 0.12
+            }
+          },
+          "3": {
+            "props": {
+              "SPRatioBase": 0.14
+            }
+          },
+          "4": {
+            "props": {
+              "SPRatioBase": 0.16
+            }
+          },
+          "5": {
+            "props": {
+              "SPRatioBase": 0.18
+            }
+          }
+        }
+      },
+      "23036": {
+        "Rarity": 5,
+        "AvatarBaseType": "Memory",
+        "EquipmentName": {
+          "Hash": "12998084085250275171"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/23036.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 28.8,
+            "BaseAttackAdd": 4.32,
+            "BaseDefence": 18,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 48,
+            "BaseHPAdd": 7.2
+          },
+          "1": {
+            "BaseAttack": 63.36,
+            "BaseAttackAdd": 4.32,
+            "BaseDefence": 39.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 105.6,
+            "BaseHPAdd": 7.2
+          },
+          "2": {
+            "BaseAttack": 109.44,
+            "BaseAttackAdd": 4.32,
+            "BaseDefence": 68.4,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 182.4,
+            "BaseHPAdd": 7.2
+          },
+          "3": {
+            "BaseAttack": 155.52,
+            "BaseAttackAdd": 4.32,
+            "BaseDefence": 97.2,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 259.2,
+            "BaseHPAdd": 7.2
+          },
+          "4": {
+            "BaseAttack": 201.6,
+            "BaseAttackAdd": 4.32,
+            "BaseDefence": 126,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 336,
+            "BaseHPAdd": 7.2
+          },
+          "5": {
+            "BaseAttack": 247.68,
+            "BaseAttackAdd": 4.32,
+            "BaseDefence": 154.8,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 412.8,
+            "BaseHPAdd": 7.2
+          },
+          "6": {
+            "BaseAttack": 293.76,
+            "BaseAttackAdd": 4.32,
+            "BaseDefence": 183.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 489.6,
+            "BaseHPAdd": 7.2
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "BaseSpeed": 12
+            }
+          },
+          "2": {
+            "props": {
+              "BaseSpeed": 14
+            }
+          },
+          "3": {
+            "props": {
+              "BaseSpeed": 16
+            }
+          },
+          "4": {
+            "props": {
+              "BaseSpeed": 18
+            }
+          },
+          "5": {
+            "props": {
+              "BaseSpeed": 20
+            }
+          }
+        }
+      },
+      "23045": {
+        "Rarity": 5,
+        "AvatarBaseType": "Warrior",
+        "EquipmentName": {
+          "Hash": "2655752028575549155"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/23045.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 26.4,
+            "BaseAttackAdd": 3.96,
+            "BaseDefence": 24,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 43.2,
+            "BaseHPAdd": 6.48
+          },
+          "1": {
+            "BaseAttack": 58.08,
+            "BaseAttackAdd": 3.96,
+            "BaseDefence": 52.8,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 95.04,
+            "BaseHPAdd": 6.48
+          },
+          "2": {
+            "BaseAttack": 100.32,
+            "BaseAttackAdd": 3.96,
+            "BaseDefence": 91.2,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 164.16,
+            "BaseHPAdd": 6.48
+          },
+          "3": {
+            "BaseAttack": 142.56,
+            "BaseAttackAdd": 3.96,
+            "BaseDefence": 129.6,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 233.28,
+            "BaseHPAdd": 6.48
+          },
+          "4": {
+            "BaseAttack": 184.8,
+            "BaseAttackAdd": 3.96,
+            "BaseDefence": 168,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 302.4,
+            "BaseHPAdd": 6.48
+          },
+          "5": {
+            "BaseAttack": 227.04,
+            "BaseAttackAdd": 3.96,
+            "BaseDefence": 206.4,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 371.52,
+            "BaseHPAdd": 6.48
+          },
+          "6": {
+            "BaseAttack": 269.28,
+            "BaseAttackAdd": 3.96,
+            "BaseDefence": 244.8,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 440.64,
+            "BaseHPAdd": 6.48
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "CriticalDamageBase": 0.36
+            }
+          },
+          "2": {
+            "props": {
+              "CriticalDamageBase": 0.45
+            }
+          },
+          "3": {
+            "props": {
+              "CriticalDamageBase": 0.54
+            }
+          },
+          "4": {
+            "props": {
+              "CriticalDamageBase": 0.63
+            }
+          },
+          "5": {
+            "props": {
+              "CriticalDamageBase": 0.72
+            }
+          }
+        }
+      },
+      "23054": {
+        "Rarity": 5,
+        "AvatarBaseType": "Elation",
+        "EquipmentName": {
+          "Hash": "5484320404804108704"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/23054.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 24,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 24,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 48,
+            "BaseHPAdd": 7.2
+          },
+          "1": {
+            "BaseAttack": 52.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 52.8,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 105.6,
+            "BaseHPAdd": 7.2
+          },
+          "2": {
+            "BaseAttack": 91.2,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 91.2,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 182.4,
+            "BaseHPAdd": 7.2
+          },
+          "3": {
+            "BaseAttack": 129.6,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 129.6,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 259.2,
+            "BaseHPAdd": 7.2
+          },
+          "4": {
+            "BaseAttack": 168,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 168,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 336,
+            "BaseHPAdd": 7.2
+          },
+          "5": {
+            "BaseAttack": 206.4,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 206.4,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 412.8,
+            "BaseHPAdd": 7.2
+          },
+          "6": {
+            "BaseAttack": 244.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 244.8,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 489.6,
+            "BaseHPAdd": 7.2
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "SpeedAddedRatio": 0.18
+            }
+          },
+          "2": {
+            "props": {
+              "SpeedAddedRatio": 0.21
+            }
+          },
+          "3": {
+            "props": {
+              "SpeedAddedRatio": 0.24
+            }
+          },
+          "4": {
+            "props": {
+              "SpeedAddedRatio": 0.27
+            }
+          },
+          "5": {
+            "props": {
+              "SpeedAddedRatio": 0.3
+            }
+          }
+        }
+      },
+      "23057": {
+        "Rarity": 5,
+        "AvatarBaseType": "Elation",
+        "EquipmentName": {
+          "Hash": "18067789291542392699"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/23057.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 21.6,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 24,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 52.8,
+            "BaseHPAdd": 7.92
+          },
+          "1": {
+            "BaseAttack": 47.52,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 52.8,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 116.16,
+            "BaseHPAdd": 7.92
+          },
+          "2": {
+            "BaseAttack": 82.08,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 91.2,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 200.64,
+            "BaseHPAdd": 7.92
+          },
+          "3": {
+            "BaseAttack": 116.64,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 129.6,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 285.12,
+            "BaseHPAdd": 7.92
+          },
+          "4": {
+            "BaseAttack": 151.2,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 168,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 369.6,
+            "BaseHPAdd": 7.92
+          },
+          "5": {
+            "BaseAttack": 185.76,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 206.4,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 454.08,
+            "BaseHPAdd": 7.92
+          },
+          "6": {
+            "BaseAttack": 220.32,
+            "BaseAttackAdd": 3.24,
+            "BaseDefence": 244.8,
+            "BaseDefenceAdd": 3.6,
+            "BaseHP": 538.56,
+            "BaseHPAdd": 7.92
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "SpeedAddedRatio": 0.18
+            }
+          },
+          "2": {
+            "props": {
+              "SpeedAddedRatio": 0.21
+            }
+          },
+          "3": {
+            "props": {
+              "SpeedAddedRatio": 0.24
+            }
+          },
+          "4": {
+            "props": {
+              "SpeedAddedRatio": 0.27
+            }
+          },
+          "5": {
+            "props": {
+              "SpeedAddedRatio": 0.3
+            }
+          }
+        }
+      },
+      "24003": {
+        "Rarity": 5,
+        "AvatarBaseType": "Warlock",
+        "EquipmentName": {
+          "Hash": "6603370301531956729"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/24003.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 24,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 18,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 48,
+            "BaseHPAdd": 7.2
+          },
+          "1": {
+            "BaseAttack": 52.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 39.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 105.6,
+            "BaseHPAdd": 7.2
+          },
+          "2": {
+            "BaseAttack": 91.2,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 68.4,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 182.4,
+            "BaseHPAdd": 7.2
+          },
+          "3": {
+            "BaseAttack": 129.6,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 97.2,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 259.2,
+            "BaseHPAdd": 7.2
+          },
+          "4": {
+            "BaseAttack": 168,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 126,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 336,
+            "BaseHPAdd": 7.2
+          },
+          "5": {
+            "BaseAttack": 206.4,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 154.8,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 412.8,
+            "BaseHPAdd": 7.2
+          },
+          "6": {
+            "BaseAttack": 244.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 183.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 489.6,
+            "BaseHPAdd": 7.2
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "BreakDamageAddedRatioBase": 0.2
+            }
+          },
+          "2": {
+            "props": {
+              "BreakDamageAddedRatioBase": 0.25
+            }
+          },
+          "3": {
+            "props": {
+              "BreakDamageAddedRatioBase": 0.3
+            }
+          },
+          "4": {
+            "props": {
+              "BreakDamageAddedRatioBase": 0.35
+            }
+          },
+          "5": {
+            "props": {
+              "BreakDamageAddedRatioBase": 0.4
+            }
+          }
+        }
+      },
+      "24004": {
+        "Rarity": 5,
+        "AvatarBaseType": "Mage",
+        "EquipmentName": {
+          "Hash": "15435895158678403029"
+        },
+        "ImagePath": "/ui/hsr/SpriteOutput/LightConeMaxFigures/24004.png",
+        "Promotion": {
+          "0": {
+            "BaseAttack": 24,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 18,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 48,
+            "BaseHPAdd": 7.2
+          },
+          "1": {
+            "BaseAttack": 52.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 39.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 105.6,
+            "BaseHPAdd": 7.2
+          },
+          "2": {
+            "BaseAttack": 91.2,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 68.4,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 182.4,
+            "BaseHPAdd": 7.2
+          },
+          "3": {
+            "BaseAttack": 129.6,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 97.2,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 259.2,
+            "BaseHPAdd": 7.2
+          },
+          "4": {
+            "BaseAttack": 168,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 126,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 336,
+            "BaseHPAdd": 7.2
+          },
+          "5": {
+            "BaseAttack": 206.4,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 154.8,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 412.8,
+            "BaseHPAdd": 7.2
+          },
+          "6": {
+            "BaseAttack": 244.8,
+            "BaseAttackAdd": 3.6,
+            "BaseDefence": 183.6,
+            "BaseDefenceAdd": 2.7,
+            "BaseHP": 489.6,
+            "BaseHPAdd": 7.2
+          }
+        },
+        "EquipmentSkill": {
+          "1": {
+            "props": {
+              "AttackAddedRatio": 0.08
+            }
+          },
+          "2": {
+            "props": {
+              "AttackAddedRatio": 0.09
+            }
+          },
+          "3": {
+            "props": {
+              "AttackAddedRatio": 0.1
+            }
+          },
+          "4": {
+            "props": {
+              "AttackAddedRatio": 0.11
+            }
+          },
+          "5": {
+            "props": {
+              "AttackAddedRatio": 0.12
+            }
+          }
+        }
+      }
+    },
+    "relic": {
+      "Items": {
+        "61101": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_110_1.png",
+          "SetID": 110
+        },
+        "61102": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_110_2.png",
+          "SetID": 110
+        },
+        "61103": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_110_3.png",
+          "SetID": 110
+        },
+        "61104": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_110_4.png",
+          "SetID": 110
+        },
+        "61141": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_114_1.png",
+          "SetID": 114
+        },
+        "61142": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_114_2.png",
+          "SetID": 114
+        },
+        "61191": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_119_1.png",
+          "SetID": 119
+        },
+        "61192": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_119_2.png",
+          "SetID": 119
+        },
+        "61193": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_119_3.png",
+          "SetID": 119
+        },
+        "61194": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_119_4.png",
+          "SetID": 119
+        },
+        "61213": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_121_3.png",
+          "SetID": 121
+        },
+        "61214": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_121_4.png",
+          "SetID": 121
+        },
+        "61231": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_123_1.png",
+          "SetID": 123
+        },
+        "61232": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_123_2.png",
+          "SetID": 123
+        },
+        "61233": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_123_3.png",
+          "SetID": 123
+        },
+        "61234": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_123_4.png",
+          "SetID": 123
+        },
+        "61291": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_1.png",
+          "SetID": 129
+        },
+        "61292": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_2.png",
+          "SetID": 129
+        },
+        "61293": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_3.png",
+          "SetID": 129
+        },
+        "61294": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_129_4.png",
+          "SetID": 129
+        },
+        "61301": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_1.png",
+          "SetID": 130
+        },
+        "61302": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_2.png",
+          "SetID": 130
+        },
+        "61303": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_3.png",
+          "SetID": 130
+        },
+        "61304": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_130_4.png",
+          "SetID": 130
+        },
+        "61311": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_1.png",
+          "SetID": 131
+        },
+        "61312": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_2.png",
+          "SetID": 131
+        },
+        "61313": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_3.png",
+          "SetID": 131
+        },
+        "61314": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_131_4.png",
+          "SetID": 131
+        },
+        "61331": {
+          "Rarity": 5,
+          "Type": "HEAD",
+          "MainAffixGroup": 51,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_1.png",
+          "SetID": 133
+        },
+        "61332": {
+          "Rarity": 5,
+          "Type": "HAND",
+          "MainAffixGroup": 52,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_2.png",
+          "SetID": 133
+        },
+        "61333": {
+          "Rarity": 5,
+          "Type": "BODY",
+          "MainAffixGroup": 53,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_3.png",
+          "SetID": 133
+        },
+        "61334": {
+          "Rarity": 5,
+          "Type": "FOOT",
+          "MainAffixGroup": 54,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_133_4.png",
+          "SetID": 133
+        },
+        "63115": {
+          "Rarity": 5,
+          "Type": "NECK",
+          "MainAffixGroup": 55,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_311_5.png",
+          "SetID": 311
+        },
+        "63116": {
+          "Rarity": 5,
+          "Type": "OBJECT",
+          "MainAffixGroup": 56,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_311_6.png",
+          "SetID": 311
+        },
+        "63165": {
+          "Rarity": 5,
+          "Type": "NECK",
+          "MainAffixGroup": 55,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_316_5.png",
+          "SetID": 316
+        },
+        "63166": {
+          "Rarity": 5,
+          "Type": "OBJECT",
+          "MainAffixGroup": 56,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_316_6.png",
+          "SetID": 316
+        },
+        "63175": {
+          "Rarity": 5,
+          "Type": "NECK",
+          "MainAffixGroup": 55,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_317_5.png",
+          "SetID": 317
+        },
+        "63176": {
+          "Rarity": 5,
+          "Type": "OBJECT",
+          "MainAffixGroup": 56,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_317_6.png",
+          "SetID": 317
+        },
+        "63185": {
+          "Rarity": 5,
+          "Type": "NECK",
+          "MainAffixGroup": 55,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_318_5.png",
+          "SetID": 318
+        },
+        "63186": {
+          "Rarity": 5,
+          "Type": "OBJECT",
+          "MainAffixGroup": 56,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_318_6.png",
+          "SetID": 318
+        },
+        "63255": {
+          "Rarity": 5,
+          "Type": "NECK",
+          "MainAffixGroup": 55,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_325_5.png",
+          "SetID": 325
+        },
+        "63256": {
+          "Rarity": 5,
+          "Type": "OBJECT",
+          "MainAffixGroup": 56,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_325_6.png",
+          "SetID": 325
+        },
+        "63275": {
+          "Rarity": 5,
+          "Type": "NECK",
+          "MainAffixGroup": 55,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_327_5.png",
+          "SetID": 327
+        },
+        "63276": {
+          "Rarity": 5,
+          "Type": "OBJECT",
+          "MainAffixGroup": 56,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_327_6.png",
+          "SetID": 327
+        },
+        "63295": {
+          "Rarity": 5,
+          "Type": "NECK",
+          "MainAffixGroup": 55,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_329_5.png",
+          "SetID": 329
+        },
+        "63296": {
+          "Rarity": 5,
+          "Type": "OBJECT",
+          "MainAffixGroup": 56,
+          "SubAffixGroup": 5,
+          "Icon": "/ui/hsr/SpriteOutput/ItemIcon/RelicIcons/IconRelic_329_6.png",
+          "SetID": 329
+        }
+      },
+      "Sets": {
+        "110": {
+          "Name": "11614148559991448359",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "WindAddedRatio": 0.1
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "114": {
+          "Name": "1311116816978843608",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "SpeedAddedRatio": 0.06
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "119": {
+          "Name": "4739615311632545717",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "BreakDamageAddedRatioBase": 0.16
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "121": {
+          "Name": "10100741507762479438",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "SpeedAddedRatio": 0.06
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "123": {
+          "Name": "13758328797608706513",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "AttackAddedRatio": 0.12
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "129": {
+          "Name": "1599487174086117004",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "CriticalDamageBase": 0.16
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "130": {
+          "Name": "13307658032444742069",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "SpeedAddedRatio": 0.06
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "131": {
+          "Name": "12452603746065532437",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "AttackAddedRatio": 0.12
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "133": {
+          "Name": "8056168288867632377",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "SpeedAddedRatio": 0.06
+              }
+            },
+            "4": {
+              "props": {}
+            }
+          }
+        },
+        "311": {
+          "Name": "2928814725522021336",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "AttackAddedRatio": 0.12
+              }
+            }
+          }
+        },
+        "316": {
+          "Name": "16917815488065231256",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "SpeedAddedRatio": 0.06
+              }
+            }
+          }
+        },
+        "317": {
+          "Name": "3738598112399278588",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "SPRatioBase": 0.05
+              }
+            }
+          }
+        },
+        "318": {
+          "Name": "3323393705656643751",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "CriticalDamageBase": 0.16
+              }
+            }
+          }
+        },
+        "325": {
+          "Name": "18363073575970124857",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "ElationDamageAddedRatioBase": 0.08
+              }
+            }
+          }
+        },
+        "327": {
+          "Name": "5193102279325840555",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "CriticalChanceBase": 0.08
+              }
+            }
+          }
+        },
+        "329": {
+          "Name": "1875939160447789830",
+          "SetSkills": {
+            "2": {
+              "props": {
+                "SpeedAddedRatio": 0.06
+              }
+            }
+          }
+        }
+      }
+    },
+    "promotions": {
+      "MainAffix": {
+        "21": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 45.1584,
+            "LevelAdd": 15.80544
+          }
+        },
+        "22": {
+          "1": {
+            "Property": "AttackDelta",
+            "BaseValue": 22.5792,
+            "LevelAdd": 7.90272
+          }
+        },
+        "23": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.03456,
+            "LevelAdd": 0.012096
+          },
+          "4": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.020736,
+            "LevelAdd": 0.007258
+          },
+          "5": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "6": {
+            "Property": "HealRatioBase",
+            "BaseValue": 0.022118,
+            "LevelAdd": 0.007741
+          },
+          "7": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          }
+        },
+        "24": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.03456,
+            "LevelAdd": 0.012096
+          },
+          "4": {
+            "Property": "SpeedDelta",
+            "BaseValue": 1.6128,
+            "LevelAdd": 1.0
+          }
+        },
+        "25": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.03456,
+            "LevelAdd": 0.012096
+          },
+          "4": {
+            "Property": "PhysicalAddedRatio",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          },
+          "5": {
+            "Property": "FireAddedRatio",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          },
+          "6": {
+            "Property": "IceAddedRatio",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          },
+          "7": {
+            "Property": "ThunderAddedRatio",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          },
+          "8": {
+            "Property": "WindAddedRatio",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          },
+          "9": {
+            "Property": "QuantumAddedRatio",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          },
+          "10": {
+            "Property": "ImaginaryAddedRatio",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          }
+        },
+        "26": {
+          "1": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "2": {
+            "Property": "SPRatioBase",
+            "BaseValue": 0.012442,
+            "LevelAdd": 0.004355
+          },
+          "3": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "4": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.027648,
+            "LevelAdd": 0.009677
+          },
+          "5": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.03456,
+            "LevelAdd": 0.012096
+          }
+        },
+        "31": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 67.7376,
+            "LevelAdd": 23.70816
+          }
+        },
+        "32": {
+          "1": {
+            "Property": "AttackDelta",
+            "BaseValue": 33.8688,
+            "LevelAdd": 11.85408
+          }
+        },
+        "33": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.05184,
+            "LevelAdd": 0.018144
+          },
+          "4": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.031104,
+            "LevelAdd": 0.010886
+          },
+          "5": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "6": {
+            "Property": "HealRatioBase",
+            "BaseValue": 0.033178,
+            "LevelAdd": 0.011612
+          },
+          "7": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          }
+        },
+        "34": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.05184,
+            "LevelAdd": 0.018144
+          },
+          "4": {
+            "Property": "SpeedDelta",
+            "BaseValue": 2.4192,
+            "LevelAdd": 1.0
+          }
+        },
+        "35": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.05184,
+            "LevelAdd": 0.018144
+          },
+          "4": {
+            "Property": "PhysicalAddedRatio",
+            "BaseValue": 0.037325,
+            "LevelAdd": 0.013064
+          },
+          "5": {
+            "Property": "FireAddedRatio",
+            "BaseValue": 0.037325,
+            "LevelAdd": 0.013064
+          },
+          "6": {
+            "Property": "IceAddedRatio",
+            "BaseValue": 0.037325,
+            "LevelAdd": 0.013064
+          },
+          "7": {
+            "Property": "ThunderAddedRatio",
+            "BaseValue": 0.037325,
+            "LevelAdd": 0.013064
+          },
+          "8": {
+            "Property": "WindAddedRatio",
+            "BaseValue": 0.037325,
+            "LevelAdd": 0.013064
+          },
+          "9": {
+            "Property": "QuantumAddedRatio",
+            "BaseValue": 0.037325,
+            "LevelAdd": 0.013064
+          },
+          "10": {
+            "Property": "ImaginaryAddedRatio",
+            "BaseValue": 0.037325,
+            "LevelAdd": 0.013064
+          }
+        },
+        "36": {
+          "1": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "2": {
+            "Property": "SPRatioBase",
+            "BaseValue": 0.018662,
+            "LevelAdd": 0.006532
+          },
+          "3": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "4": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "5": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.05184,
+            "LevelAdd": 0.018144
+          }
+        },
+        "41": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 90.3168,
+            "LevelAdd": 31.61088
+          }
+        },
+        "42": {
+          "1": {
+            "Property": "AttackDelta",
+            "BaseValue": 45.1584,
+            "LevelAdd": 15.80544
+          }
+        },
+        "43": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "4": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          },
+          "5": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.082944,
+            "LevelAdd": 0.02903
+          },
+          "6": {
+            "Property": "HealRatioBase",
+            "BaseValue": 0.044237,
+            "LevelAdd": 0.015483
+          },
+          "7": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          }
+        },
+        "44": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "4": {
+            "Property": "SpeedDelta",
+            "BaseValue": 3.2256,
+            "LevelAdd": 1.1
+          }
+        },
+        "45": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "4": {
+            "Property": "PhysicalAddedRatio",
+            "BaseValue": 0.049766,
+            "LevelAdd": 0.017418
+          },
+          "5": {
+            "Property": "FireAddedRatio",
+            "BaseValue": 0.049766,
+            "LevelAdd": 0.017418
+          },
+          "6": {
+            "Property": "IceAddedRatio",
+            "BaseValue": 0.049766,
+            "LevelAdd": 0.017418
+          },
+          "7": {
+            "Property": "ThunderAddedRatio",
+            "BaseValue": 0.049766,
+            "LevelAdd": 0.017418
+          },
+          "8": {
+            "Property": "WindAddedRatio",
+            "BaseValue": 0.049766,
+            "LevelAdd": 0.017418
+          },
+          "9": {
+            "Property": "QuantumAddedRatio",
+            "BaseValue": 0.049766,
+            "LevelAdd": 0.017418
+          },
+          "10": {
+            "Property": "ImaginaryAddedRatio",
+            "BaseValue": 0.049766,
+            "LevelAdd": 0.017418
+          }
+        },
+        "46": {
+          "1": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.082944,
+            "LevelAdd": 0.02903
+          },
+          "2": {
+            "Property": "SPRatioBase",
+            "BaseValue": 0.024883,
+            "LevelAdd": 0.008709
+          },
+          "3": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "4": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "5": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          }
+        },
+        "51": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 112.896,
+            "LevelAdd": 39.5136
+          }
+        },
+        "52": {
+          "1": {
+            "Property": "AttackDelta",
+            "BaseValue": 56.448,
+            "LevelAdd": 19.7568
+          }
+        },
+        "53": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.0864,
+            "LevelAdd": 0.03024
+          },
+          "4": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.05184,
+            "LevelAdd": 0.018144
+          },
+          "5": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.10368,
+            "LevelAdd": 0.036288
+          },
+          "6": {
+            "Property": "HealRatioBase",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          },
+          "7": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          }
+        },
+        "54": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.0864,
+            "LevelAdd": 0.03024
+          },
+          "4": {
+            "Property": "SpeedDelta",
+            "BaseValue": 4.032,
+            "LevelAdd": 1.4
+          }
+        },
+        "55": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "2": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "3": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.0864,
+            "LevelAdd": 0.03024
+          },
+          "4": {
+            "Property": "PhysicalAddedRatio",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "5": {
+            "Property": "FireAddedRatio",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "6": {
+            "Property": "IceAddedRatio",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "7": {
+            "Property": "ThunderAddedRatio",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "8": {
+            "Property": "WindAddedRatio",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "9": {
+            "Property": "QuantumAddedRatio",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          },
+          "10": {
+            "Property": "ImaginaryAddedRatio",
+            "BaseValue": 0.062208,
+            "LevelAdd": 0.021773
+          }
+        },
+        "56": {
+          "1": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.10368,
+            "LevelAdd": 0.036288
+          },
+          "2": {
+            "Property": "SPRatioBase",
+            "BaseValue": 0.031104,
+            "LevelAdd": 0.010886
+          },
+          "3": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "4": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          },
+          "5": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.0864,
+            "LevelAdd": 0.03024
+          }
+        },
+        "433": {
+          "1": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          }
+        },
+        "434": {
+          "1": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.041472,
+            "LevelAdd": 0.014515
+          }
+        },
+        "436": {
+          "1": {
+            "Property": "HealRatioBase",
+            "BaseValue": 0.044237,
+            "LevelAdd": 0.015483
+          }
+        },
+        "441": {
+          "1": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.055296,
+            "LevelAdd": 0.019354
+          }
+        },
+        "443": {
+          "1": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.06912,
+            "LevelAdd": 0.024192
+          }
+        }
+      },
+      "SubAffix": {
+        "2": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 13.548016,
+            "StepValue": 1.693502
+          },
+          "2": {
+            "Property": "AttackDelta",
+            "BaseValue": 6.774008,
+            "StepValue": 0.846751
+          },
+          "3": {
+            "Property": "DefenceDelta",
+            "BaseValue": 6.774008,
+            "StepValue": 0.846751
+          },
+          "4": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.013824,
+            "StepValue": 0.001728
+          },
+          "5": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.013824,
+            "StepValue": 0.001728
+          },
+          "6": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.01728,
+            "StepValue": 0.00216
+          },
+          "7": {
+            "Property": "SpeedDelta",
+            "BaseValue": 1.0,
+            "StepValue": 0.1
+          },
+          "8": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.010368,
+            "StepValue": 0.001296
+          },
+          "9": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.020736,
+            "StepValue": 0.002592
+          },
+          "10": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.013824,
+            "StepValue": 0.001728
+          },
+          "11": {
+            "Property": "StatusResistanceBase",
+            "BaseValue": 0.013824,
+            "StepValue": 0.001728
+          },
+          "12": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.020736,
+            "StepValue": 0.002592
+          }
+        },
+        "3": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 20.322023,
+            "StepValue": 2.540253
+          },
+          "2": {
+            "Property": "AttackDelta",
+            "BaseValue": 10.161012,
+            "StepValue": 1.270126
+          },
+          "3": {
+            "Property": "DefenceDelta",
+            "BaseValue": 10.161012,
+            "StepValue": 1.270126
+          },
+          "4": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.020736,
+            "StepValue": 0.002592
+          },
+          "5": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.020736,
+            "StepValue": 0.002592
+          },
+          "6": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.02592,
+            "StepValue": 0.00324
+          },
+          "7": {
+            "Property": "SpeedDelta",
+            "BaseValue": 1.2,
+            "StepValue": 0.1
+          },
+          "8": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.015552,
+            "StepValue": 0.001944
+          },
+          "9": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.031104,
+            "StepValue": 0.003888
+          },
+          "10": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.020736,
+            "StepValue": 0.002592
+          },
+          "11": {
+            "Property": "StatusResistanceBase",
+            "BaseValue": 0.020736,
+            "StepValue": 0.002592
+          },
+          "12": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.031104,
+            "StepValue": 0.003888
+          }
+        },
+        "4": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 27.096031,
+            "StepValue": 3.387004
+          },
+          "2": {
+            "Property": "AttackDelta",
+            "BaseValue": 13.548016,
+            "StepValue": 1.693502
+          },
+          "3": {
+            "Property": "DefenceDelta",
+            "BaseValue": 13.548016,
+            "StepValue": 1.693502
+          },
+          "4": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.027648,
+            "StepValue": 0.003456
+          },
+          "5": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.027648,
+            "StepValue": 0.003456
+          },
+          "6": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.03456,
+            "StepValue": 0.00432
+          },
+          "7": {
+            "Property": "SpeedDelta",
+            "BaseValue": 1.6,
+            "StepValue": 0.2
+          },
+          "8": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.020736,
+            "StepValue": 0.002592
+          },
+          "9": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.041472,
+            "StepValue": 0.005184
+          },
+          "10": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.027648,
+            "StepValue": 0.003456
+          },
+          "11": {
+            "Property": "StatusResistanceBase",
+            "BaseValue": 0.027648,
+            "StepValue": 0.003456
+          },
+          "12": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.041472,
+            "StepValue": 0.005184
+          }
+        },
+        "5": {
+          "1": {
+            "Property": "HPDelta",
+            "BaseValue": 33.87004,
+            "StepValue": 4.233755
+          },
+          "2": {
+            "Property": "AttackDelta",
+            "BaseValue": 16.935019,
+            "StepValue": 2.116877
+          },
+          "3": {
+            "Property": "DefenceDelta",
+            "BaseValue": 16.935019,
+            "StepValue": 2.116877
+          },
+          "4": {
+            "Property": "HPAddedRatio",
+            "BaseValue": 0.03456,
+            "StepValue": 0.00432
+          },
+          "5": {
+            "Property": "AttackAddedRatio",
+            "BaseValue": 0.03456,
+            "StepValue": 0.00432
+          },
+          "6": {
+            "Property": "DefenceAddedRatio",
+            "BaseValue": 0.0432,
+            "StepValue": 0.0054
+          },
+          "7": {
+            "Property": "SpeedDelta",
+            "BaseValue": 2.0,
+            "StepValue": 0.3
+          },
+          "8": {
+            "Property": "CriticalChanceBase",
+            "BaseValue": 0.02592,
+            "StepValue": 0.00324
+          },
+          "9": {
+            "Property": "CriticalDamageBase",
+            "BaseValue": 0.05184,
+            "StepValue": 0.00648
+          },
+          "10": {
+            "Property": "StatusProbabilityBase",
+            "BaseValue": 0.03456,
+            "StepValue": 0.00432
+          },
+          "11": {
+            "Property": "StatusResistanceBase",
+            "BaseValue": 0.03456,
+            "StepValue": 0.00432
+          },
+          "12": {
+            "Property": "BreakDamageAddedRatioBase",
+            "BaseValue": 0.05184,
+            "StepValue": 0.00648
+          }
+        }
+      }
+    },
+    "avatars": {
+      "201511": {
+        "Icon": "/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1511.png"
+      }
+    },
+    "eidolons": {
+      "100501": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1005/SkillIcon_1005_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "100502": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1005/SkillIcon_1005_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "100503": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1005/SkillIcon_1005_BP.png",
+        "SkillAddLevelList": {
+          "1005001": 1,
+          "1005002": 2
+        }
+      },
+      "100504": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1005/SkillIcon_1005_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "100505": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1005/SkillIcon_1005_Ultra.png",
+        "SkillAddLevelList": {
+          "1005003": 2,
+          "1005004": 2
+        }
+      },
+      "100506": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1005/SkillIcon_1005_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "130701": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1307/SkillIcon_1307_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "130702": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1307/SkillIcon_1307_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "130703": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1307/SkillIcon_1307_BP.png",
+        "SkillAddLevelList": {
+          "1307002": 2,
+          "1307004": 2
+        }
+      },
+      "130704": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1307/SkillIcon_1307_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "130705": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1307/SkillIcon_1307_Ultra.png",
+        "SkillAddLevelList": {
+          "1307001": 1,
+          "1307003": 2
+        }
+      },
+      "130706": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1307/SkillIcon_1307_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "130801": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1308/SkillIcon_1308_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "130802": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1308/SkillIcon_1308_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "130803": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1308/SkillIcon_1308_Ultra.png",
+        "SkillAddLevelList": {
+          "1308001": 1,
+          "1308003": 2
+        }
+      },
+      "130804": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1308/SkillIcon_1308_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "130805": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1308/SkillIcon_1308_BP.png",
+        "SkillAddLevelList": {
+          "1308002": 2,
+          "1308004": 2
+        }
+      },
+      "130806": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1308/SkillIcon_1308_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "131301": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1313/SkillIcon_1313_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "131302": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1313/SkillIcon_1313_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "131303": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1313/SkillIcon_1313_Ultra.png",
+        "SkillAddLevelList": {
+          "1313001": 1,
+          "1313003": 2
+        }
+      },
+      "131304": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1313/SkillIcon_1313_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "131305": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1313/SkillIcon_1313_BP.png",
+        "SkillAddLevelList": {
+          "1313002": 2,
+          "1313004": 2
+        }
+      },
+      "131306": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1313/SkillIcon_1313_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "132101": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1321/SkillIcon_1321_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "132102": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1321/SkillIcon_1321_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "132103": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1321/SkillIcon_1321_Ultra.png",
+        "SkillAddLevelList": {
+          "1321001": 1,
+          "1321003": 2
+        }
+      },
+      "132104": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1321/SkillIcon_1321_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "132105": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1321/SkillIcon_1321_BP.png",
+        "SkillAddLevelList": {
+          "1321002": 2,
+          "1321004": 2
+        }
+      },
+      "132106": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1321/SkillIcon_1321_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "140201": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1402/SkillIcon_1402_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "140202": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1402/SkillIcon_1402_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "140203": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1402/SkillIcon_1402_BP.png",
+        "SkillAddLevelList": {
+          "1402001": 1,
+          "1402002": 2,
+          "1402302": 1
+        }
+      },
+      "140204": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1402/SkillIcon_1402_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "140205": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1402/SkillIcon_1402_Ultra.png",
+        "SkillAddLevelList": {
+          "1402003": 2,
+          "1402004": 2,
+          "1402301": 1
+        }
+      },
+      "140206": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1402/SkillIcon_1402_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "150201": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1502/SkillIcon_1502_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "150202": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1502/SkillIcon_1502_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "150203": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1502/SkillIcon_1502_BP.png",
+        "SkillAddLevelList": {
+          "1502001": 1,
+          "1502002": 2,
+          "1502420": 1
+        }
+      },
+      "150204": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1502/SkillIcon_1502_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "150205": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1502/SkillIcon_1502_Ultra.png",
+        "SkillAddLevelList": {
+          "1502003": 2,
+          "1502004": 2,
+          "1502420": 1
+        }
+      },
+      "150206": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1502/SkillIcon_1502_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "150601": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1506/SkillIcon_1506_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "150602": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1506/SkillIcon_1506_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "150603": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1506/SkillIcon_1506_BP.png",
+        "SkillAddLevelList": {
+          "1506001": 1,
+          "1506002": 2,
+          "1506420": 1
+        }
+      },
+      "150604": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1506/SkillIcon_1506_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "150605": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1506/SkillIcon_1506_Ultra.png",
+        "SkillAddLevelList": {
+          "1506003": 2,
+          "1506004": 2,
+          "1506420": 1
+        }
+      },
+      "150606": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1506/SkillIcon_1506_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "151001": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1510/SkillIcon_1510_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "151002": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1510/SkillIcon_1510_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "151003": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1510/SkillIcon_1510_Ultra.png",
+        "SkillAddLevelList": {
+          "1510001": 1,
+          "1510003": 2
+        }
+      },
+      "151004": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1510/SkillIcon_1510_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "151005": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1510/SkillIcon_1510_BP.png",
+        "SkillAddLevelList": {
+          "1510002": 2,
+          "1510004": 2
+        }
+      },
+      "151006": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1510/SkillIcon_1510_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "151101": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "151102": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "151103": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Ultra.png",
+        "SkillAddLevelList": {
+          "1511001": 1,
+          "1511003": 2,
+          "1511420": 1
+        }
+      },
+      "151104": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "151105": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_BP.png",
+        "SkillAddLevelList": {
+          "1511002": 2,
+          "1511004": 2,
+          "1511420": 1
+        }
+      },
+      "151106": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1511/SkillIcon_1511_Rank6.png",
+        "SkillAddLevelList": {}
+      },
+      "101401": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1014/SkillIcon_1014_Rank1.png",
+        "SkillAddLevelList": {}
+      },
+      "101402": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1014/SkillIcon_1014_Rank2.png",
+        "SkillAddLevelList": {}
+      },
+      "101403": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1014/SkillIcon_1014_Ultra.png",
+        "SkillAddLevelList": {
+          "1014001": 1,
+          "1014003": 2
+        }
+      },
+      "101404": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1014/SkillIcon_1014_Rank4.png",
+        "SkillAddLevelList": {}
+      },
+      "101405": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1014/SkillIcon_1014_BP.png",
+        "SkillAddLevelList": {
+          "1014002": 2,
+          "1014004": 2
+        }
+      },
+      "101406": {
+        "IconPath": "/ui/hsr/SpriteOutput/SkillIcons/Avatar/1014/SkillIcon_1014_Rank6.png",
+        "SkillAddLevelList": {}
+      }
+    },
+    "_tree": {
+      "1402201": {
+        "1": {
+          "props": {
+            "ThunderAddedRatio": 0.032
+          }
+        }
+      },
+      "1402202": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1402203": {
+        "1": {
+          "props": {
+            "ThunderAddedRatio": 0.032
+          }
+        }
+      },
+      "1402204": {
+        "1": {
+          "props": {
+            "DefenceAddedRatio": 0.05
+          }
+        }
+      },
+      "1402205": {
+        "1": {
+          "props": {
+            "ThunderAddedRatio": 0.048
+          }
+        }
+      },
+      "1402206": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1402207": {
+        "1": {
+          "props": {
+            "ThunderAddedRatio": 0.048
+          }
+        }
+      },
+      "1402208": {
+        "1": {
+          "props": {
+            "DefenceAddedRatio": 0.075
+          }
+        }
+      },
+      "1402209": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.053
+          }
+        }
+      },
+      "1402210": {
+        "1": {
+          "props": {
+            "ThunderAddedRatio": 0.064
+          }
+        }
+      },
+      "11307201": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "11307202": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.032
+          }
+        }
+      },
+      "11307203": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "11307204": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.04
+          }
+        }
+      },
+      "11307205": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "11307206": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.048
+          }
+        }
+      },
+      "11307207": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "11307208": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.06
+          }
+        }
+      },
+      "11307209": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.064
+          }
+        }
+      },
+      "11307210": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.08
+          }
+        }
+      },
+      "1321201": {
+        "1": {
+          "props": {
+            "BreakDamageAddedRatioBase": 0.053
+          }
+        }
+      },
+      "1321202": {
+        "1": {
+          "props": {
+            "StatusResistanceBase": 0.04
+          }
+        }
+      },
+      "1321203": {
+        "1": {
+          "props": {
+            "BreakDamageAddedRatioBase": 0.053
+          }
+        }
+      },
+      "1321204": {
+        "1": {
+          "props": {
+            "SpeedDelta": 2
+          }
+        }
+      },
+      "1321205": {
+        "1": {
+          "props": {
+            "BreakDamageAddedRatioBase": 0.08
+          }
+        }
+      },
+      "1321206": {
+        "1": {
+          "props": {
+            "StatusResistanceBase": 0.06
+          }
+        }
+      },
+      "1321207": {
+        "1": {
+          "props": {
+            "BreakDamageAddedRatioBase": 0.08
+          }
+        }
+      },
+      "1321208": {
+        "1": {
+          "props": {
+            "SpeedDelta": 3
+          }
+        }
+      },
+      "1321209": {
+        "1": {
+          "props": {
+            "StatusResistanceBase": 0.08
+          }
+        }
+      },
+      "1321210": {
+        "1": {
+          "props": {
+            "BreakDamageAddedRatioBase": 0.107
+          }
+        }
+      },
+      "1313201": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.053
+          }
+        }
+      },
+      "1313202": {
+        "1": {
+          "props": {
+            "StatusResistanceBase": 0.04
+          }
+        }
+      },
+      "1313203": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.053
+          }
+        }
+      },
+      "1313204": {
+        "1": {
+          "props": {
+            "DefenceAddedRatio": 0.05
+          }
+        }
+      },
+      "1313205": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.08
+          }
+        }
+      },
+      "1313206": {
+        "1": {
+          "props": {
+            "StatusResistanceBase": 0.06
+          }
+        }
+      },
+      "1313207": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.08
+          }
+        }
+      },
+      "1313208": {
+        "1": {
+          "props": {
+            "DefenceAddedRatio": 0.075
+          }
+        }
+      },
+      "1313209": {
+        "1": {
+          "props": {
+            "StatusResistanceBase": 0.08
+          }
+        }
+      },
+      "1313210": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.107
+          }
+        }
+      },
+      "1510201": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1510202": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1510203": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1510204": {
+        "1": {
+          "props": {
+            "FireAddedRatio": 0.032
+          }
+        }
+      },
+      "1510205": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1510206": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1510207": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1510208": {
+        "1": {
+          "props": {
+            "FireAddedRatio": 0.048
+          }
+        }
+      },
+      "1510209": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.053
+          }
+        }
+      },
+      "1510210": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.08
+          }
+        }
+      },
+      "1502201": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1502202": {
+        "1": {
+          "props": {
+            "SpeedDelta": 2
+          }
+        }
+      },
+      "1502203": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1502204": {
+        "1": {
+          "props": {
+            "ElationDamageAddedRatioBase": 0.04
+          }
+        }
+      },
+      "1502205": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1502206": {
+        "1": {
+          "props": {
+            "SpeedDelta": 3
+          }
+        }
+      },
+      "1502207": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1502208": {
+        "1": {
+          "props": {
+            "ElationDamageAddedRatioBase": 0.06
+          }
+        }
+      },
+      "1502209": {
+        "1": {
+          "props": {
+            "SpeedDelta": 4
+          }
+        }
+      },
+      "1502210": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.053
+          }
+        }
+      },
+      "11005201": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "11005202": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.04
+          }
+        }
+      },
+      "11005203": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "11005204": {
+        "1": {
+          "props": {
+            "HPAddedRatio": 0.04
+          }
+        }
+      },
+      "11005205": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "11005206": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.06
+          }
+        }
+      },
+      "11005207": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "11005208": {
+        "1": {
+          "props": {
+            "HPAddedRatio": 0.06
+          }
+        }
+      },
+      "11005209": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.08
+          }
+        }
+      },
+      "11005210": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.08
+          }
+        }
+      },
+      "1511201": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.053
+          }
+        }
+      },
+      "1511202": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1511203": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.053
+          }
+        }
+      },
+      "1511204": {
+        "1": {
+          "props": {
+            "SpeedDelta": 2
+          }
+        }
+      },
+      "1511205": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.08
+          }
+        }
+      },
+      "1511206": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1511207": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.08
+          }
+        }
+      },
+      "1511208": {
+        "1": {
+          "props": {
+            "SpeedDelta": 3
+          }
+        }
+      },
+      "1511209": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.053
+          }
+        }
+      },
+      "1511210": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.107
+          }
+        }
+      },
+      "1307201": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1307202": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.032
+          }
+        }
+      },
+      "1307203": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1307204": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.04
+          }
+        }
+      },
+      "1307205": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1307206": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.048
+          }
+        }
+      },
+      "1307207": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1307208": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.06
+          }
+        }
+      },
+      "1307209": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.064
+          }
+        }
+      },
+      "1307210": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.08
+          }
+        }
+      },
+      "1308201": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1308202": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.053
+          }
+        }
+      },
+      "1308203": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1308204": {
+        "1": {
+          "props": {
+            "ThunderAddedRatio": 0.032
+          }
+        }
+      },
+      "1308205": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1308206": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.08
+          }
+        }
+      },
+      "1308207": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1308208": {
+        "1": {
+          "props": {
+            "ThunderAddedRatio": 0.048
+          }
+        }
+      },
+      "1308209": {
+        "1": {
+          "props": {
+            "CriticalDamageBase": 0.107
+          }
+        }
+      },
+      "1308210": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.08
+          }
+        }
+      },
+      "1005201": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1005202": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.04
+          }
+        }
+      },
+      "1005203": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.04
+          }
+        }
+      },
+      "1005204": {
+        "1": {
+          "props": {
+            "HPAddedRatio": 0.04
+          }
+        }
+      },
+      "1005205": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1005206": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.06
+          }
+        }
+      },
+      "1005207": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.06
+          }
+        }
+      },
+      "1005208": {
+        "1": {
+          "props": {
+            "HPAddedRatio": 0.06
+          }
+        }
+      },
+      "1005209": {
+        "1": {
+          "props": {
+            "StatusProbabilityBase": 0.08
+          }
+        }
+      },
+      "1005210": {
+        "1": {
+          "props": {
+            "AttackAddedRatio": 0.08
+          }
+        }
+      },
+      "1506201": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1506202": {
+        "1": {
+          "props": {
+            "SpeedDelta": 2
+          }
+        }
+      },
+      "1506203": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1506204": {
+        "1": {
+          "props": {
+            "ElationDamageAddedRatioBase": 0.04
+          }
+        }
+      },
+      "1506205": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1506206": {
+        "1": {
+          "props": {
+            "SpeedDelta": 3
+          }
+        }
+      },
+      "1506207": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1506208": {
+        "1": {
+          "props": {
+            "ElationDamageAddedRatioBase": 0.06
+          }
+        }
+      },
+      "1506209": {
+        "1": {
+          "props": {
+            "SpeedDelta": 4
+          }
+        }
+      },
+      "1506210": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.053
+          }
+        }
+      },
+      "1014201": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.032
+          }
+        }
+      },
+      "1014202": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.026999999
+          }
+        }
+      },
+      "1014203": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.032
+          }
+        }
+      },
+      "1014204": {
+        "1": {
+          "props": {
+            "HPAddedRatio": 0.04
+          }
+        }
+      },
+      "1014205": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.048
+          }
+        }
+      },
+      "1014206": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.04
+          }
+        }
+      },
+      "1014207": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.048
+          }
+        }
+      },
+      "1014208": {
+        "1": {
+          "props": {
+            "HPAddedRatio": 0.06
+          }
+        }
+      },
+      "1014209": {
+        "1": {
+          "props": {
+            "CriticalChanceBase": 0.053
+          }
+        }
+      },
+      "1014210": {
+        "1": {
+          "props": {
+            "WindAddedRatio": 0.064
+          }
+        }
+      }
+    }
+  }
+}

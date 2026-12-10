@@ -10,10 +10,15 @@ from hoyo.errors import AssetError, AssetUpdateError, TransportError
 
 async def test_atomic_snapshot_roundtrip_and_failed_update_preserves_old(tmp_path, load_fixture):
     tables = load_fixture("assets")["tables"]
+    sources = load_fixture("official_asset_sources")["sources"]
     transport = HttpClient(max_retries=0)
 
     async def response(url, *, endpoint, **kwargs):
-        return {"sha": "a" * 40} if endpoint == "revision" else copy.deepcopy(tables[endpoint])
+        return (
+            {"sha": "a" * 40}
+            if endpoint == "revision"
+            else copy.deepcopy(sources.get(endpoint, tables.get(endpoint)))
+        )
 
     transport.get_json = AsyncMock(side_effect=response)
     store = AssetStore(tmp_path)

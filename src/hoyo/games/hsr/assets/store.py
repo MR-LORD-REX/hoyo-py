@@ -6,6 +6,7 @@ import asyncio
 import copy
 import hashlib
 import json
+import math
 import os
 import uuid
 from datetime import UTC, datetime
@@ -22,16 +23,14 @@ from ....core.http import HttpClient
 from ....core.locale import Language
 from ....core.models import IconSources, Model
 
-_PIZZA = "pizza-studio/EnkaDBGenerator"
 _ENKA = "EnkaNetwork/API-docs"
 _MAPS = "seriaati/enka-py-assets"
-_PREFIX = "Sources/EnkaDBFiles/Resources/Specimen/HSR/"
 SOURCES: dict[str, tuple[str, str, str]] = {
-    "characters": (_PIZZA, "main", _PREFIX + "honker_characters.json"),
-    "light_cone": (_PIZZA, "main", _PREFIX + "honker_weps.json"),
-    "relic": (_PIZZA, "main", _PREFIX + "honker_relics.json"),
-    "promotions": (_PIZZA, "main", _PREFIX + "honker_meta.json"),
-    "avatars": (_PIZZA, "main", _PREFIX + "honker_avatars.json"),
+    "characters": (_ENKA, "master", "store/hsr/avatars.json"),
+    "light_cone": (_ENKA, "master", "store/hsr/weapons.json"),
+    "relic": (_ENKA, "master", "store/hsr/relics.json"),
+    "promotions": (_ENKA, "master", "store/hsr/affixes.json"),
+    "avatars": (_ENKA, "master", "store/hsr/pfps.json"),
     "eidolons": (_ENKA, "master", "store/hsr/ranks.json"),
     "skill": (_MAPS, "main", "data/hsr/skill.json"),
     "skill_tree": (_MAPS, "main", "data/hsr/skill_tree.json"),
@@ -39,6 +38,158 @@ SOURCES: dict[str, tuple[str, str, str]] = {
     "text_map": (_MAPS, "main", "data/hsr/hsr.json"),
     "relic_set": (_MAPS, "main", "data/hsr/relic_set.json"),
 }
+_EXTRA_SOURCES = {"_tree": (_ENKA, "master", "store/hsr/tree.json")}
+_NORMALIZATION_VERSION = 1
+
+
+def _mapping(value: Any) -> dict[str, Any]:
+    if not isinstance(value, dict) or not value:
+        raise ValueError("Missing or invalid official metadata mapping")
+    return value
+
+
+def _number(value: Any, *, nonnegative: bool = False) -> None:
+    try:
+        valid = (
+            isinstance(value, (int, float))
+            and not isinstance(value, bool)
+            and math.isfinite(value)
+            and (not nonnegative or value >= 0)
+        )
+    except OverflowError:
+        valid = False
+    if not valid:
+        raise ValueError("Invalid numeric metadata coefficient")
+
+
+def _numeric_fields(value: Any, fields: tuple[str, ...]) -> dict[str, Any]:
+    entry = _mapping(value)
+    for field in fields:
+        _number(entry[field], nonnegative=True)
+    return entry
+
+
+def _promotion_phases(value: Any, fields: tuple[str, ...]) -> dict[str, Any]:
+    phases = _mapping(value)
+    for entry in phases.values():
+        _numeric_fields(entry, fields)
+    return phases
+
+
+def _affix_groups(value: Any, fields: tuple[str, ...]) -> dict[str, Any]:
+    groups = _mapping(value)
+    for entries in groups.values():
+        for entry in _mapping(entries).values():
+            _numeric_fields(entry, fields)
+    return groups
+
+
+def _skill_properties(value: Any) -> dict[str, Any]:
+    levels = _mapping(value)
+    for entry in levels.values():
+        props = _mapping(entry)["props"]
+        if not isinstance(props, dict):
+            raise ValueError("Invalid metadata property mapping")
+        for coefficient in props.values():
+            _number(coefficient)
+    return levels
+
+
+def _relative_icons(entry: Any, fields: tuple[str, ...]) -> dict[str, Any]:
+    row = dict(_mapping(entry))
+    for field in fields:
+        path = row[field]
+        if not isinstance(path, str) or not path:
+            raise ValueError("Missing or invalid official image path")
+        row[field] = path.removeprefix("/ui/hsr/")
+    return row
+
+
+def _normalize_downloads(downloads: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Adapt modern official source schemas to the eleven existing table names.
+
+    Supplemental text/skill metadata stays separate: official icon/category files
+    do not contain descriptions, parameters, skill variants or property icons.
+    """
+    tables = copy.deepcopy(downloads)
+    tree = {
+        identifier: _skill_properties(levels)
+        for identifier, levels in _mapping(tables.pop("_tree")).items()
+    }
+    characters = _mapping(tables["characters"])
+    equipment = _mapping(tables["light_cone"])
+    relics = _mapping(tables["relic"])
+    affixes = _mapping(tables["promotions"])
+    equipment_promotions: dict[str, Any] = {}
+    for identifier, entry in equipment.items():
+        phases = _promotion_phases(
+            _mapping(entry)["Promotion"],
+            ("BaseHP", "BaseHPAdd", "BaseAttack", "BaseAttackAdd", "BaseDefence", "BaseDefenceAdd"),
+        )
+        equipment_promotions[identifier] = {
+            phase: {
+                "BaseHP": _mapping(values)["BaseHP"],
+                "HPAdd": values["BaseHPAdd"],
+                "BaseAttack": values["BaseAttack"],
+                "AttackAdd": values["BaseAttackAdd"],
+                "BaseDefence": values["BaseDefence"],
+                "DefenceAdd": values["BaseDefenceAdd"],
+            }
+            for phase, values in phases.items()
+        }
+    tables["promotions"] = {
+        "avatar": {
+            identifier: _promotion_phases(
+                _mapping(entry)["Promotion"],
+                (
+                    "HPBase",
+                    "HPAdd",
+                    "AttackBase",
+                    "AttackAdd",
+                    "DefenceBase",
+                    "DefenceAdd",
+                    "SpeedBase",
+                    "CriticalChance",
+                    "CriticalDamage",
+                ),
+            )
+            for identifier, entry in characters.items()
+        },
+        "equipment": equipment_promotions,
+        "equipmentSkill": {
+            identifier: _skill_properties(_mapping(entry)["EquipmentSkill"])
+            for identifier, entry in equipment.items()
+        },
+        "relic": {
+            "mainAffix": _affix_groups(affixes["MainAffix"], ("BaseValue", "LevelAdd")),
+            "subAffix": _affix_groups(affixes["SubAffix"], ("BaseValue", "StepValue")),
+            "setSkill": {
+                identifier: _skill_properties(_mapping(entry)["SetSkills"])
+                for identifier, entry in _mapping(relics["Sets"]).items()
+            },
+        },
+        "tree": tree,
+    }
+    tables["characters"] = {
+        identifier: _relative_icons(
+            entry,
+            ("AvatarSideIconPath", "ActionAvatarHeadIconPath", "AvatarCutinFrontImgPath"),
+        )
+        for identifier, entry in characters.items()
+    }
+    tables["light_cone"] = {
+        identifier: _relative_icons(entry, ("ImagePath",))
+        for identifier, entry in equipment.items()
+    }
+    tables["relic"] = {
+        identifier: _relative_icons(entry, ("Icon",))
+        for identifier, entry in _mapping(relics["Items"]).items()
+    }
+    tables["avatars"] = {
+        identifier: _relative_icons(entry, ("Icon",))
+        for identifier, entry in _mapping(tables["avatars"]).items()
+    }
+    return tables
 
 
 class AssetUpdateResult(Model):
@@ -302,9 +453,10 @@ class AssetStore:
         started = perf_counter()
         http.event("assets.update.start", "assets")
         try:
+            source_files = {**SOURCES, **_EXTRA_SOURCES}
             revisions: dict[str, str] = {}
             for repository, branch in sorted(
-                {(repo, branch) for repo, branch, _ in SOURCES.values()}
+                {(repo, branch) for repo, branch, _ in source_files.values()}
             ):
                 result = await http.get_json(
                     f"https://api.github.com/repos/{repository}/commits/{branch}",
@@ -326,14 +478,29 @@ class AssetStore:
                     raise ValueError("Empty asset table")
                 return name, data
 
-            tables = dict(
-                await asyncio.gather(*(download(name, source) for name, source in SOURCES.items()))
+            downloaded = dict(
+                await asyncio.gather(
+                    *(download(name, source) for name, source in source_files.items())
+                )
             )
+            tables = _normalize_downloads(downloaded)
+            sources = {
+                name: {"repository": repository, "path": relative}
+                for name, (repository, _, relative) in source_files.items()
+            }
             updated = datetime.now(UTC)
             package: dict[str, Any] = {
-                "schema_version": 1,
-                "version": _digest(revisions)[:16],
+                "schema_version": 2,
+                "normalization_version": _NORMALIZATION_VERSION,
+                "version": _digest(
+                    {
+                        "revisions": revisions,
+                        "sources": sources,
+                        "normalization_version": _NORMALIZATION_VERSION,
+                    }
+                )[:16],
                 "revisions": revisions,
+                "sources": sources,
                 "updated_at": updated.isoformat(),
                 "tables": tables,
                 "checksums": {name: _digest(table) for name, table in tables.items()},
@@ -368,8 +535,13 @@ class AssetStore:
 
     @staticmethod
     def _validate(package: dict[str, Any]) -> None:
-        if package["schema_version"] != 1 or not isinstance(package["version"], str):
+        if package["schema_version"] not in {1, 2} or not isinstance(package["version"], str):
             raise ValueError("Unsupported snapshot schema")
+        if package["schema_version"] == 2 and (
+            package["normalization_version"] != _NORMALIZATION_VERSION
+            or not isinstance(package["sources"], dict)
+        ):
+            raise ValueError("Unsupported metadata normalization")
         for name in SOURCES:
             table = package["tables"][name]
             if (

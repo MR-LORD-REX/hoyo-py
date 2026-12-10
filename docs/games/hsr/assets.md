@@ -4,10 +4,11 @@
 
 `AssetStore` loads lazily. Enka player fetches and detailed HoYoLAB builds with
 equipped light cones or characters at ascension breakpoints load a cached
-snapshot or download eleven metadata JSON tables. Updates resolve source repositories
-to commit SHAs, download those revisions, check structure/coverage and write
-checksums. One snapshot file is committed with an atomic replace. A failed
-update leaves the previous snapshot intact.
+snapshot or download twelve source JSON files and normalize them into eleven
+metadata tables. Updates resolve source repositories to commit SHAs, download
+those revisions, check structure/coverage and write checksums. One snapshot file
+is committed with an atomic replace. A failed update leaves the previous snapshot
+intact.
 
 ```python
 from hoyo import AssetStore, Hoyo
@@ -33,7 +34,41 @@ guidance. There is no silent provider fallback.
 For deterministic offline work, inject `AssetStore.from_tables(...)` or
 explicitly load an existing eleven-file directory with
 `AssetStore.from_directory(...)`. The updater's source declarations are in
-`hoyo.games.hsr.assets.store.SOURCES`. Snapshots retain source revisions.
+`hoyo.games.hsr.assets.store.SOURCES`; the promotion adapter also loads official
+`tree.json`. New snapshots retain source repositories, file paths, commit
+revisions and the normalization version. Their content version includes those
+inputs. Existing schema-one snapshots and normalized eleven-file directories
+continue to load without rewriting or downloading. An explicit refresh writes a
+schema-two snapshot after the complete update succeeds.
+
+### Official and supplemental metadata
+
+The core data comes from [Enka's official HSR store](https://github.com/EnkaNetwork/API-docs/tree/master/store/hsr):
+
+- `avatars.json` supplies characters, promotion growth, skin artwork and the
+  normal/enhanced skill-tree layouts. Profile pictures come from `pfps.json`.
+- `weapons.json` supplies light cones, promotion growth and static cone bonuses.
+  The adapter maps `BaseHPAdd`, `BaseAttackAdd` and `BaseDefenceAdd` to the existing
+  internal growth field names.
+- `relics.json` supplies item/set IDs and static set bonuses. `affixes.json`
+  supplies main/sub-affix coefficients; `tree.json` supplies stat-trace bonuses.
+- `ranks.json` supplies standard eidolon artwork and trace-level additions.
+
+The normalized table names stay `characters`, `light_cone`, `relic`, `promotions`,
+`avatars` and `eidolons`. Official paths beginning with `/ui/hsr/` are normalized
+for existing image helpers. Character `SkillTree` and `Skins` metadata remain
+available in the character table.
+
+Five tables remain sourced from
+[enka-py-assets](https://github.com/seriaati/enka-py-assets): `skill`, `skill_tree`,
+`property_config`, `text_map` and `relic_set`. These supply localized descriptions,
+skill variants, trace anchors/maxima, property artwork and set artwork. Official
+`skills.json` contains icons/categories, while official `hsr.json` contains a
+smaller set of names and stat labels; neither provides the full supplemental
+description metadata. Missing entries still follow the configured asset policy;
+updates do not substitute a different dataset automatically. Skill description
+templates may retain unresolved parameter tokens when level-specific parameter
+values are unavailable.
 
 Owner HoYoLAB builds retain native character names, displayed stats and URLs.
 Their isolated light-cone HP/ATK/DEF, cone path and boundary ascension matching
