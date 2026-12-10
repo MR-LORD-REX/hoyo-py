@@ -124,7 +124,7 @@ before selecting artwork.
 
 Both providers expose `character.equipped_relic_sets` for cavern sets and
 `character.equipped_planar_sets` for planar sets. Each `EquippedRelicSet` contains
-`set_id`, localized `name`, set `icon` and `relic_count`. Cavern counts are active
+`set_id`, localized `name` and `relic_count`. Cavern counts are active
 piece thresholds: two or three equipped pieces produce `2`, four or more produce
 `4`. Two different two-piece cavern sets remain two entries.
 
@@ -138,7 +138,9 @@ needs their actual counts.
 
 Metadata lookup uses item ID, set ID and localization hash. Required missing
 metadata fails in strict mode; best effort keeps known IDs/thresholds and leaves
-unavailable names or artwork `None`, with issues and missing-field paths.
+unavailable names `None`, with issues and missing-field paths. Set summaries omit
+artwork because the supplied set-icon paths are unavailable upstream. Relic item
+artwork remains on the original equipped items.
 
 Relic substats expose `stat.roll_count`: HoYoLAB supplies `times`, and Enka
 supplies `cnt` joined to the stat through affix property metadata. These counts

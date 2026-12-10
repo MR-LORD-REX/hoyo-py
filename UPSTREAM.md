@@ -69,3 +69,7 @@ Equipped set summaries separate cavern relics from planar ornaments by their
 reported slot types. Matching planar sphere/rope pairs populate
 `equipped_planar_sets` with a two-piece count and are excluded from
 `equipped_relic_sets`. Single planar pieces do not produce a summary entry.
+Both set-summary collections omit artwork: supplemental set-icon paths are not
+served by the upstream CDN. This does not remove individual relic item images.
+Round-avatar builders use the modern `AvatarRoundIcon/Avatar/` directory.
+Unserved trace artwork remains provider data rather than an invented fallback.

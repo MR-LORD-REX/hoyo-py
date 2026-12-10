@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import json
 from decimal import Decimal
 
 import pytest
@@ -207,8 +208,10 @@ def test_display_and_set_helpers_preserve_every_native_numeric_observation(
     assert set(planar_groups) == {325}
     assert (groups[129].name, groups[129].relic_count) == ("Ever-Glorious Magical Girl", 4)
     assert (planar_groups[325].name, planar_groups[325].relic_count) == ("Punklorde Stage Zero", 2)
-    assert all(group.icon for group in groups.values())
-    assert all(group.icon for group in planar_groups.values())
+    assert all(
+        set(group.model_dump()) == {"set_id", "name", "relic_count"}
+        for group in [*groups.values(), *planar_groups.values()]
+    )
     assert character.icons["avatar"] == character.icons["round"]
     assert character.icons["portrait"] == character.icons["gacha"]
     assert character.icons["round"].preferred_url == source["icon"]
@@ -221,6 +224,10 @@ def test_display_and_set_helpers_preserve_every_native_numeric_observation(
     assert {"max_level", "highest_dmg_bonus_stat"} <= serialized.keys()
     assert {"main_stat", "sub_stats"} <= serialized["relics"][0].keys()
     assert {"is_percentage", "formatted_value"} <= serialized["stats"]["Speed"].keys()
+    assert all(
+        set(group) == {"set_id", "name", "relic_count"}
+        for group in serialized["equipped_relic_sets"] + serialized["equipped_planar_sets"]
+    )
     restored = OwnedCharacters.model_validate_json(result.model_dump_json())
     assert restored.characters[0].equipped_relic_sets == character.equipped_relic_sets
     assert restored.characters[0].equipped_planar_sets == character.equipped_planar_sets
@@ -270,6 +277,36 @@ def test_both_provider_parsers_serialize_cavern_and_planar_sets_separately(
     serialized = character.model_dump(mode="json")
     assert [group["set_id"] for group in serialized["equipped_relic_sets"]] == [129]
     assert [group["set_id"] for group in serialized["equipped_planar_sets"]] == [325]
+    assert all(
+        set(group) == {"set_id", "name", "relic_count"}
+        for group in serialized["equipped_relic_sets"] + serialized["equipped_planar_sets"]
+    )
     restored = type(result).model_validate_json(result.model_dump_json())
     assert restored.characters[0].equipped_relic_sets == character.equipped_relic_sets
     assert restored.characters[0].equipped_planar_sets == character.equipped_planar_sets
+
+
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+def test_old_serialized_group_icons_cannot_reappear_in_either_collection(
+    load_fixture, asset_store, provider
+):
+    if provider == "hoyolab":
+        result = parse_native(native_payload(load_fixture), asset_store)
+    else:
+        result = parse_enka_characters(public_payload(load_fixture), Language.ENGLISH, asset_store)
+    payload = result.model_dump(mode="json")
+    original = result.characters[0]
+    for collection in ("equipped_relic_sets", "equipped_planar_sets"):
+        for group in payload["characters"][0][collection]:
+            group["icon"] = "https://example.invalid/legacy-set-icon.png"
+    restored = type(result).model_validate_json(json.dumps(payload))
+    character = restored.characters[0]
+    for collection in ("equipped_relic_sets", "equipped_planar_sets"):
+        assert getattr(character, collection) == getattr(original, collection)
+        for group in getattr(character, collection):
+            assert set(group.model_dump()) == {"set_id", "name", "relic_count"}
+            assert "icon" not in group.model_extra and not hasattr(group, "icon")
+    # Removing set-summary artwork must not remove any other artwork contract.
+    assert character.icon == original.icon
+    assert character.icons == original.icons
+    assert character.relics[0].icon == original.relics[0].icon

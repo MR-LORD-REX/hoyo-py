@@ -63,15 +63,6 @@ def _name(
     return value
 
 
-def _icon(assets: AssetStore | None, row: dict[str, Any], identifier: int) -> str:
-    value = row.get("icon")
-    if not isinstance(value, str) or not value:
-        raise _missing(assets, "relic_set.icon", identifier)
-    if value.startswith(("https://", "http://")):
-        return value
-    return "https://enka.network/ui/hsr/" + value.removeprefix("/ui/hsr/").lstrip("/")
-
-
 def resolve_native_relic_sets(
     character: Character,
     assets: AssetStore | None,
@@ -114,8 +105,8 @@ def build_equipped_relic_sets(
 
     Slots identify the category before grouping by set ID. Cavern groups use
     two/four-piece tiers; planar groups require a matching sphere and rope and
-    always use two. Unknown IDs and single pieces are omitted. Names/icons may
-    remain unavailable under BEST_EFFORT. Return the cavern summary collection.
+    always use two. Unknown IDs and single pieces are omitted. Names may remain
+    unavailable under BEST_EFFORT. Return the cavern summary collection.
     """
     planar_slots = {RelicType.PLANAR_SPHERE, RelicType.LINK_ROPE}
     grouped: dict[tuple[bool, int], list[Relic]] = defaultdict(list)
@@ -132,30 +123,17 @@ def build_equipped_relic_sets(
         collection = "equipped_planar_sets" if planar else "equipped_relic_sets"
         path = f"{collection}.{identifier}"
         name = next((relic.set_name for relic in relics if relic.set_name), None)
-        icon = None
-        row = None
         try:
             row = _entry(assets, "relic_set", identifier)
+            name = _name(assets, row, identifier, language)
         except MissingAssetError as error:
-            paths = [path + ".icon"]
             if name is None:
-                paths.append(path + ".name")
-            _report(character, policy, error, *paths)
-        else:
-            try:
-                name = _name(assets, row, identifier, language)
-            except MissingAssetError as error:
                 _report(character, policy, error, path + ".name")
-            try:
-                icon = _icon(assets, row, identifier)
-            except MissingAssetError as error:
-                _report(character, policy, error, path + ".icon")
         target = planar_result if planar else result
         target.append(
             EquippedRelicSet(
                 set_id=identifier,
                 name=name,
-                icon=icon,
                 relic_count=2 if planar or len(relics) < 4 else 4,
             )
         )

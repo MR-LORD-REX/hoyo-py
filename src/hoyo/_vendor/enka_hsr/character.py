@@ -385,8 +385,14 @@ class EquippedRelicSet(Model):
 
     set_id: int
     name: str | None
-    icon: str | None
     relic_count: Literal[2, 4]
+
+    @model_validator(mode="before")
+    @classmethod
+    def _discard_legacy_icon(cls, value: Any) -> Any:
+        if isinstance(value, dict):
+            return {key: item for key, item in value.items() if key != "icon"}
+        return value
 
 
 class PreferredStats(Model):

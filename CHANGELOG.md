@@ -16,13 +16,17 @@ Release changes are listed here and linked from each GitHub release.
 - HoYoLAB effective trace levels are preserved without a second rank boost;
   unambiguous native stage names/descriptions and trained caps are exposed.
 - Unreported assist flags and empty native servant placeholders remain `None`.
+- Equipped cavern/planar set summaries omit unavailable upstream set artwork
+  instead of serializing broken icon URLs.
+- Round-avatar URLs use the official `AvatarRoundIcon/Avatar/` directory,
+  including Pearl and Aeon Aha.
 
 ### Added
 
 - Precise Enka HP/ATK/DEF/SPD base and added stat components.
 - Validated recovery of missing Enka relic properties from complete affix
   metadata, with derived provenance and explicit incomplete-data handling.
-- Shared equipped set IDs, localized names/artwork and two/four-piece threshold
+- Shared equipped set IDs, localized names and two/four-piece threshold
   projections for HoYoLAB and Enka.
 - Separate `equipped_planar_sets` summaries for matching planar sphere/rope
   pairs; `equipped_relic_sets` now contains only cavern set groups.
@@ -50,6 +54,8 @@ Release changes are listed here and linked from each GitHub release.
   intentionally differ from the captured website's overwrite behavior.
 - Stable semantic skill roles and removal of existing provider fields remain
   deferred. Current raw/category/stage metadata and legacy aliases are retained.
+- Missing Enka trace artwork for character 1511 remains an upstream issue; the
+  library preserves the supplied trace URLs.
 
 ## 0.1.0b1 - 2026-12-09
 

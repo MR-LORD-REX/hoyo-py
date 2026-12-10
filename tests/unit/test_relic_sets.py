@@ -7,7 +7,7 @@ import pytest
 from hoyo import AssetPolicy, AssetStore, Language, StatType
 from hoyo.errors import MissingAssetError
 from hoyo.games.hsr.enums import RelicType
-from hoyo.games.hsr.models.character import Character, Relic, Stat
+from hoyo.games.hsr.models.character import Character, EquippedRelicSet, Relic, Stat
 from hoyo.games.hsr.parsers.relic_sets import build_equipped_relic_sets, resolve_native_relic_sets
 
 
@@ -75,7 +75,7 @@ def test_equipped_piece_tiers_preserve_native_values(count, tier):
     else:
         group = character.equipped_relic_sets[0]
         assert (group.set_id, group.name, group.relic_count) == (101, "Set 101", tier)
-        assert group.icon == "https://enka.network/ui/hsr/SpriteOutput/ItemIcon/101.png"
+        assert set(group.model_dump()) == {"set_id", "name", "relic_count"}
     assert [
         (relic.stats, relic.reported_roll_counts, relic.name, relic.icon)
         for relic in character.relics
@@ -162,25 +162,29 @@ def test_missing_name_keeps_known_identity_and_group_tier_with_none_name():
     assert all(relic.set_id == 101 and relic.set_name is None for relic in character.relics)
     group = character.equipped_relic_sets[0]
     assert group.set_id == 101 and group.name is None and group.relic_count == 2
-    assert group.icon is not None
+    assert set(group.model_dump()) == {"set_id", "name", "relic_count"}
     assert "equipped_relic_sets.101.name" in character.missing_fields
 
 
-def test_missing_icon_reports_once_and_keeps_available_group_fields():
-    character, assets = set_case([(101, 2)])
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+@pytest.mark.parametrize("policy", [AssetPolicy.STRICT, AssetPolicy.BEST_EFFORT])
+def test_missing_icon_metadata_is_not_an_error_for_either_group_collection(provider, policy):
+    character, assets = set_case([(101, 2), (301, 2)], provider=provider)
     del assets.lookup("relic_set", 101)["icon"]
-    resolve_native_relic_sets(character, assets, Language.ENGLISH)
-    with pytest.raises(MissingAssetError) as error:
-        build_equipped_relic_sets(character, assets, Language.ENGLISH)
-    assert error.value.table == "relic_set.icon"
+    del assets.lookup("relic_set", 301)["icon"]
+    if provider == "hoyolab":
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
     for _ in range(2):
-        build_equipped_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+        build_equipped_relic_sets(character, assets, Language.ENGLISH, policy)
     group = character.equipped_relic_sets[0]
-    assert group.icon is None and group.name == "Set 101" and group.relic_count == 2
-    assert character.missing_fields.count("equipped_relic_sets.101.icon") == 1
-    assert len(character.issues) == 1
+    assert (group.set_id, group.name, group.relic_count) == (101, "Set 101", 2)
+    planar = character.equipped_planar_sets[0]
+    assert (planar.set_id, planar.name, planar.relic_count) == (301, "Set 301", 2)
+    assert set(group.model_dump()) == set(planar.model_dump()) == {"set_id", "name", "relic_count"}
+    assert not character.issues and not character.missing_fields
     restored = Character.model_validate_json(character.model_dump_json())
-    assert restored.equipped_relic_sets[0].icon is None
+    assert restored.equipped_relic_sets == character.equipped_relic_sets
+    assert restored.equipped_planar_sets == character.equipped_planar_sets
 
 
 def test_unloaded_metadata_never_fabricates_native_set_identity():
@@ -194,16 +198,19 @@ def test_unloaded_metadata_never_fabricates_native_set_identity():
     assert character.issues
 
 
-def test_resolved_enka_identity_survives_partial_group_artwork_metadata():
-    character, _ = set_case([(101, 2), (301, 2)], provider="enka")
-    build_equipped_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+@pytest.mark.parametrize("policy", [AssetPolicy.STRICT, AssetPolicy.BEST_EFFORT])
+def test_known_identity_and_names_need_no_further_group_metadata(provider, policy):
+    character, assets = set_case([(101, 2), (301, 2)], provider=provider)
+    if provider == "hoyolab":
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, None, Language.ENGLISH, policy)
     group = character.equipped_relic_sets[0]
     assert group.set_id == 101 and group.name == "Set 101" and group.relic_count == 2
-    assert group.icon is None and character.issues
     planar = character.equipped_planar_sets[0]
     assert planar.set_id == 301 and planar.name == "Set 301" and planar.relic_count == 2
-    assert planar.icon is None
-    assert "equipped_planar_sets.301.icon" in character.missing_fields
+    assert set(group.model_dump()) == set(planar.model_dump()) == {"set_id", "name", "relic_count"}
+    assert not character.issues and not character.missing_fields
 
 
 def test_captured_native_item_ids_resolve_to_known_localized_sets(load_fixture, asset_store):
@@ -309,14 +316,51 @@ def test_rebuilding_after_planar_pair_becomes_invalid_clears_previous_projection
     assert character.equipped_relic_sets == [] and character.equipped_planar_sets == []
 
 
-def test_planar_missing_artwork_diagnostics_use_the_planar_collection():
+def test_planar_unknown_name_diagnostics_use_the_planar_collection():
     character, assets = set_case([(301, 2)])
-    del assets.lookup("relic_set", 301)["icon"]
-    resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    del assets.lookup("text_map", "en")["set-301"]
+    resolve_native_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
     with pytest.raises(MissingAssetError):
         build_equipped_relic_sets(character, assets, Language.ENGLISH)
     build_equipped_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
     assert character.equipped_relic_sets == []
-    assert character.equipped_planar_sets[0].icon is None
-    assert "equipped_planar_sets.301.icon" in character.missing_fields
-    assert "equipped_relic_sets.301.icon" not in character.missing_fields
+    assert character.equipped_planar_sets[0].name is None
+    assert "equipped_planar_sets.301.name" in character.missing_fields
+    assert "equipped_relic_sets.301.name" not in character.missing_fields
+
+
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+@pytest.mark.parametrize("identifier", [101, 301])
+def test_unknown_group_name_without_metadata_is_strict_or_explicitly_partial(provider, identifier):
+    character, assets = set_case([(identifier, 2)], provider=provider)
+    if provider == "hoyolab":
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    for relic in character.relics:
+        relic.set_name = None
+    with pytest.raises(MissingAssetError):
+        build_equipped_relic_sets(character, None, Language.ENGLISH)
+    build_equipped_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    collection = "equipped_planar_sets" if identifier == 301 else "equipped_relic_sets"
+    group = getattr(character, collection)[0]
+    assert group.set_id == identifier and group.name is None and group.relic_count == 2
+    assert set(group.model_dump()) == {"set_id", "name", "relic_count"}
+    assert f"{collection}.{identifier}.name" in character.missing_fields
+    assert character.issues
+
+
+def test_legacy_icon_is_discarded_without_dropping_other_unknown_inputs():
+    payload = {
+        "set_id": 301,
+        "name": "Legacy planar fixture",
+        "relic_count": 2,
+        "icon": "https://example.invalid/legacy-set-icon.png",
+        "future_metadata": {"value": 1},
+    }
+    original = copy.deepcopy(payload)
+    group = EquippedRelicSet.model_validate(payload)
+    assert "icon" not in group.model_dump() and "icon" not in group.model_extra
+    assert not hasattr(group, "icon")
+    assert group.model_extra["future_metadata"] == {"value": 1}
+    assert payload == original
+    restored = EquippedRelicSet.model_validate_json(group.model_dump_json())
+    assert restored == group and "icon" not in restored.model_dump()

@@ -22,6 +22,16 @@ NATIVE_CARD = (
 )
 
 
+@pytest.mark.parametrize("character_id", [1001, 1503, 1511, 8009])
+def test_round_builder_uses_the_official_avatar_directory(character_id):
+    icon = CharacterIcon(character_id=character_id)
+    expected = f"https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/{character_id}.png"
+    assert icon.round == expected
+    assert icon.model_dump()["round"] == expected
+    for provider in ("hoyolab", "enka"):
+        assert build_character_images(character_id, provider)["round"].preferred_url == expected
+
+
 @pytest.mark.parametrize("provider", ["hoyolab", "enka"])
 def test_observed_urls_and_source_preference_survive_aliasing(provider):
     images = build_character_images(

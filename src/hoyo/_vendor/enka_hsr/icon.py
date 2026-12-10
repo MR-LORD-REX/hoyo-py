@@ -21,9 +21,9 @@ class CharacterIcon(BaseModel):
     def round(self) -> str:
         """Character icon in round shape.
 
-        e.g. https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/1001.png
+        e.g. https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/1001.png
         """
-        return f"https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/{self.character_id}.png"
+        return f"https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Avatar/{self.character_id}.png"
 
     @computed_field
     @property
