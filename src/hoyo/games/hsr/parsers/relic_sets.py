@@ -9,6 +9,7 @@ from ....core.errors import MissingAssetError
 from ....core.locale import Language
 from ....core.models import AssetPolicy, Issue
 from ..assets.store import AssetStore
+from ..enums import RelicType
 from ..models.character import Character, EquippedRelicSet, Relic
 
 
@@ -109,21 +110,27 @@ def build_equipped_relic_sets(
     language: Language,
     policy: AssetPolicy = AssetPolicy.STRICT,
 ) -> list[EquippedRelicSet]:
-    """Group resolved IDs into two/four-piece tiers shared by both providers.
+    """Populate separate cavern and planar summaries for both providers.
 
-    Unknown IDs and single pieces are omitted. Three pieces activate the two-piece
-    tier; planar sets always use that tier. Names/icons can be unavailable under
-    BEST_EFFORT while a known identifier and active tier remain useful.
+    Slots identify the category before grouping by set ID. Cavern groups use
+    two/four-piece tiers; planar groups require a matching sphere and rope and
+    always use two. Unknown IDs and single pieces are omitted. Names/icons may
+    remain unavailable under BEST_EFFORT. Return the cavern summary collection.
     """
-    grouped: dict[int, list[Relic]] = defaultdict(list)
+    planar_slots = {RelicType.PLANAR_SPHERE, RelicType.LINK_ROPE}
+    grouped: dict[tuple[bool, int], list[Relic]] = defaultdict(list)
     for relic in character.relics:
         if relic.set_id is not None and relic.set_id > 0:
-            grouped[relic.set_id].append(relic)
+            grouped[(relic.type in planar_slots, relic.set_id)].append(relic)
     result: list[EquippedRelicSet] = []
-    for identifier, relics in sorted(grouped.items()):
+    planar_result: list[EquippedRelicSet] = []
+    for (planar, identifier), relics in sorted(grouped.items()):
         if len(relics) < 2:
             continue
-        path = f"equipped_relic_sets.{identifier}"
+        if planar and {relic.type for relic in relics} != planar_slots:
+            continue
+        collection = "equipped_planar_sets" if planar else "equipped_relic_sets"
+        path = f"{collection}.{identifier}"
         name = next((relic.set_name for relic in relics if relic.set_name), None)
         icon = None
         row = None
@@ -143,10 +150,8 @@ def build_equipped_relic_sets(
                 icon = _icon(assets, row, identifier)
             except MissingAssetError as error:
                 _report(character, policy, error, path + ".icon")
-        planar = all(int(relic.type) in {5, 6} for relic in relics)
-        if row is not None and isinstance(row.get("is_planar"), bool):
-            planar = row["is_planar"]
-        result.append(
+        target = planar_result if planar else result
+        target.append(
             EquippedRelicSet(
                 set_id=identifier,
                 name=name,
@@ -155,4 +160,5 @@ def build_equipped_relic_sets(
             )
         )
     character.equipped_relic_sets = result
+    character.equipped_planar_sets = planar_result
     return result

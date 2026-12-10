@@ -24,6 +24,8 @@ Release changes are listed here and linked from each GitHub release.
   metadata, with derived provenance and explicit incomplete-data handling.
 - Shared equipped set IDs, localized names/artwork and two/four-piece threshold
   projections for HoYoLAB and Enka.
+- Separate `equipped_planar_sets` summaries for matching planar sphere/rope
+  pairs; `equipped_relic_sets` now contains only cavern set groups.
 - Reported substat roll counts, runtime upgrade counts and native recommended/
   custom preference lists with explicit unknown totals.
 - Native additional eidolons in the shared `affinitive_eidolons` list, retaining

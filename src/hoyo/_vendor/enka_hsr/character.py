@@ -415,6 +415,8 @@ class Character(Model):
         traces: Character trace and skill-tree entries.
         light_cone: Equipped light cone, or None when the character has no cone.
         relics: Equipped relics and their reported stats.
+        equipped_relic_sets: Active two/four-piece cavern relic set summaries.
+        equipped_planar_sets: Active matching sphere/rope planar set summaries.
         eidolons: Standard eidolon entries with unlock state.
         eidolons_unlocked: Number of standard eidolon ranks unlocked.
         affinitive_eidolons: Additional eidolon entries supplied by the provider.
@@ -456,6 +458,7 @@ class Character(Model):
     light_cone: LightCone | None = Field(None, alias="equipment")
     relics: list[Relic] = Field(alias="relicList", default_factory=list)
     equipped_relic_sets: list[EquippedRelicSet] = Field(default_factory=list)
+    equipped_planar_sets: list[EquippedRelicSet] = Field(default_factory=list)
     preferred_stats: PreferredStats | None = None
     eidolons: list[Eidolon] = Field(default_factory=list)
     eidolons_unlocked: int = Field(0, alias="rank")

@@ -64,3 +64,8 @@ Character round/gacha/card purposes preserve original native URLs and existing
 alternatives, including the legacy Yatta card host; they do not transform image
 canvases or crops. Existing provider fields and aliases remain available, and a
 stable semantic skill-role API is deferred.
+
+Equipped set summaries separate cavern relics from planar ornaments by their
+reported slot types. Matching planar sphere/rope pairs populate
+`equipped_planar_sets` with a two-piece count and are excluded from
+`equipped_relic_sets`. Single planar pieces do not produce a summary entry.

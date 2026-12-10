@@ -122,11 +122,17 @@ before selecting artwork.
 
 ## Equipped sets and roll preferences
 
-`character.equipped_relic_sets` is available for both providers. Each
-`EquippedRelicSet` contains `set_id`, localized `name`, set `icon` and
-`relic_count`. The count is the active piece threshold: two or three equipped
-pieces produce `2`, four or more produce `4`, and planar sets remain `2`.
-Single pieces are omitted. Two different two-piece sets remain two entries.
+Both providers expose `character.equipped_relic_sets` for cavern sets and
+`character.equipped_planar_sets` for planar sets. Each `EquippedRelicSet` contains
+`set_id`, localized `name`, set `icon` and `relic_count`. Cavern counts are active
+piece thresholds: two or three equipped pieces produce `2`, four or more produce
+`4`. Two different two-piece cavern sets remain two entries.
+
+Planar entries require a sphere and rope from the same set, always with
+`relic_count=2`; single pieces and mismatched planar sets are omitted. The
+adapters distinguish categories by relic slot `type`: slots 1–4 are cavern
+pieces, slot 5 is `PLANAR_SPHERE`, and slot 6 is `LINK_ROPE`. Metadata flags do
+not override the equipped slots. Planar entries appear only in the planar list.
 The original equipped items remain in `character.relics` if an application
 needs their actual counts.
 
@@ -200,6 +206,8 @@ for stat in character.display_stats:
     print(stat.name, stat.formatted_value)
 for relic_set in character.equipped_relic_sets:
     print(relic_set.name, relic_set.relic_count)
+for planar_set in character.equipped_planar_sets:
+    print(planar_set.name, planar_set.relic_count)
 ```
 
 ## Enka levels and calculated components

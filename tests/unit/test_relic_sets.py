@@ -6,6 +6,7 @@ import pytest
 
 from hoyo import AssetPolicy, AssetStore, Language, StatType
 from hoyo.errors import MissingAssetError
+from hoyo.games.hsr.enums import RelicType
 from hoyo.games.hsr.models.character import Character, Relic, Stat
 from hoyo.games.hsr.parsers.relic_sets import build_equipped_relic_sets, resolve_native_relic_sets
 
@@ -80,6 +81,7 @@ def test_equipped_piece_tiers_preserve_native_values(count, tier):
         for relic in character.relics
     ] == original
     assert character.stats == final_stats
+    assert character.equipped_planar_sets == []
     assert all(
         relic.main_affix_id is None and relic.sub_affix_list == [] for relic in character.relics
     )
@@ -87,12 +89,17 @@ def test_equipped_piece_tiers_preserve_native_values(count, tier):
     assert not character.issues and not character.missing_fields
 
 
-@pytest.mark.parametrize("count", [2, 3, 4])
-def test_planar_metadata_caps_the_tier_at_two(count):
+@pytest.mark.parametrize("count,active", [(1, False), (2, True), (3, True), (4, True)])
+def test_planar_group_requires_a_sphere_and_rope_and_caps_at_two(count, active):
     character, assets = set_case([(301, count)])
     resolve_native_relic_sets(character, assets, Language.ENGLISH)
     build_equipped_relic_sets(character, assets, Language.ENGLISH)
-    assert character.equipped_relic_sets[0].relic_count == 2
+    assert character.equipped_relic_sets == []
+    if active:
+        assert len(character.equipped_planar_sets) == 1
+        assert character.equipped_planar_sets[0].relic_count == 2
+    else:
+        assert character.equipped_planar_sets == []
 
 
 @pytest.mark.parametrize("provider", ["hoyolab", "enka"])
@@ -102,14 +109,18 @@ def test_distinct_two_piece_sets_stay_separate_and_enka_needs_no_item_lookup(pro
         resolve_native_relic_sets(character, assets, Language.ENGLISH)
     else:
         assets.table("relic").clear()
-    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    returned = build_equipped_relic_sets(character, assets, Language.ENGLISH)
     assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
         (101, 2),
         (102, 2),
-        (301, 2),
     ]
+    assert [(group.set_id, group.relic_count) for group in character.equipped_planar_sets] == [
+        (301, 2)
+    ]
+    assert returned == character.equipped_relic_sets
     restored = Character.model_validate_json(character.model_dump_json())
     assert restored.equipped_relic_sets == character.equipped_relic_sets
+    assert restored.equipped_planar_sets == character.equipped_planar_sets
 
 
 def test_requested_language_controls_item_and_group_set_names():
@@ -173,21 +184,26 @@ def test_missing_icon_reports_once_and_keeps_available_group_fields():
 
 
 def test_unloaded_metadata_never_fabricates_native_set_identity():
-    character, _ = set_case([(101, 2)])
+    character, _ = set_case([(101, 2), (301, 2)])
     with pytest.raises(MissingAssetError):
         resolve_native_relic_sets(character, None, Language.ENGLISH)
     resolve_native_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
     build_equipped_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
     assert all(relic.set_id is None and relic.set_name is None for relic in character.relics)
-    assert character.equipped_relic_sets == [] and character.issues
+    assert character.equipped_relic_sets == [] and character.equipped_planar_sets == []
+    assert character.issues
 
 
 def test_resolved_enka_identity_survives_partial_group_artwork_metadata():
-    character, _ = set_case([(101, 2)], provider="enka")
+    character, _ = set_case([(101, 2), (301, 2)], provider="enka")
     build_equipped_relic_sets(character, None, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
     group = character.equipped_relic_sets[0]
     assert group.set_id == 101 and group.name == "Set 101" and group.relic_count == 2
     assert group.icon is None and character.issues
+    planar = character.equipped_planar_sets[0]
+    assert planar.set_id == 301 and planar.name == "Set 301" and planar.relic_count == 2
+    assert planar.icon is None
+    assert "equipped_planar_sets.301.icon" in character.missing_fields
 
 
 def test_captured_native_item_ids_resolve_to_known_localized_sets(load_fixture, asset_store):
@@ -208,5 +224,99 @@ def test_captured_native_item_ids_resolve_to_known_localized_sets(load_fixture, 
         (group.set_id, group.name, group.relic_count) for group in character.equipped_relic_sets
     ] == [
         (129, "Ever-Glorious Magical Girl", 4),
+    ]
+    assert [
+        (group.set_id, group.name, group.relic_count) for group in character.equipped_planar_sets
+    ] == [
         (325, "Punklorde Stage Zero", 2),
     ]
+
+
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+def test_different_planar_set_ids_do_not_create_an_active_pair(provider):
+    character, assets = set_case([(101, 4), (301, 1), (302, 1)], provider=provider)
+    character.relics[-1].type = RelicType.LINK_ROPE
+    original_stats = copy.deepcopy(character.stats)
+    if provider == "hoyolab":
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
+        (101, 4)
+    ]
+    assert character.equipped_planar_sets == []
+    assert character.stats == original_stats
+
+
+@pytest.mark.parametrize("slot", [RelicType.PLANAR_SPHERE, RelicType.LINK_ROPE])
+def test_duplicate_same_slot_planar_items_are_not_a_matching_pair(slot):
+    character, assets = set_case([(301, 2)])
+    for relic in character.relics:
+        relic.type = slot
+    resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert character.equipped_relic_sets == [] and character.equipped_planar_sets == []
+
+
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+def test_actual_slots_override_conflicting_set_category_metadata(provider):
+    character, assets = set_case([(101, 4), (301, 2)], provider=provider)
+    assets.lookup("relic_set", 101)["is_planar"] = True
+    assets.lookup("relic_set", 301)["is_planar"] = False
+    if provider == "hoyolab":
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
+        (101, 4)
+    ]
+    assert [(group.set_id, group.relic_count) for group in character.equipped_planar_sets] == [
+        (301, 2)
+    ]
+
+
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+@pytest.mark.parametrize("cavern_count", [2, 4])
+def test_same_id_in_two_slot_categories_is_grouped_independently(provider, cavern_count):
+    character, assets = set_case([(101, cavern_count + 2)], provider=provider)
+    character.relics[-2].type = RelicType.PLANAR_SPHERE
+    character.relics[-1].type = RelicType.LINK_ROPE
+    if provider == "hoyolab":
+        resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
+        (101, cavern_count)
+    ]
+    assert [(group.set_id, group.relic_count) for group in character.equipped_planar_sets] == [
+        (101, 2)
+    ]
+    restored = Character.model_validate_json(character.model_dump_json())
+    assert restored.equipped_relic_sets == character.equipped_relic_sets
+    assert restored.equipped_planar_sets == character.equipped_planar_sets
+
+
+def test_rebuilding_after_planar_pair_becomes_invalid_clears_previous_projection():
+    character, assets = set_case([(101, 4), (301, 2)])
+    resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert len(character.equipped_planar_sets) == 1
+    character.relics[-1].type = RelicType.PLANAR_SPHERE
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert character.equipped_planar_sets == []
+    assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
+        (101, 4)
+    ]
+    character.relics.clear()
+    build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    assert character.equipped_relic_sets == [] and character.equipped_planar_sets == []
+
+
+def test_planar_missing_artwork_diagnostics_use_the_planar_collection():
+    character, assets = set_case([(301, 2)])
+    del assets.lookup("relic_set", 301)["icon"]
+    resolve_native_relic_sets(character, assets, Language.ENGLISH)
+    with pytest.raises(MissingAssetError):
+        build_equipped_relic_sets(character, assets, Language.ENGLISH)
+    build_equipped_relic_sets(character, assets, Language.ENGLISH, AssetPolicy.BEST_EFFORT)
+    assert character.equipped_relic_sets == []
+    assert character.equipped_planar_sets[0].icon is None
+    assert "equipped_planar_sets.301.icon" in character.missing_fields
+    assert "equipped_relic_sets.301.icon" not in character.missing_fields

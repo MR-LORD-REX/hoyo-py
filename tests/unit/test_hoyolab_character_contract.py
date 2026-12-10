@@ -202,10 +202,13 @@ def test_display_and_set_helpers_preserve_every_native_numeric_observation(
         assert not relic.stats_derived
 
     groups = {group.set_id: group for group in character.equipped_relic_sets}
-    assert set(groups) == {129, 325}
+    planar_groups = {group.set_id: group for group in character.equipped_planar_sets}
+    assert set(groups) == {129}
+    assert set(planar_groups) == {325}
     assert (groups[129].name, groups[129].relic_count) == ("Ever-Glorious Magical Girl", 4)
-    assert (groups[325].name, groups[325].relic_count) == ("Punklorde Stage Zero", 2)
+    assert (planar_groups[325].name, planar_groups[325].relic_count) == ("Punklorde Stage Zero", 2)
     assert all(group.icon for group in groups.values())
+    assert all(group.icon for group in planar_groups.values())
     assert character.icons["avatar"] == character.icons["round"]
     assert character.icons["portrait"] == character.icons["gacha"]
     assert character.icons["round"].preferred_url == source["icon"]
@@ -220,6 +223,7 @@ def test_display_and_set_helpers_preserve_every_native_numeric_observation(
     assert {"is_percentage", "formatted_value"} <= serialized["stats"]["Speed"].keys()
     restored = OwnedCharacters.model_validate_json(result.model_dump_json())
     assert restored.characters[0].equipped_relic_sets == character.equipped_relic_sets
+    assert restored.characters[0].equipped_planar_sets == character.equipped_planar_sets
     assert restored.characters[0].stats == character.stats
     assert restored.characters[0].icons == character.icons
 
@@ -246,3 +250,26 @@ def test_enhancement_round_trip_does_not_leave_a_duplicate_extra_flag(
     restored = type(result).model_validate_json(result.model_dump_json())
     assert "enhanced" not in restored.characters[0].model_extra
     assert restored.characters[0] == character
+
+
+@pytest.mark.parametrize("provider", ["hoyolab", "enka"])
+def test_both_provider_parsers_serialize_cavern_and_planar_sets_separately(
+    load_fixture, asset_store, provider
+):
+    if provider == "hoyolab":
+        result = parse_native(native_payload(load_fixture), asset_store)
+    else:
+        result = parse_enka_characters(public_payload(load_fixture), Language.ENGLISH, asset_store)
+    character = result.characters[0]
+    assert [(group.set_id, group.relic_count) for group in character.equipped_relic_sets] == [
+        (129, 4)
+    ]
+    assert [(group.set_id, group.relic_count) for group in character.equipped_planar_sets] == [
+        (325, 2)
+    ]
+    serialized = character.model_dump(mode="json")
+    assert [group["set_id"] for group in serialized["equipped_relic_sets"]] == [129]
+    assert [group["set_id"] for group in serialized["equipped_planar_sets"]] == [325]
+    restored = type(result).model_validate_json(result.model_dump_json())
+    assert restored.characters[0].equipped_relic_sets == character.equipped_relic_sets
+    assert restored.characters[0].equipped_planar_sets == character.equipped_planar_sets
